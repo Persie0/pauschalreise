@@ -38,9 +38,10 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare static site
         run: |
-          mkdir -p _site/data
+          mkdir -p _site/data _site/locales
           cp index.html site.css site.js README.md CHEAPEST.md WATER-TEMPERATURES.md _site/
           cp data/offers.json _site/data/
+          cp locales/de.json _site/locales/
           cp -R countries _site/countries
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
