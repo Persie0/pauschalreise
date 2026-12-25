@@ -42,6 +42,10 @@ jobs:
           cp index.html site.css site.js README.md CHEAPEST.md WATER-TEMPERATURES.md _site/
           cp data/offers.json _site/data/
           cp locales/de.json _site/locales/
+          # Fresh HTML must load matching JS/CSS even while a CDN/browser caches old assets.
+          css_version="$(sha256sum _site/site.css | cut -c1-12)"
+          js_version="$(sha256sum _site/site.js | cut -c1-12)"
+          sed -i "s|href=\"site.css\"|href=\"site.css?v=${css_version}\"|;s|src=\"site.js\"|src=\"site.js?v=${js_version}\"|" _site/index.html
           cp -R countries _site/countries
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
