@@ -1,0 +1,50 @@
+name: Holiday explorer Pages
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/site.test.mjs
+      - name: Validate source data
+        run: |
+          node -e "const fs=require('fs');const d=JSON.parse(fs.readFileSync('data/offers.json','utf8'));if(!Array.isArray(d.offers)||!Array.isArray(d.countries))process.exit(1);"
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Prepare static site
+        run: |
+          mkdir -p _site/data
+          cp index.html site.css site.js README.md CHEAPEST.md WATER-TEMPERATURES.md _site/
+          cp data/offers.json _site/data/
+          cp -R countries _site/countries
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
