@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f1f0">
+  <title>August 2027 · Beach holiday finder</title>
+  <meta name="description" content="Compare all-inclusive beach holidays from Vienna for four adults in August 2027, with researched price evidence and historical sea temperatures.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQSUU4VtkD7dETZ+87l0evisg24Ch18=" crossorigin="">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to holiday results</a>
+  <header class="masthead">
+    <div class="brand">
+      <svg viewBox="0 0 42 42" width="42" height="42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#146d71"/><path d="M8 28c6-7 12-7 18 0 3 3 6 3 9 0M8 34c6-7 12-7 18 0 3 3 6 3 9 0" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><circle cx="23" cy="15" r="6.8" fill="#f3b661"/><path d="m23 4 0 3m11 8h3m-28 0h3m19-8-2 2M15 7l2 2" stroke="#f3b661" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><h1>Beach holiday finder</h1><p>August 2027 · Research atlas</p></div>
+    </div>
+    <div class="trip"><span>Vienna round trip</span><span>14 nights</span><span>4 adults · 2 rooms</span><span>All inclusive</span></div>
+    <a class="repo" href="https://github.com/Persie0/pauschalreise" target="_blank" rel="noopener noreferrer">Research on GitHub ↗</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <div><h2 id="intro-title">Find your stretch of summer.</h2><p>Compare researched packages and build-your-own itineraries by budget, sea temperature and location. Prices are per couple unless stated otherwise.</p></div>
+      <div class="intro-links"><p class="stamp" id="updated">Loading latest research…</p><nav aria-label="Research documents"><a href="https://github.com/Persie0/pauschalreise/blob/main/README.md" target="_blank" rel="noopener noreferrer">Method ↗</a><a href="https://github.com/Persie0/pauschalreise/blob/main/CHEAPEST.md" target="_blank" rel="noopener noreferrer">Rankings ↗</a><a href="https://github.com/Persie0/pauschalreise/blob/main/WATER-TEMPERATURES.md" target="_blank" rel="noopener noreferrer">Sea temperatures ↗</a></nav></div>
+    </section>
+    <section class="filters" aria-label="Holiday filters">
+      <div class="field search"><label for="query">Search countries, resorts or hotels</label><div class="search-input"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="query" type="search" placeholder="Try Greece or Costa Brava" autocomplete="off"></div></div>
+      <div class="field"><label for="country">Country</label><select id="country"><option value="">All countries</option></select></div>
+      <div class="field"><label for="price">Max per couple</label><select id="price"><option value="">Any budget</option><option value="2000">€2,000</option><option value="2500">€2,500</option><option value="3000">€3,000</option><option value="3500">€3,500</option><option value="4000">€4,000</option></select></div>
+      <div class="field"><label for="temperature">August sea</label><select id="temperature"><option value="">Any temperature</option><option value="22">22°C or warmer</option><option value="24">24°C or warmer</option><option value="25">25°C or warmer</option><option value="26">26°C or warmer</option><option value="27">27°C or warmer</option><option value="28">28°C or warmer</option></select></div>
+      <div class="field"><label for="status">Evidence type</label><select id="status"><option value="">All research</option><option value="package">Package offers</option><option value="estimate">Independent estimates</option><option value="one-room">One-room quotes</option><option value="floor">Country price floors</option><option value="near-miss">Near misses</option><option value="screened">Screened / no quote</option></select></div>
+      <div class="field"><label for="sort">Sort holidays</label><select id="sort"><option value="price">Price: low to high</option><option value="sea">Warmest sea first</option><option value="country">Country A–Z</option><option value="status">Evidence confidence</option></select></div>
+      <div class="filter-bottom"><label class="check"><input type="checkbox" id="eu"> EU destinations only</label><label class="check"><input type="checkbox" id="verified"> Package offers only</label><button id="reset" type="button" class="quiet">Clear filters</button></div>
+    </section>
+    <div id="error" class="message" hidden role="alert"></div>
+    <div class="explorer">
+      <section id="results" class="results" aria-labelledby="results-title" tabindex="-1">
+        <div class="section-head"><div><h2 id="results-title">Holiday options</h2><p id="count" role="status" aria-live="polite">Loading…</p></div><a href="#map-panel" class="mobile-map">Go to map ↓</a></div>
+        <div id="offers" class="offer-list" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+        <section class="country-evidence" aria-labelledby="evidence-title"><h2 id="evidence-title">Country research</h2><p>Comparison floors and screened destinations are not bookable offers.</p><div id="evidence"></div></section>
+      </section>
+      <aside class="map-panel" id="map-panel" aria-labelledby="map-title">
+        <div class="map-head"><div><h2 id="map-title">Explore the coast</h2><span id="map-count" class="muted">Map loading…</span></div><button id="fit" type="button">Fit map</button></div>
+        <div id="map" role="region" aria-label="Map of approximate resort locations"></div>
+        <p id="map-fallback" class="map-fallback" hidden>The interactive map is unavailable. All matching destinations remain available in the holiday list and country research.</p>
+        <div class="legend"><span><i class="swatch package"></i>Package</span><span><i class="swatch estimate"></i>Estimated</span><span><i class="swatch limited"></i>Limited evidence</span></div>
+        <p class="map-note">Pins represent approximate resort centres or representative coast locations, not precise hotel locations. Sea temperatures are historical August averages, not forecasts.</p>
+      </aside>
+    </div>
+    <section class="directory" aria-labelledby="directory-title">
+      <div class="section-head"><div><h2 id="directory-title">All researched countries</h2><p>Read the source notes and compare coastal temperatures.</p></div></div>
+      <div id="countries"></div>
+    </section>
+    <footer><p>Research snapshot, not live inventory or booking advice. Confirm prices, room availability, transfers, baggage, meals and fees before booking.</p><a href="https://github.com/Persie0/pauschalreise">View source repository</a></footer>
+  </main>
+  <noscript><div class="message">JavaScript is required for the interactive finder. Read the <a href="https://github.com/Persie0/pauschalreise">country files on GitHub</a> instead.</div></noscript>
+</body>
+</html>
