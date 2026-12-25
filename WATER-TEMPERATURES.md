@@ -14,6 +14,7 @@ Not a forecast for August 2027. Mostly recent-decade monthly means based on sate
 | [Maldives](countries/maldives.md) | Malé | 29.0°C | [Historical source](https://seatemperature.info/august/male-water-temperature.html) |
 | [Dominican Republic](countries/dominican-republic.md) | Punta Cana | 28.9°C | [Historical source](https://seatemperature.info/august/punta-cana-water-temperature.html) |
 | [Costa Rica](countries/costa-rica.md) | Guanacaste | 28.9°C | [Historical source](https://seatemperature.info/august/guanacaste-water-temperature.html) |
+| [Cyprus](countries/cyprus.md) | Polis | 28.8°C | [Historical source](https://seatemperature.info/august/polis-water-temperature.html) |
 | [Sri Lanka](countries/sri-lanka.md) | Trincomalee, east | 28.8°C | [Historical source](https://seatemperature.info/august/trincomalee-water-temperature.html) |
 | [Cyprus](countries/cyprus.md) | Protaras | 28.7°C | [Historical source](https://seatemperature.info/august/protaras-water-temperature.html) |
 | [Vietnam](countries/vietnam.md) | Nha Trang | 28.4°C | [Historical source](https://seatemperature.info/august/nha-trang-water-temperature.html) |
@@ -27,12 +28,14 @@ Not a forecast for August 2027. Mostly recent-decade monthly means based on sate
 | [Greece](countries/greece.md) | Skala Fourkas | 26.9°C | [Historical source](https://seatemperature.info/august/skala-fourkas-water-temperature.html) |
 | [Italy](countries/italy.md) | Catania, Sicily | 26.8°C | [Historical source](https://seatemperature.info/august/catania-water-temperature.html) |
 | [Georgia](countries/georgia.md) | Batumi | 26.8°C | [Historical source](https://seatemperature.info/august/batumi-water-temperature.html) |
+| [Greece](countries/greece.md) | Rethymno | 26.7°C | [Historical source](https://seatemperature.info/august/rethymno-water-temperature.html) |
 | [Malta](countries/malta.md) | Malta | 26.5°C | [Historical source](https://www.firstmalta.com/sea-temperature/) |
 | [Greece](countries/greece.md) | Kanoni | 26.4°C | [Historical source](https://seatemperature.info/august/kanoni-water-temperature.html) |
 | [Greece](countries/greece.md) | Eretria | 26.4°C | [Historical source](https://seatemperature.info/august/eretria-water-temperature.html) |
 | [Italy](countries/italy.md) | Rimini | 26.4°C | [Historical source](https://seatemperature.info/august/rimini-water-temperature.html) |
 | [Greece](countries/greece.md) | Hersonissos | 26.3°C | [Historical source](https://seatemperature.info/august/hersonissos-water-temperature.html) |
 | [Greece](countries/greece.md) | Malia | 26.3°C | [Historical source](https://seatemperature.info/august/malia-water-temperature.html) |
+| [Greece](countries/greece.md) | Stalida | 26.3°C | [Historical source](https://seatemperature.info/august/stalida-water-temperature.html) |
 | [Indonesia](countries/indonesia.md) | Nusa Dua, Bali | 26.3°C | [Historical source](https://seatemperature.info/august/nusa-dua-water-temperature.html) |
 | [Croatia](countries/croatia.md) | Zadar | 26.1°C | [Historical source](https://seatemperature.info/august/zadar-water-temperature.html) |
 | [Slovenia](countries/slovenia.md) | Portorož | 26.1°C | [Historical source](https://seatemperature.info/august/portoroz-water-temperature.html) |

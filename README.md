@@ -31,11 +31,11 @@ Research snapshot: **2026-12-25**. Prices can change, and no booking has been ma
 | Albania | No | Golem: 25.6°C; Durrës: 25.6°C | [Details](countries/albania.md) |
 | Costa Rica | No | Guanacaste: 28.9°C | [Details](countries/costa-rica.md) |
 | Croatia | Yes | Jelsa, Hvar: 25.1°C; Zadar: 26.1°C | [Details](countries/croatia.md) |
-| Cyprus | Yes | Pissouri: 28.0°C; Protaras: 28.7°C | [Details](countries/cyprus.md) |
+| Cyprus | Yes | Pissouri: 28.0°C; Protaras: 28.7°C; Polis: 28.8°C | [Details](countries/cyprus.md) |
 | Dominican Republic | No | Punta Cana: 28.9°C | [Details](countries/dominican-republic.md) |
 | France | Yes | Nice: 25.5°C; Marseille: 23.2°C | [Details](countries/france.md) |
 | Georgia | No | Batumi: 26.8°C | [Details](countries/georgia.md) |
-| Greece | Yes | Hersonissos: 26.3°C; Malia: 26.3°C; Faliraki: 28.1°C; Theologos: 27.2°C; Kolymbia: 28.2°C; Kanoni: 26.4°C; Skala Fourkas: 26.9°C; Eretria: 26.4°C | [Details](countries/greece.md) |
+| Greece | Yes | Hersonissos: 26.3°C; Malia: 26.3°C; Faliraki: 28.1°C; Theologos: 27.2°C; Kolymbia: 28.2°C; Kanoni: 26.4°C; Skala Fourkas: 26.9°C; Eretria: 26.4°C; Rethymno: 26.7°C; Stalida: 26.3°C | [Details](countries/greece.md) |
 | Indonesia | No | Nusa Dua, Bali: 26.3°C | [Details](countries/indonesia.md) |
 | Italy | Yes | Catania, Sicily: 26.8°C; Tropea, Calabria: 27.5°C; Rimini: 26.4°C | [Details](countries/italy.md) |
 | Malaysia | No | Redang: 29.8°C; Langkawi: 30.2°C | [Details](countries/malaysia.md) |

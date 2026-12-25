@@ -16,6 +16,8 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 | Kanoni | 26.4°C | [Historical data](https://seatemperature.info/august/kanoni-water-temperature.html) |
 | Skala Fourkas | 26.9°C | [Historical data](https://seatemperature.info/august/skala-fourkas-water-temperature.html) |
 | Eretria | 26.4°C | [Historical data](https://seatemperature.info/august/eretria-water-temperature.html) |
+| Rethymno | 26.7°C | [Historical data](https://seatemperature.info/august/rethymno-water-temperature.html) |
+| Stalida | 26.3°C | [Historical data](https://seatemperature.info/august/stalida-water-temperature.html) |
 
 Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage.
 
@@ -31,10 +33,10 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 | [Summer Dream](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,463 | €4,926 | One room only | 46% HC, 3.5/6 (106) | 500–800 m | 27.2°C |
 | [Bellagio](https://aries.mk/smestuvanje/hotel-bellagio-fourka/) | 14–28 Aug | €2,530 | €5,060 | Independent estimate | 3.8/5 TripAdvisor (104); 7.7/10 (8) | 400 m | 26.9°C |
 | [Nirvana Beach](https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,665 | €5,330 | Confirmed four-person package | 80% HC, 4.8/6 (97) | 100 m | 27.2°C |
-| [Koni Village](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,766 | €5,532 | Advertised / tariff floor | Not verified | Not verified | 26.3°C |
+| [Koni Village](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,766 | €5,532 | Advertised / tariff floor | 81% HC, 4.5/6 (146) | 1 km | 26.3°C |
 | [Fantasy](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 17–31 Aug | €2,803.5 | €5,607 | Confirmed four-person package | 87% HC, 5/6 (2,345) | 1.8 km, free shuttle | 28.2°C |
 | [Palmariva Beach Hotel](https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2) | 17–31 Aug | €2,852.5 | €5,705 | Independent estimate | 8.2/10 (1,245+); 77% HC | 0 m, private sandy beach | 26.4°C |
-| [Rethymno Village](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €3,070 | €6,140 | Not qualifying | 91% HC (835) | 150–250 m | 26.3°C |
+| [Rethymno Village](https://www.holidaycheck.at/ho/angebote-rethymno-village/5acf4701-d1e1-30b4-93c9-0f9f8edb779a/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 16–30 Aug | €3,070 | €6,140 | Not qualifying | 91% HC (835) | 150–250 m | 26.7°C |
 
 ## Details and caveats
 
@@ -89,13 +91,13 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 ### Koni Village
 
 - **€2,766 per couple**, Advertised / tariff floor; 12–26 Aug.
-- Listed group total €5,392 + €140 tax; live confirmation timed out. Status is unconfirmed listing, not a one-room verified rate.
+- Listed group total €5,392 + €140 tax; live confirmation timed out. No verified current offer.
 - [Provider / search link](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 
 ### Fantasy
 
 - **€2,803.5 per couple**, Confirmed four-person package; 17–31 Aug.
-- Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817.
+- Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817. Cheaper 16–30 Aug connecting flights verified €5,412.16 group + €140 tax = €2,776.08 per couple.
 - [Provider / search link](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 
 ### Palmariva Beach Hotel
@@ -107,6 +109,6 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 ### Rethymno Village
 
 - **€3,070 per couple**, Not qualifying; 16–30 Aug.
-- €6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price. Hersonissos regional sea proxy.
-- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+- €6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price.
+- [Provider / search link](https://www.holidaycheck.at/ho/angebote-rethymno-village/5acf4701-d1e1-30b4-93c9-0f9f8edb779a/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 

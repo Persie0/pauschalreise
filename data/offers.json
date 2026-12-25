@@ -1,5 +1,462 @@
 {
   "updated": "2026-12-25",
+  "countries": [
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Jupiter",
+          "temp": 25.6,
+          "url": "https://seatemperature.net/monthly/jupiter-sea-temperature-in-august-10041"
+        },
+        {
+          "resort": "Mamaia",
+          "temp": 25.2,
+          "url": "https://seatemperature.info/august/mamaia-water-temperature.html"
+        },
+        {
+          "resort": "Saturn",
+          "temp": 25.3,
+          "url": "https://seatemperature.info/august/saturn-water-temperature.html"
+        },
+        {
+          "resort": "Neptun / Olimp",
+          "temp": 25.3,
+          "url": "https://seatemperature.info/august/neptun-water-temperature.html"
+        }
+      ],
+      "notes": "Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Lloret de Mar",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/lloret-de-mar-water-temperature.html"
+        },
+        {
+          "resort": "Mallorca",
+          "temp": 26.9,
+          "url": "https://seatemperature.info/august/majorca-water-temperature.html"
+        },
+        {
+          "resort": "Fuerteventura",
+          "temp": 22.5,
+          "url": "https://seatemperature.info/august/fuerteventura-water-temperature.html"
+        }
+      ],
+      "notes": "Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/)."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Hersonissos",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/hersonissos-water-temperature.html"
+        },
+        {
+          "resort": "Malia",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/malia-water-temperature.html"
+        },
+        {
+          "resort": "Faliraki",
+          "temp": 28.1,
+          "url": "https://seatemperature.info/august/faliraki-water-temperature.html"
+        },
+        {
+          "resort": "Theologos",
+          "temp": 27.2,
+          "url": "https://seatemperature.info/august/theologos-water-temperature.html"
+        },
+        {
+          "resort": "Kolymbia",
+          "temp": 28.2,
+          "url": "https://seatemperature.info/august/kolymbia-water-temperature.html"
+        },
+        {
+          "resort": "Kanoni",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/kanoni-water-temperature.html"
+        },
+        {
+          "resort": "Skala Fourkas",
+          "temp": 26.9,
+          "url": "https://seatemperature.info/august/skala-fourkas-water-temperature.html"
+        },
+        {
+          "resort": "Eretria",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/eretria-water-temperature.html"
+        },
+        {
+          "resort": "Rethymno",
+          "temp": 26.7,
+          "url": "https://seatemperature.info/august/rethymno-water-temperature.html"
+        },
+        {
+          "resort": "Stalida",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/stalida-water-temperature.html"
+        }
+      ],
+      "notes": "Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Golem",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/golem-water-temperature.html"
+        },
+        {
+          "resort": "Durrës",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/durres-water-temperature.html"
+        }
+      ],
+      "notes": "Warmer Adriatic alternative outside EU. Package local taxes not verified for 2027; Alvin estimate reserves €109/couple, using [Durrës municipal draft 2026](https://durres.gov.al/wp-content/uploads/2025/12/Projektvendim-per-sistemin-e-taksave-2026-ne-qytetin-e-Durresit-23.12.2025.pdf#page=10)."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Pissouri",
+          "temp": 28,
+          "url": "https://seatemperature.info/august/pissouri-water-temperature.html"
+        },
+        {
+          "resort": "Protaras",
+          "temp": 28.7,
+          "url": "https://seatemperature.info/august/protaras-water-temperature.html"
+        },
+        {
+          "resort": "Polis",
+          "temp": 28.8,
+          "url": "https://seatemperature.info/august/polis-water-temperature.html"
+        }
+      ],
+      "notes": "Warmest Mediterranean option researched. Possible new 2027 tourism levy not finalized; reserve up to €70/couple, [report](https://en.philenews.com/insider/cyprus-delays-implementation-carbon-tax-tourist-accommodation-levy/)."
+    },
+    {
+      "country": "Croatia",
+      "slug": "croatia",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Jelsa, Hvar",
+          "temp": 25.1,
+          "url": "https://seatemperature.info/august/jelsa-water-temperature.html"
+        },
+        {
+          "resort": "Zadar",
+          "temp": 26.1,
+          "url": "https://seatemperature.info/august/zadar-water-temperature.html"
+        }
+      ],
+      "notes": "Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds time and requires matched flight schedule."
+    },
+    {
+      "country": "Malta",
+      "slug": "malta",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Malta",
+          "temp": 26.5,
+          "url": "https://www.firstmalta.com/sea-temperature/"
+        }
+      ],
+      "notes": "€2,968 one-couple advertised floor plus projected 2027 tourist levy €128 per couple = €3,096. Urlaubsguru group floor €3,075.50/pair before levy. No confirmed under-cap alternative."
+    },
+    {
+      "country": "Montenegro",
+      "slug": "montenegro",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Budva",
+          "temp": 26,
+          "url": "https://seatemperature.info/august/budva-water-temperature.html"
+        },
+        {
+          "resort": "Ulcinj",
+          "temp": 25.2,
+          "url": "https://seatemperature.info/august/ulcinj-water-temperature.html"
+        }
+      ],
+      "notes": "Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap."
+    },
+    {
+      "country": "Italy",
+      "slug": "italy",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Catania, Sicily",
+          "temp": 26.8,
+          "url": "https://seatemperature.info/august/catania-water-temperature.html"
+        },
+        {
+          "resort": "Tropea, Calabria",
+          "temp": 27.5,
+          "url": "https://seatemperature.info/august/tropea-water-temperature.html"
+        },
+        {
+          "resort": "Rimini",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/rimini-water-temperature.html"
+        }
+      ],
+      "notes": "€3,064 Athena Sicily advertised floor before taxes, but found AI light with meal-time drinks only, not full AI. Southern Italian true-AI hotel-only quotes above €3,500 per couple. Warm water, keep watching."
+    },
+    {
+      "country": "France",
+      "slug": "france",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Nice",
+          "temp": 25.5,
+          "url": "https://seatemperature.info/august/nice-water-temperature.html"
+        },
+        {
+          "resort": "Marseille",
+          "temp": 23.2,
+          "url": "https://seatemperature.info/august/marseille-water-temperature.html"
+        }
+      ],
+      "notes": "No verified qualifying under-cap full-AI package or independent match. Mediterranean sea varies considerably by coast."
+    },
+    {
+      "country": "Portugal",
+      "slug": "portugal",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Algarve",
+          "temp": 20.7,
+          "url": "https://seatemperature.info/august/algarve-water-temperature.html"
+        }
+      ],
+      "notes": "Prior broad-window package floor €3,126 not strict August. AP Victoria Sport & Beach Aug29–Sep12 was €4,364 and misses dates. No qualifying package; Atlantic sea generally cooler."
+    },
+    {
+      "country": "Slovenia",
+      "slug": "slovenia",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Portorož",
+          "temp": 26.1,
+          "url": "https://seatemperature.info/august/portoroz-water-temperature.html"
+        },
+        {
+          "resort": "Piran",
+          "temp": 26,
+          "url": "https://seatemperature.info/august/piran-water-temperature.html"
+        }
+      ],
+      "notes": "No verified AI beach offer from Vienna at cap. Independent [historical climate](https://www.klimatabelle.info/europa/slowenien/portoroz-portorose/wassertemperatur) reports 25.8°C in Portorož."
+    },
+    {
+      "country": "Sri Lanka",
+      "slug": "sri-lanka",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Bentota, southwest",
+          "temp": 27.8,
+          "url": "https://seatemperature.info/august/bentota-water-temperature.html"
+        },
+        {
+          "resort": "Trincomalee, east",
+          "temp": 28.8,
+          "url": "https://seatemperature.info/august/trincomalee-water-temperature.html"
+        }
+      ],
+      "notes": "Traditional southwest monsoon; east coast usually more favorable in August. [Official climate overview](https://www.srilanka.travel/weather-climate). Regional advertised floor €3,282; 4-adult screen €3,714/couple."
+    },
+    {
+      "country": "Thailand",
+      "slug": "thailand",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Phuket",
+          "temp": 29.4,
+          "url": "https://seatemperature.info/august/phuket-water-temperature.html"
+        }
+      ],
+      "notes": "Warm water but west coast wet season/rough surf; [Tourism Authority August](https://www.tourismthailand.org/Articles/thailand-august). Group advertised floor €3,892/couple."
+    },
+    {
+      "country": "Vietnam",
+      "slug": "vietnam",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Nha Trang",
+          "temp": 28.4,
+          "url": "https://seatemperature.info/august/nha-trang-water-temperature.html"
+        }
+      ],
+      "notes": "Nha Trang generally sunny before September rains per [Vietnam Tourism](https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/). No genuine AI under cap."
+    },
+    {
+      "country": "Indonesia",
+      "slug": "indonesia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Nusa Dua, Bali",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/nusa-dua-water-temperature.html"
+        }
+      ],
+      "notes": "Bali dry season Apr–Oct, [official tourism climate](https://www.indonesia.travel/in/en/general-information/weather-climate-seasons). Group advertised floor €6,300/couple."
+    },
+    {
+      "country": "Maldives",
+      "slug": "maldives",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Malé",
+          "temp": 29,
+          "url": "https://seatemperature.info/august/male-water-temperature.html"
+        }
+      ],
+      "notes": "Southwest monsoon May–Oct, [official tourism travel info](https://visitmaldives.com/en/maldives/travel-information). Group advertised floor €6,040/couple."
+    },
+    {
+      "country": "Malaysia",
+      "slug": "malaysia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Redang",
+          "temp": 29.8,
+          "url": "https://seatemperature.info/august/redang-water-temperature.html"
+        },
+        {
+          "resort": "Langkawi",
+          "temp": 30.2,
+          "url": "https://seatemperature.info/august/langkawi-water-temperature.html"
+        }
+      ],
+      "notes": "East coast relatively favorable in August, [Malaysian meteorological service](https://www.met.gov.my/en/pendidikan/fenomena-cuaca/). No verified under-cap full AI."
+    },
+    {
+      "country": "United Arab Emirates",
+      "slug": "uae",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Ras al Khaimah",
+          "temp": 33,
+          "url": "https://seatemperature.info/august/ras-al-khaimah-water-temperature.html"
+        }
+      ],
+      "notes": "Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/couple but not beach. Ras Al Khaimah advertised €3,402/couple group; Ajman €3,394. No strict 14-night beachfront match."
+    },
+    {
+      "country": "Oman",
+      "slug": "oman",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Muscat",
+          "temp": 30.2,
+          "url": "https://seatemperature.info/august/muscat-water-temperature.html"
+        },
+        {
+          "resort": "Salalah",
+          "temp": 24.1,
+          "url": "https://seatemperature.info/august/salalah-water-temperature.html"
+        }
+      ],
+      "notes": "Muscat hot; Salalah Khareef sea turbulence, [Civil Defence advises against beach swimming](https://cdaa.gov.om/wp-content/uploads/2023/08/KH-EN.pdf#page=8). Group advertised floor €5,258/couple."
+    },
+    {
+      "country": "Qatar",
+      "slug": "qatar",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Doha",
+          "temp": 34.4,
+          "url": "https://seatemperature.info/august/doha-water-temperature.html"
+        }
+      ],
+      "notes": "Very hot (~41°C average daytime high); group advertised floor €5,128/couple. Two-person and four-person displayed floors vary; no beach package within cap."
+    },
+    {
+      "country": "Dominican Republic",
+      "slug": "dominican-republic",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Punta Cana",
+          "temp": 28.9,
+          "url": "https://seatemperature.info/august/punta-cana-water-temperature.html"
+        }
+      ],
+      "notes": "Hurricane season; no verified package within budget."
+    },
+    {
+      "country": "Mexico",
+      "slug": "mexico",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Cancún",
+          "temp": 29.5,
+          "url": "https://seatemperature.info/august/cancun-water-temperature.html"
+        }
+      ],
+      "notes": "Caribbean hurricane season. Lowest displayed package €4,144/couple. Independent hotel price quoted, but matching cheap outbound lands a day late, shortening stay."
+    },
+    {
+      "country": "Costa Rica",
+      "slug": "costa-rica",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Guanacaste",
+          "temp": 28.9,
+          "url": "https://seatemperature.info/august/guanacaste-water-temperature.html"
+        }
+      ],
+      "notes": "Rainy season; one-couple advertised floor €5,406, earlier four-adult floor €6,358/couple. No confirmed under-cap match."
+    },
+    {
+      "country": "Georgia",
+      "slug": "georgia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Batumi",
+          "temp": 26.8,
+          "url": "https://seatemperature.info/august/batumi-water-temperature.html"
+        }
+      ],
+      "notes": "Warm Black Sea; no verified full AI package within cap."
+    }
+  ],
   "offers": [
     {
       "country": "Romania",
@@ -371,13 +828,13 @@
       "price": 2766,
       "groupPrice": 5532,
       "status": "floor",
-      "rating": "Not verified",
-      "beach": "Not verified",
+      "rating": "81% HC, 4.5/6 (146)",
+      "beach": "1 km",
       "seaTemp": 26.3,
       "lat": 35.29,
       "lon": 25.43,
       "url": "https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "Listed group total €5,392 + €140 tax; live confirmation timed out. Status is unconfirmed listing, not a one-room verified rate."
+      "notes": "Listed group total €5,392 + €140 tax; live confirmation timed out. No verified current offer."
     },
     {
       "country": "Greece",
@@ -395,7 +852,7 @@
       "lat": 36.25,
       "lon": 28.16,
       "url": "https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817."
+      "notes": "Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817. Cheaper 16–30 Aug connecting flights verified €5,412.16 group + €140 tax = €2,776.08 per couple."
     },
     {
       "country": "Greece",
@@ -427,11 +884,11 @@
       "status": "near-miss",
       "rating": "91% HC (835)",
       "beach": "150–250 m",
-      "seaTemp": 26.3,
+      "seaTemp": 26.7,
       "lat": 35.37,
       "lon": 24.53,
-      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
-      "notes": "€6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price. Hersonissos regional sea proxy."
+      "url": "https://www.holidaycheck.at/ho/angebote-rethymno-village/5acf4701-d1e1-30b4-93c9-0f9f8edb779a/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "€6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price."
     },
     {
       "country": "Albania",
@@ -539,7 +996,7 @@
       "lat": 34.67,
       "lon": 32.72,
       "url": "https://www.holidaycheck.at/ho/angebote-hylatio-tourist-village/277edcea-f88e-3853-acae-5a5a958b8be0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "€5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873."
+      "notes": "€5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873. Potential levy reserve gives ≈€2,847.73/pair. Exact LMX package labels AI; independent operator documents inclusions, check seller terms."
     },
     {
       "country": "Cyprus",
@@ -557,7 +1014,7 @@
       "lat": 35.03,
       "lon": 34.03,
       "url": "https://www.holidaycheck.at/ho/angebote-penelope-beach-hotel/d8d90c79-01f7-3f33-bdee-1c56c3ed9f20/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "€5,844 group, L'TUR 2 studios, one stop each way, transfer/baggage included. Reserve up to €70 tax/pair. 17–31 Aug €2,970; [reviews](https://www.booking.com/hotel/cy/penelope-beach.html) and [AI examples](https://joinup.cz/en/hotel/60045)."
+      "notes": "€5,844 group, L'TUR 2 studios, one stop each way, transfer/baggage included. Reserve up to €70 tax/pair. 17–31 Aug €2,970; [reviews](https://www.booking.com/hotel/cy/penelope-beach.html) and [AI examples](https://joinup.cz/en/hotel/60045). Potential levy reserve gives €2,992/pair; Aug17–31 may exceed cap with levy. Confirm seller-specific inclusion details."
     },
     {
       "country": "Cyprus",
@@ -569,13 +1026,13 @@
       "price": null,
       "groupPrice": null,
       "status": "near-miss",
-      "rating": "91% HC",
-      "beach": "Not verified",
-      "seaTemp": 28,
+      "rating": "91% HC, 5.1/6 (533)",
+      "beach": "500 m",
+      "seaTemp": 28.8,
       "lat": 35.04,
       "lon": 32.42,
-      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
-      "notes": "Some operators AI light, others full AI; exact seller inclusion not verified. Pissouri sea figure is a regional proxy."
+      "url": "https://holidays.eurowings.com/en-de/hotel/cyprus/latchi/akamanthea-holiday-village-28181",
+      "notes": "Listed €5,332 group, unconfirmed. Eurowings explicitly labels AI light; no confirmed full-AI package at this hotel. Exclude unless exact seller verifies full AI."
     },
     {
       "country": "Croatia",
@@ -1008,448 +1465,6 @@
       "lon": 41.64,
       "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
       "notes": "Country screened; no qualifying exact-August price found."
-    }
-  ],
-  "countries": [
-    {
-      "country": "Romania",
-      "slug": "romania",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Jupiter",
-          "temp": 25.6,
-          "url": "https://seatemperature.net/monthly/jupiter-sea-temperature-in-august-10041"
-        },
-        {
-          "resort": "Mamaia",
-          "temp": 25.2,
-          "url": "https://seatemperature.info/august/mamaia-water-temperature.html"
-        },
-        {
-          "resort": "Saturn",
-          "temp": 25.3,
-          "url": "https://seatemperature.info/august/saturn-water-temperature.html"
-        },
-        {
-          "resort": "Neptun / Olimp",
-          "temp": 25.3,
-          "url": "https://seatemperature.info/august/neptun-water-temperature.html"
-        }
-      ],
-      "notes": "Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra."
-    },
-    {
-      "country": "Spain",
-      "slug": "spain",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Lloret de Mar",
-          "temp": 25.6,
-          "url": "https://seatemperature.info/august/lloret-de-mar-water-temperature.html"
-        },
-        {
-          "resort": "Mallorca",
-          "temp": 26.9,
-          "url": "https://seatemperature.info/august/majorca-water-temperature.html"
-        },
-        {
-          "resort": "Fuerteventura",
-          "temp": 22.5,
-          "url": "https://seatemperature.info/august/fuerteventura-water-temperature.html"
-        }
-      ],
-      "notes": "Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/)."
-    },
-    {
-      "country": "Greece",
-      "slug": "greece",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Hersonissos",
-          "temp": 26.3,
-          "url": "https://seatemperature.info/august/hersonissos-water-temperature.html"
-        },
-        {
-          "resort": "Malia",
-          "temp": 26.3,
-          "url": "https://seatemperature.info/august/malia-water-temperature.html"
-        },
-        {
-          "resort": "Faliraki",
-          "temp": 28.1,
-          "url": "https://seatemperature.info/august/faliraki-water-temperature.html"
-        },
-        {
-          "resort": "Theologos",
-          "temp": 27.2,
-          "url": "https://seatemperature.info/august/theologos-water-temperature.html"
-        },
-        {
-          "resort": "Kolymbia",
-          "temp": 28.2,
-          "url": "https://seatemperature.info/august/kolymbia-water-temperature.html"
-        },
-        {
-          "resort": "Kanoni",
-          "temp": 26.4,
-          "url": "https://seatemperature.info/august/kanoni-water-temperature.html"
-        },
-        {
-          "resort": "Skala Fourkas",
-          "temp": 26.9,
-          "url": "https://seatemperature.info/august/skala-fourkas-water-temperature.html"
-        },
-        {
-          "resort": "Eretria",
-          "temp": 26.4,
-          "url": "https://seatemperature.info/august/eretria-water-temperature.html"
-        }
-      ],
-      "notes": "Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage."
-    },
-    {
-      "country": "Albania",
-      "slug": "albania",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Golem",
-          "temp": 25.6,
-          "url": "https://seatemperature.info/august/golem-water-temperature.html"
-        },
-        {
-          "resort": "Durrës",
-          "temp": 25.6,
-          "url": "https://seatemperature.info/august/durres-water-temperature.html"
-        }
-      ],
-      "notes": "Warmer Adriatic alternative outside EU. Package local taxes not verified for 2027; Alvin estimate reserves €109/couple, using [Durrës municipal draft 2026](https://durres.gov.al/wp-content/uploads/2025/12/Projektvendim-per-sistemin-e-taksave-2026-ne-qytetin-e-Durresit-23.12.2025.pdf#page=10)."
-    },
-    {
-      "country": "Cyprus",
-      "slug": "cyprus",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Pissouri",
-          "temp": 28,
-          "url": "https://seatemperature.info/august/pissouri-water-temperature.html"
-        },
-        {
-          "resort": "Protaras",
-          "temp": 28.7,
-          "url": "https://seatemperature.info/august/protaras-water-temperature.html"
-        }
-      ],
-      "notes": "Warmest Mediterranean option researched. Possible new 2027 tourism levy not finalized; reserve up to €70/couple, [report](https://en.philenews.com/insider/cyprus-delays-implementation-carbon-tax-tourist-accommodation-levy/)."
-    },
-    {
-      "country": "Croatia",
-      "slug": "croatia",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Jelsa, Hvar",
-          "temp": 25.1,
-          "url": "https://seatemperature.info/august/jelsa-water-temperature.html"
-        },
-        {
-          "resort": "Zadar",
-          "temp": 26.1,
-          "url": "https://seatemperature.info/august/zadar-water-temperature.html"
-        }
-      ],
-      "notes": "Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds time and requires matched flight schedule."
-    },
-    {
-      "country": "Malta",
-      "slug": "malta",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Malta",
-          "temp": 26.5,
-          "url": "https://www.firstmalta.com/sea-temperature/"
-        }
-      ],
-      "notes": "€2,968 one-couple advertised floor plus projected 2027 tourist levy €128 per couple = €3,096. Urlaubsguru group floor €3,075.50/pair before levy. No confirmed under-cap alternative."
-    },
-    {
-      "country": "Montenegro",
-      "slug": "montenegro",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Budva",
-          "temp": 26,
-          "url": "https://seatemperature.info/august/budva-water-temperature.html"
-        },
-        {
-          "resort": "Ulcinj",
-          "temp": 25.2,
-          "url": "https://seatemperature.info/august/ulcinj-water-temperature.html"
-        }
-      ],
-      "notes": "Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap."
-    },
-    {
-      "country": "Italy",
-      "slug": "italy",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Catania, Sicily",
-          "temp": 26.8,
-          "url": "https://seatemperature.info/august/catania-water-temperature.html"
-        },
-        {
-          "resort": "Tropea, Calabria",
-          "temp": 27.5,
-          "url": "https://seatemperature.info/august/tropea-water-temperature.html"
-        },
-        {
-          "resort": "Rimini",
-          "temp": 26.4,
-          "url": "https://seatemperature.info/august/rimini-water-temperature.html"
-        }
-      ],
-      "notes": "€3,064 Athena Sicily advertised floor before taxes, but found AI light with meal-time drinks only, not full AI. Southern Italian true-AI hotel-only quotes above €3,500 per couple. Warm water, keep watching."
-    },
-    {
-      "country": "France",
-      "slug": "france",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Nice",
-          "temp": 25.5,
-          "url": "https://seatemperature.info/august/nice-water-temperature.html"
-        },
-        {
-          "resort": "Marseille",
-          "temp": 23.2,
-          "url": "https://seatemperature.info/august/marseille-water-temperature.html"
-        }
-      ],
-      "notes": "No verified qualifying under-cap full-AI package or independent match. Mediterranean sea varies considerably by coast."
-    },
-    {
-      "country": "Portugal",
-      "slug": "portugal",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Algarve",
-          "temp": 20.7,
-          "url": "https://seatemperature.info/august/algarve-water-temperature.html"
-        }
-      ],
-      "notes": "Prior broad-window package floor €3,126 not strict August. AP Victoria Sport & Beach Aug29–Sep12 was €4,364 and misses dates. No qualifying package; Atlantic sea generally cooler."
-    },
-    {
-      "country": "Slovenia",
-      "slug": "slovenia",
-      "eu": true,
-      "sea": [
-        {
-          "resort": "Portorož",
-          "temp": 26.1,
-          "url": "https://seatemperature.info/august/portoroz-water-temperature.html"
-        },
-        {
-          "resort": "Piran",
-          "temp": 26,
-          "url": "https://seatemperature.info/august/piran-water-temperature.html"
-        }
-      ],
-      "notes": "No verified AI beach offer from Vienna at cap. Independent [historical climate](https://www.klimatabelle.info/europa/slowenien/portoroz-portorose/wassertemperatur) reports 25.8°C in Portorož."
-    },
-    {
-      "country": "Sri Lanka",
-      "slug": "sri-lanka",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Bentota, southwest",
-          "temp": 27.8,
-          "url": "https://seatemperature.info/august/bentota-water-temperature.html"
-        },
-        {
-          "resort": "Trincomalee, east",
-          "temp": 28.8,
-          "url": "https://seatemperature.info/august/trincomalee-water-temperature.html"
-        }
-      ],
-      "notes": "Traditional southwest monsoon; east coast usually more favorable in August. [Official climate overview](https://www.srilanka.travel/weather-climate). Regional advertised floor €3,282; 4-adult screen €3,714/couple."
-    },
-    {
-      "country": "Thailand",
-      "slug": "thailand",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Phuket",
-          "temp": 29.4,
-          "url": "https://seatemperature.info/august/phuket-water-temperature.html"
-        }
-      ],
-      "notes": "Warm water but west coast wet season/rough surf; [Tourism Authority August](https://www.tourismthailand.org/Articles/thailand-august). Group advertised floor €3,892/couple."
-    },
-    {
-      "country": "Vietnam",
-      "slug": "vietnam",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Nha Trang",
-          "temp": 28.4,
-          "url": "https://seatemperature.info/august/nha-trang-water-temperature.html"
-        }
-      ],
-      "notes": "Nha Trang generally sunny before September rains per [Vietnam Tourism](https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/). No genuine AI under cap."
-    },
-    {
-      "country": "Indonesia",
-      "slug": "indonesia",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Nusa Dua, Bali",
-          "temp": 26.3,
-          "url": "https://seatemperature.info/august/nusa-dua-water-temperature.html"
-        }
-      ],
-      "notes": "Bali dry season Apr–Oct, [official tourism climate](https://www.indonesia.travel/in/en/general-information/weather-climate-seasons). Group advertised floor €6,300/couple."
-    },
-    {
-      "country": "Maldives",
-      "slug": "maldives",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Malé",
-          "temp": 29,
-          "url": "https://seatemperature.info/august/male-water-temperature.html"
-        }
-      ],
-      "notes": "Southwest monsoon May–Oct, [official tourism travel info](https://visitmaldives.com/en/maldives/travel-information). Group advertised floor €6,040/couple."
-    },
-    {
-      "country": "Malaysia",
-      "slug": "malaysia",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Redang",
-          "temp": 29.8,
-          "url": "https://seatemperature.info/august/redang-water-temperature.html"
-        },
-        {
-          "resort": "Langkawi",
-          "temp": 30.2,
-          "url": "https://seatemperature.info/august/langkawi-water-temperature.html"
-        }
-      ],
-      "notes": "East coast relatively favorable in August, [Malaysian meteorological service](https://www.met.gov.my/en/pendidikan/fenomena-cuaca/). No verified under-cap full AI."
-    },
-    {
-      "country": "United Arab Emirates",
-      "slug": "uae",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Ras al Khaimah",
-          "temp": 33,
-          "url": "https://seatemperature.info/august/ras-al-khaimah-water-temperature.html"
-        }
-      ],
-      "notes": "Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/couple but not beach. Ras Al Khaimah advertised €3,402/couple group; Ajman €3,394. No strict 14-night beachfront match."
-    },
-    {
-      "country": "Oman",
-      "slug": "oman",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Muscat",
-          "temp": 30.2,
-          "url": "https://seatemperature.info/august/muscat-water-temperature.html"
-        },
-        {
-          "resort": "Salalah",
-          "temp": 24.1,
-          "url": "https://seatemperature.info/august/salalah-water-temperature.html"
-        }
-      ],
-      "notes": "Muscat hot; Salalah Khareef sea turbulence, [Civil Defence advises against beach swimming](https://cdaa.gov.om/wp-content/uploads/2023/08/KH-EN.pdf#page=8). Group advertised floor €5,258/couple."
-    },
-    {
-      "country": "Qatar",
-      "slug": "qatar",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Doha",
-          "temp": 34.4,
-          "url": "https://seatemperature.info/august/doha-water-temperature.html"
-        }
-      ],
-      "notes": "Very hot (~41°C average daytime high); group advertised floor €5,128/couple. Two-person and four-person displayed floors vary; no beach package within cap."
-    },
-    {
-      "country": "Dominican Republic",
-      "slug": "dominican-republic",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Punta Cana",
-          "temp": 28.9,
-          "url": "https://seatemperature.info/august/punta-cana-water-temperature.html"
-        }
-      ],
-      "notes": "Hurricane season; no verified package within budget."
-    },
-    {
-      "country": "Mexico",
-      "slug": "mexico",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Cancún",
-          "temp": 29.5,
-          "url": "https://seatemperature.info/august/cancun-water-temperature.html"
-        }
-      ],
-      "notes": "Caribbean hurricane season. Lowest displayed package €4,144/couple. Independent hotel price quoted, but matching cheap outbound lands a day late, shortening stay."
-    },
-    {
-      "country": "Costa Rica",
-      "slug": "costa-rica",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Guanacaste",
-          "temp": 28.9,
-          "url": "https://seatemperature.info/august/guanacaste-water-temperature.html"
-        }
-      ],
-      "notes": "Rainy season; one-couple advertised floor €5,406, earlier four-adult floor €6,358/couple. No confirmed under-cap match."
-    },
-    {
-      "country": "Georgia",
-      "slug": "georgia",
-      "eu": false,
-      "sea": [
-        {
-          "resort": "Batumi",
-          "temp": 26.8,
-          "url": "https://seatemperature.info/august/batumi-water-temperature.html"
-        }
-      ],
-      "notes": "Warm Black Sea; no verified full AI package within cap."
     }
   ]
 }
