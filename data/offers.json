@@ -1,0 +1,1455 @@
+{
+  "updated": "2026-12-25",
+  "offers": [
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Tismana Jupiter – economy double",
+      "resort": "Jupiter",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 1817,
+      "groupPrice": 3634,
+      "status": "estimate",
+      "rating": "8.6/10 (288)",
+      "beach": "250 m",
+      "seaTemp": 25.6,
+      "lat": 43.85,
+      "lon": 28.59,
+      "url": "https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
+      "notes": "Hotel 7,764 RON per couple (≈€1,452 incl. tax); €215 flights + €150 transfer. Balcony room option ≈€1,941 total."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Sirena Saturn",
+      "resort": "Saturn",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2228,
+      "groupPrice": 4456,
+      "status": "estimate",
+      "rating": "7.7/10 (381)",
+      "beach": "20 m",
+      "seaTemp": 25.3,
+      "lat": 43.83,
+      "lon": 28.58,
+      "url": "https://www.4booking.ro/?hotelId=BPDVXB&lang=en&arrival=2027-08-16&departure=2027-08-30&adults=4&rooms=2",
+      "notes": "Two-room price checked. Separate flights/transfer estimates."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Holiday Blue Olimp",
+      "resort": "Olimp",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2228,
+      "groupPrice": 4456,
+      "status": "estimate",
+      "rating": "7.8/10 (131)",
+      "beach": "200 m",
+      "seaTemp": 25.3,
+      "lat": 43.88,
+      "lon": 28.6,
+      "url": "https://www.litoralulromanesc.ro/en/",
+      "notes": "Comparable hotel quote; booking page link is a lead, verify actual date. Provider homepage (exact link not retained)."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Majestic Jupiter",
+      "resort": "Jupiter",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2248,
+      "groupPrice": 4496,
+      "status": "estimate",
+      "rating": "8.7/10 (441)",
+      "beach": "250 m",
+      "seaTemp": 25.6,
+      "lat": 43.85,
+      "lon": 28.59,
+      "url": "https://www.litoralulromanesc.ro/en/",
+      "notes": "Hotel + tax ≈€1,883. Flights and transfer provisional. Provider homepage (exact link not retained)."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Victoria Mamaia",
+      "resort": "Mamaia",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2372,
+      "groupPrice": 4744,
+      "status": "estimate",
+      "rating": "8.8/10 (908)",
+      "beach": "25 m",
+      "seaTemp": 25.2,
+      "lat": 44.24,
+      "lon": 28.62,
+      "url": "https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
+      "notes": "Private beach, chairs/umbrellas included; hotel + tax ≈€2,007."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "hotel": "Mera Holiday Resort Venus",
+      "resort": "Venus",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2387,
+      "groupPrice": 4774,
+      "status": "estimate",
+      "rating": "9.0/10 (245)",
+      "beach": "400 m; private beach 800 m",
+      "seaTemp": 25.3,
+      "lat": 43.84,
+      "lon": 28.59,
+      "url": "https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
+      "notes": "Hotel + tax ≈€2,022; private beach shuttle. Saturn area water proxy."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "htop Palm Beach & Spa",
+      "resort": "Lloret de Mar",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2038.48,
+      "groupPrice": 4076.96,
+      "status": "estimate",
+      "rating": "7.0/10 (830); 59% HC",
+      "beach": "700–750 m",
+      "seaTemp": 25.6,
+      "lat": 41.7,
+      "lon": 2.85,
+      "url": "https://www.hoo.travel/hotel/htop-palm-beach?id=e01b2dae-d4b6-4b3e-8895-fddee8d0cf32&from=2027-08-16&to=2027-08-30&adults=2",
+      "notes": "Hotel €1,658 nonrefundable single double; refundable total €2,221.48. Second room not confirmed; price calculation €294 flight, €68 shuttle, €18.48 tax."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "BLUESEA Montevista Hawai",
+      "resort": "Lloret de Mar",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2350.48,
+      "groupPrice": 4700.96,
+      "status": "estimate",
+      "rating": "6.5/10 (2,456); 43% HC",
+      "beach": "600 m–1.1 km uphill",
+      "seaTemp": 25.6,
+      "lat": 41.7,
+      "lon": 2.85,
+      "url": "https://www.jump2spain.com/en/booking-deal/36525/all-inclusive-hotel-in-lloret-de-mar-for-2027",
+      "notes": "Two AI doubles €3,940 total, flight, transfer and tax estimated; low reviews."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "GHT Oasis Park & Spa",
+      "resort": "Lloret de Mar / Fenals",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2890.96,
+      "groupPrice": 5781.92,
+      "status": "estimate",
+      "rating": "79% HC, 4.6/6 (132)",
+      "beach": "400 m",
+      "seaTemp": 25.6,
+      "lat": 41.7,
+      "lon": 2.84,
+      "url": "https://www.hoo.travel/hotel/hotel-ght-oasis-park-spa?id=cd18470b-e40d-4d3e-972c-3748eba46b3d&from=2027-08-16&to=2027-08-30&adults=2",
+      "notes": "Refundable €2,492 hotel double; second room not confirmed; €294 flight + €68 shuttle + €36.96 tax."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "htop Amatista",
+      "resort": "Lloret de Mar",
+      "start": null,
+      "end": null,
+      "price": 3117,
+      "groupPrice": 6234,
+      "status": "near-miss",
+      "rating": "8.1/10",
+      "beach": "50–100 m",
+      "seaTemp": 25.6,
+      "lat": 41.7,
+      "lon": 2.84,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Package above ceiling before local tax; monitor."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "Castillo Beach",
+      "resort": "Fuerteventura",
+      "start": "2027-08-07",
+      "end": "2027-08-21",
+      "price": 2398.57,
+      "groupPrice": 4797.14,
+      "status": "near-miss",
+      "rating": "35% HC",
+      "beach": "Not verified",
+      "seaTemp": 22.5,
+      "lat": 28.4,
+      "lon": -13.86,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Only one apartment price; cooler sea, poor ratings; not qualifying."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "MLL Caribbean Bay",
+      "resort": "Mallorca",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2416.26,
+      "groupPrice": 4832.52,
+      "status": "near-miss",
+      "rating": "46% HC",
+      "beach": "Not verified",
+      "seaTemp": 26.9,
+      "lat": 39.5,
+      "lon": 2.75,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "One double; local alcohol restrictions; not verified genuine unrestricted AI."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Evi",
+      "resort": "Faliraki, Rhodes",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2155,
+      "groupPrice": 4310,
+      "status": "one-room",
+      "rating": "17% HC, 1.8/6 (335)",
+      "beach": "800 m",
+      "seaTemp": 28.1,
+      "lat": 36.34,
+      "lon": 28.2,
+      "url": "https://www.restplatzboerse.at/hotel/8105/?adult=2&board=5&ddate=2027-08-01&depap=VIE&dur=14&ibe=package&rdate=2027-08-31&srtHot=price&trans=1",
+      "notes": "One couple €2,085 + €70 tax; second room not checked; avoid very poor reviews."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Hotel Ilios",
+      "resort": "Hersonissos, Crete",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2301.88,
+      "groupPrice": 4603.75,
+      "status": "package",
+      "rating": "57% HC, 3.9/6 (70)",
+      "beach": "400 m",
+      "seaTemp": 26.3,
+      "lat": 35.31,
+      "lon": 25.39,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR&aid=9405",
+      "notes": "€4,463.75 for four + €140 group tax; one connection each way."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Porto Plazza",
+      "resort": "Hersonissos, Crete",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2396.5,
+      "groupPrice": 4792.99,
+      "status": "package",
+      "rating": "56% HC, 3.4/6 (54)",
+      "beach": "50 m",
+      "seaTemp": 26.3,
+      "lat": 35.31,
+      "lon": 25.39,
+      "url": "https://www.holidaycheck.at/ho/angebote-porto-plazza-hotel/b85dee3d-a9b3-3b89-bf2d-18adeebeb474/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "€4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Triton",
+      "resort": "Malia, Crete",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2400.86,
+      "groupPrice": 4801.72,
+      "status": "package",
+      "rating": "51% HC, 3.6/6 (513)",
+      "beach": "300–500 m",
+      "seaTemp": 26.3,
+      "lat": 35.29,
+      "lon": 25.46,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR",
+      "notes": "€4,661.72 group + €140 tax, connection each way. Regional search link."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Hellinis",
+      "resort": "Kanoni, Corfu",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2443.62,
+      "groupPrice": 4887.24,
+      "status": "package",
+      "rating": "65% HC, 3.8/6 (11)",
+      "beach": "600 m",
+      "seaTemp": 26.4,
+      "lat": 39.59,
+      "lon": 19.92,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR",
+      "notes": "€4,747.24 group + €140 tax; direct flights. Regional search link."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Summer Dream",
+      "resort": "Theologos, Rhodes",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2463,
+      "groupPrice": 4926,
+      "status": "one-room",
+      "rating": "46% HC, 3.5/6 (106)",
+      "beach": "500–800 m",
+      "seaTemp": 27.2,
+      "lat": 36.38,
+      "lon": 28.04,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "€2,393 + tax one double; avoid if quality important."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Bellagio",
+      "resort": "Skala Fourkas, Halkidiki",
+      "start": "2027-08-14",
+      "end": "2027-08-28",
+      "price": 2530,
+      "groupPrice": 5060,
+      "status": "estimate",
+      "rating": "3.8/5 TripAdvisor (104); 7.7/10 (8)",
+      "beach": "400 m",
+      "seaTemp": 26.9,
+      "lat": 40,
+      "lon": 23.38,
+      "url": "https://aries.mk/smestuvanje/hotel-bellagio-fourka/",
+      "notes": "Two consecutive 7-night quotes €1,020+986; €70 tax, €360.50 flight, €93–98 transfer. Same room not guaranteed; return booking unverified."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Nirvana Beach",
+      "resort": "Theologos, Rhodes",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2665,
+      "groupPrice": 5330,
+      "status": "package",
+      "rating": "80% HC, 4.8/6 (97)",
+      "beach": "100 m",
+      "seaTemp": 27.2,
+      "lat": 36.38,
+      "lon": 28.04,
+      "url": "https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "€5,190 group + €140 tax. Possible €8/day A/C (reserve €112/pair), so ≈€2,777 total. Windy pebbly beach. 16–30 Aug ≈€2,685 incl tax."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Koni Village",
+      "resort": "Stalida, Crete",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2766,
+      "groupPrice": 5532,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.3,
+      "lat": 35.29,
+      "lon": 25.43,
+      "url": "https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "Listed group total €5,392 + €140 tax; live confirmation timed out. Status is unconfirmed listing, not a one-room verified rate."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Fantasy",
+      "resort": "Kolymbia, Rhodes",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2803.5,
+      "groupPrice": 5607,
+      "status": "package",
+      "rating": "87% HC, 5/6 (2,345)",
+      "beach": "1.8 km, free shuttle",
+      "seaTemp": 28.2,
+      "lat": 36.25,
+      "lon": 28.16,
+      "url": "https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Palmariva Beach Hotel",
+      "resort": "Eretria, Evia",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2852.5,
+      "groupPrice": 5705,
+      "status": "estimate",
+      "rating": "8.2/10 (1,245+); 77% HC",
+      "beach": "0 m, private sandy beach",
+      "seaTemp": 26.4,
+      "lat": 38.39,
+      "lon": 23.8,
+      "url": "https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2",
+      "notes": "Two AI doubles €2,331/pair; €140 tax, €246.50 listed flight, €135 sedan or €188 minivan return transfer. Total €2,853–2,906 before bags. [Transfer](https://aristevo.com/en/transfers/chalkida/athens-airport-to-eretria)."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Rethymno Village",
+      "resort": "Rethymno, Crete",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 3070,
+      "groupPrice": 6140,
+      "status": "near-miss",
+      "rating": "91% HC (835)",
+      "beach": "150–250 m",
+      "seaTemp": 26.3,
+      "lat": 35.37,
+      "lon": 24.53,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "€6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price. Hersonissos regional sea proxy."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "AMH Hotel",
+      "resort": "Durrës / Golem",
+      "start": null,
+      "end": null,
+      "price": 2408,
+      "groupPrice": 4816,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Published AI tariff ~€1,991 per couple, +€358 listed flight and €59 transfer, but stock/date-specific fare were not confirmed. Not a qualifying quote."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "Marbella Beach Hotel",
+      "resort": "Golem",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2678,
+      "groupPrice": 5356,
+      "status": "package",
+      "rating": "7.8/10 (627)",
+      "beach": "25 m; private sandy beach",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=243732",
+      "notes": "€5,356 group; two rooms, direct flights both ways and AI/transfer. Local taxes extra if applicable. [Reviews](https://www.booking.com/hotel/al/marbella-beach.en-gb.html)."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "Alvin Comfort",
+      "resort": "Durrës / Golem",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2775.47,
+      "groupPrice": 5550.94,
+      "status": "estimate",
+      "rating": "9.0/10 (261)",
+      "beach": "60–200 m; private section",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://www.jeka.ro/alvin-comfort_43379.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0",
+      "notes": "Two rooms €4,498 group. €358/pair listed direct flights; €59/pair [airport taxi](https://tiranainternationalairport.com/tirana-international-airport-transfers/taxi/); €109.47/pair possible local tax. Final flight/transfer not booked."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "Delight Hotel & Spa",
+      "resort": "Golem",
+      "start": "2027-08-10",
+      "end": "2027-08-24",
+      "price": 2966,
+      "groupPrice": 5932,
+      "status": "package",
+      "rating": "77.5% HC, 4.8/6 (16)",
+      "beach": "250–300 m public; ~600 m private, shuttle",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=239504",
+      "notes": "€5,932 group for two suites, one stop each way. Local tax extra if applicable. Hotel owner describes private concession ~600m away."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "Fafa Beach Hotel",
+      "resort": "Golem",
+      "start": "2027-08-04",
+      "end": "2027-08-18",
+      "price": 2990,
+      "groupPrice": 5980,
+      "status": "package",
+      "rating": "63.1% HC, 4.6/6 (6)",
+      "beach": "0 m, private sandy beach",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=276440",
+      "notes": "€5,980 group, two doubles, connecting. Local tax may push above ceiling."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "hotel": "Hylatio Tourist Village",
+      "resort": "Pissouri",
+      "start": "2027-08-11",
+      "end": "2027-08-25",
+      "price": 2777.73,
+      "groupPrice": 5555.45,
+      "status": "package",
+      "rating": "8.6/10 (222); 44% HC, 3.4/6 (31)",
+      "beach": "500 m",
+      "seaTemp": 28,
+      "lat": 34.67,
+      "lon": 32.72,
+      "url": "https://www.holidaycheck.at/ho/angebote-hylatio-tourist-village/277edcea-f88e-3853-acae-5a5a958b8be0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "€5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "hotel": "Penelope Beach",
+      "resort": "Protaras / Pernera",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2922,
+      "groupPrice": 5844,
+      "status": "package",
+      "rating": "7.9/10 (291); 63% HC (8)",
+      "beach": "50 m / 2–3 min walk",
+      "seaTemp": 28.7,
+      "lat": 35.03,
+      "lon": 34.03,
+      "url": "https://www.holidaycheck.at/ho/angebote-penelope-beach-hotel/d8d90c79-01f7-3f33-bdee-1c56c3ed9f20/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
+      "notes": "€5,844 group, L'TUR 2 studios, one stop each way, transfer/baggage included. Reserve up to €70 tax/pair. 17–31 Aug €2,970; [reviews](https://www.booking.com/hotel/cy/penelope-beach.html) and [AI examples](https://joinup.cz/en/hotel/60045)."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "hotel": "Akamanthea Holiday Village",
+      "resort": "Polis",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "near-miss",
+      "rating": "91% HC",
+      "beach": "Not verified",
+      "seaTemp": 28,
+      "lat": 35.04,
+      "lon": 32.42,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Some operators AI light, others full AI; exact seller inclusion not verified. Pissouri sea figure is a regional proxy."
+    },
+    {
+      "country": "Croatia",
+      "slug": "croatia",
+      "hotel": "Hotel Hvar",
+      "resort": "Jelsa, Hvar",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2894.6,
+      "groupPrice": 5789.2,
+      "status": "estimate",
+      "rating": "97% HC, 4.9/6 (105); 7.7/10 (552)",
+      "beach": "100–200 m, public pebble/sand",
+      "seaTemp": 25.1,
+      "lat": 43.16,
+      "lon": 16.69,
+      "url": "https://www.hofer-reisen.at/at/hotels/hotel-hvar-a1708-o",
+      "notes": "AI 2 rooms €4,622 group verified; €868 flights listed, €60 airport shuttle, €67.20 ferry (2026 tariff), €60 taxi, €112 [local tax](https://tzjelsa.hr/wp-content/uploads/2026/05/Odluka-o-visini-turisticke-pristojbe-za-2027.g.-za-TZO-Jelsa.pdf). [2027 ferry timetable draft](https://agencija-zolpp.hr/wp-content/uploads/2025/12/T-635-Stari-Grad-Split-2027.pdf); final flight/ferry not confirmed."
+    },
+    {
+      "country": "Croatia",
+      "slug": "croatia",
+      "hotel": "Hotel Donat",
+      "resort": "Zadar",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2900,
+      "groupPrice": 5800,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "100 m",
+      "seaTemp": 26.1,
+      "lat": 44.12,
+      "lon": 15.23,
+      "url": "https://www.hrvaska.net/en/hotels/zadar/hotel-donat.htm",
+      "notes": "Tariff hotel €5,222/group; €140 tax, €444 listed flights before taxi/bus. Approx €2,900/pair, room stock not verified."
+    },
+    {
+      "country": "Malta",
+      "slug": "malta",
+      "hotel": "Regional advertised price floor",
+      "resort": "St Paul's Bay (representative)",
+      "start": null,
+      "end": null,
+      "price": 3096,
+      "groupPrice": 6192,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.5,
+      "lat": 35.95,
+      "lon": 14.41,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Montenegro",
+      "slug": "montenegro",
+      "hotel": "Regional advertised price floor",
+      "resort": "Budva (representative)",
+      "start": null,
+      "end": null,
+      "price": 3454,
+      "groupPrice": 6908,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26,
+      "lat": 42.29,
+      "lon": 18.84,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Italy",
+      "slug": "italy",
+      "hotel": "Athena Sicily – AI light",
+      "resort": "Sicily (representative)",
+      "start": null,
+      "end": null,
+      "price": 3064,
+      "groupPrice": 6128,
+      "status": "near-miss",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.8,
+      "lat": 37.5,
+      "lon": 15.09,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "France",
+      "slug": "france",
+      "hotel": "No qualifying quote found",
+      "resort": "Nice (representative)",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 25.5,
+      "lat": 43.7,
+      "lon": 7.27,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Country screened; no qualifying exact-August price found."
+    },
+    {
+      "country": "Portugal",
+      "slug": "portugal",
+      "hotel": "No qualifying quote found",
+      "resort": "Algarve (representative)",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 20.7,
+      "lat": 37.09,
+      "lon": -8.25,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Country screened; no qualifying exact-August price found."
+    },
+    {
+      "country": "Slovenia",
+      "slug": "slovenia",
+      "hotel": "No qualifying quote found",
+      "resort": "Portorož",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.1,
+      "lat": 45.51,
+      "lon": 13.59,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Country screened; no qualifying exact-August price found."
+    },
+    {
+      "country": "Sri Lanka",
+      "slug": "sri-lanka",
+      "hotel": "Regional advertised price floor",
+      "resort": "Bentota (representative)",
+      "start": null,
+      "end": null,
+      "price": 3282,
+      "groupPrice": 6564,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 27.8,
+      "lat": 6.42,
+      "lon": 79.99,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Thailand",
+      "slug": "thailand",
+      "hotel": "Regional advertised price floor",
+      "resort": "Phuket (representative)",
+      "start": null,
+      "end": null,
+      "price": 3842,
+      "groupPrice": 7684,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29.4,
+      "lat": 7.89,
+      "lon": 98.3,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Vietnam",
+      "slug": "vietnam",
+      "hotel": "Regional advertised price floor",
+      "resort": "Nha Trang (representative)",
+      "start": null,
+      "end": null,
+      "price": 3930,
+      "groupPrice": 7860,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.4,
+      "lat": 12.24,
+      "lon": 109.19,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Indonesia",
+      "slug": "indonesia",
+      "hotel": "Regional advertised price floor",
+      "resort": "Nusa Dua (representative)",
+      "start": null,
+      "end": null,
+      "price": 5370,
+      "groupPrice": 10740,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.3,
+      "lat": -8.8,
+      "lon": 115.23,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Maldives",
+      "slug": "maldives",
+      "hotel": "Regional advertised price floor",
+      "resort": "Malé (representative)",
+      "start": null,
+      "end": null,
+      "price": 5770,
+      "groupPrice": 11540,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29,
+      "lat": 4.18,
+      "lon": 73.51,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Malaysia",
+      "slug": "malaysia",
+      "hotel": "Regional advertised price floor",
+      "resort": "Redang (representative)",
+      "start": null,
+      "end": null,
+      "price": 8198,
+      "groupPrice": 16396,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29.8,
+      "lat": 5.78,
+      "lon": 103.01,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "United Arab Emirates",
+      "slug": "uae",
+      "hotel": "No qualifying quote found",
+      "resort": "Ras al Khaimah",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 33,
+      "lat": 25.79,
+      "lon": 55.94,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Country screened; no qualifying exact-August price found."
+    },
+    {
+      "country": "United Arab Emirates",
+      "slug": "uae",
+      "hotel": "Radisson Resort Marjan Island",
+      "resort": "Ras al Khaimah",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2955.79,
+      "groupPrice": 5911.58,
+      "status": "near-miss",
+      "rating": "7.5/10 (4,898); 42% HC (12)",
+      "beach": "Beachfront",
+      "seaTemp": 33,
+      "lat": 25.67,
+      "lon": 55.74,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "One-couple advertised actual price, but overnight flight arrives next day, reducing physical nights; taxes would also exceed cap. Construction reports."
+    },
+    {
+      "country": "United Arab Emirates",
+      "slug": "uae",
+      "hotel": "BM Beach Hotel",
+      "resort": "Ras al Khaimah",
+      "start": null,
+      "end": null,
+      "price": 2852,
+      "groupPrice": 5704,
+      "status": "floor",
+      "rating": "77% HC, 4.4/6 (168); 6.4/10 Booking",
+      "beach": "Beachfront",
+      "seaTemp": 33,
+      "lat": 25.76,
+      "lon": 55.93,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised one-room price only; date, room stock, full AI and transfers unconfirmed."
+    },
+    {
+      "country": "Oman",
+      "slug": "oman",
+      "hotel": "Regional advertised price floor",
+      "resort": "Muscat (representative)",
+      "start": null,
+      "end": null,
+      "price": 4252,
+      "groupPrice": 8504,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 30.2,
+      "lat": 23.6,
+      "lon": 58.4,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Qatar",
+      "slug": "qatar",
+      "hotel": "Regional advertised price floor",
+      "resort": "Doha (representative)",
+      "start": null,
+      "end": null,
+      "price": 5330,
+      "groupPrice": 10660,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 34.4,
+      "lat": 25.29,
+      "lon": 51.53,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Dominican Republic",
+      "slug": "dominican-republic",
+      "hotel": "Regional advertised price floor",
+      "resort": "Punta Cana (representative)",
+      "start": null,
+      "end": null,
+      "price": 3980,
+      "groupPrice": 7960,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.9,
+      "lat": 18.58,
+      "lon": -68.37,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Mexico",
+      "slug": "mexico",
+      "hotel": "Regional advertised price floor",
+      "resort": "Cancún (representative)",
+      "start": null,
+      "end": null,
+      "price": 4144,
+      "groupPrice": 8288,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29.5,
+      "lat": 21.14,
+      "lon": -86.78,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Mexico",
+      "slug": "mexico",
+      "hotel": "Hotel Imperial Las Perlas",
+      "resort": "Cancún",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 3061,
+      "groupPrice": 6122,
+      "status": "near-miss",
+      "rating": "6.8/10 (1,001)",
+      "beach": "Public beach ~3 min; hotel beach poor swimming reviews",
+      "seaTemp": 29.5,
+      "lat": 21.15,
+      "lon": -86.79,
+      "url": "https://www.expedia.at/Cancun-Hotels-HOTEL-IMPERIAL-LAS-PERLAS.h41525348.Hotel-Beschreibung?chkin=2027-08-16&chkout=2027-08-30&rooms=2&rm1=a2&rm2=a2",
+      "notes": "Two AI rooms €2,909 group, tax included; €2,782 group airfare arrives Aug17 so not 14 nights. Same-day airfare €3,213 group yields €3,061/couple before transfers and visitor tax. Not qualifying."
+    },
+    {
+      "country": "Costa Rica",
+      "slug": "costa-rica",
+      "hotel": "Regional advertised price floor",
+      "resort": "Guanacaste (representative)",
+      "start": null,
+      "end": null,
+      "price": 5406,
+      "groupPrice": 10812,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.9,
+      "lat": 10.55,
+      "lon": -85.7,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor."
+    },
+    {
+      "country": "Georgia",
+      "slug": "georgia",
+      "hotel": "No qualifying quote found",
+      "resort": "Batumi",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 26.8,
+      "lat": 41.65,
+      "lon": 41.64,
+      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
+      "notes": "Country screened; no qualifying exact-August price found."
+    }
+  ],
+  "countries": [
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Jupiter",
+          "temp": 25.6,
+          "url": "https://seatemperature.net/monthly/jupiter-sea-temperature-in-august-10041"
+        },
+        {
+          "resort": "Mamaia",
+          "temp": 25.2,
+          "url": "https://seatemperature.info/august/mamaia-water-temperature.html"
+        },
+        {
+          "resort": "Saturn",
+          "temp": 25.3,
+          "url": "https://seatemperature.info/august/saturn-water-temperature.html"
+        },
+        {
+          "resort": "Neptun / Olimp",
+          "temp": 25.3,
+          "url": "https://seatemperature.info/august/neptun-water-temperature.html"
+        }
+      ],
+      "notes": "Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Lloret de Mar",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/lloret-de-mar-water-temperature.html"
+        },
+        {
+          "resort": "Mallorca",
+          "temp": 26.9,
+          "url": "https://seatemperature.info/august/majorca-water-temperature.html"
+        },
+        {
+          "resort": "Fuerteventura",
+          "temp": 22.5,
+          "url": "https://seatemperature.info/august/fuerteventura-water-temperature.html"
+        }
+      ],
+      "notes": "Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/)."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Hersonissos",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/hersonissos-water-temperature.html"
+        },
+        {
+          "resort": "Malia",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/malia-water-temperature.html"
+        },
+        {
+          "resort": "Faliraki",
+          "temp": 28.1,
+          "url": "https://seatemperature.info/august/faliraki-water-temperature.html"
+        },
+        {
+          "resort": "Theologos",
+          "temp": 27.2,
+          "url": "https://seatemperature.info/august/theologos-water-temperature.html"
+        },
+        {
+          "resort": "Kolymbia",
+          "temp": 28.2,
+          "url": "https://seatemperature.info/august/kolymbia-water-temperature.html"
+        },
+        {
+          "resort": "Kanoni",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/kanoni-water-temperature.html"
+        },
+        {
+          "resort": "Skala Fourkas",
+          "temp": 26.9,
+          "url": "https://seatemperature.info/august/skala-fourkas-water-temperature.html"
+        },
+        {
+          "resort": "Eretria",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/eretria-water-temperature.html"
+        }
+      ],
+      "notes": "Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Golem",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/golem-water-temperature.html"
+        },
+        {
+          "resort": "Durrës",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/durres-water-temperature.html"
+        }
+      ],
+      "notes": "Warmer Adriatic alternative outside EU. Package local taxes not verified for 2027; Alvin estimate reserves €109/couple, using [Durrës municipal draft 2026](https://durres.gov.al/wp-content/uploads/2025/12/Projektvendim-per-sistemin-e-taksave-2026-ne-qytetin-e-Durresit-23.12.2025.pdf#page=10)."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Pissouri",
+          "temp": 28,
+          "url": "https://seatemperature.info/august/pissouri-water-temperature.html"
+        },
+        {
+          "resort": "Protaras",
+          "temp": 28.7,
+          "url": "https://seatemperature.info/august/protaras-water-temperature.html"
+        }
+      ],
+      "notes": "Warmest Mediterranean option researched. Possible new 2027 tourism levy not finalized; reserve up to €70/couple, [report](https://en.philenews.com/insider/cyprus-delays-implementation-carbon-tax-tourist-accommodation-levy/)."
+    },
+    {
+      "country": "Croatia",
+      "slug": "croatia",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Jelsa, Hvar",
+          "temp": 25.1,
+          "url": "https://seatemperature.info/august/jelsa-water-temperature.html"
+        },
+        {
+          "resort": "Zadar",
+          "temp": 26.1,
+          "url": "https://seatemperature.info/august/zadar-water-temperature.html"
+        }
+      ],
+      "notes": "Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds time and requires matched flight schedule."
+    },
+    {
+      "country": "Malta",
+      "slug": "malta",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Malta",
+          "temp": 26.5,
+          "url": "https://www.firstmalta.com/sea-temperature/"
+        }
+      ],
+      "notes": "€2,968 one-couple advertised floor plus projected 2027 tourist levy €128 per couple = €3,096. Urlaubsguru group floor €3,075.50/pair before levy. No confirmed under-cap alternative."
+    },
+    {
+      "country": "Montenegro",
+      "slug": "montenegro",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Budva",
+          "temp": 26,
+          "url": "https://seatemperature.info/august/budva-water-temperature.html"
+        },
+        {
+          "resort": "Ulcinj",
+          "temp": 25.2,
+          "url": "https://seatemperature.info/august/ulcinj-water-temperature.html"
+        }
+      ],
+      "notes": "Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap."
+    },
+    {
+      "country": "Italy",
+      "slug": "italy",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Catania, Sicily",
+          "temp": 26.8,
+          "url": "https://seatemperature.info/august/catania-water-temperature.html"
+        },
+        {
+          "resort": "Tropea, Calabria",
+          "temp": 27.5,
+          "url": "https://seatemperature.info/august/tropea-water-temperature.html"
+        },
+        {
+          "resort": "Rimini",
+          "temp": 26.4,
+          "url": "https://seatemperature.info/august/rimini-water-temperature.html"
+        }
+      ],
+      "notes": "€3,064 Athena Sicily advertised floor before taxes, but found AI light with meal-time drinks only, not full AI. Southern Italian true-AI hotel-only quotes above €3,500 per couple. Warm water, keep watching."
+    },
+    {
+      "country": "France",
+      "slug": "france",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Nice",
+          "temp": 25.5,
+          "url": "https://seatemperature.info/august/nice-water-temperature.html"
+        },
+        {
+          "resort": "Marseille",
+          "temp": 23.2,
+          "url": "https://seatemperature.info/august/marseille-water-temperature.html"
+        }
+      ],
+      "notes": "No verified qualifying under-cap full-AI package or independent match. Mediterranean sea varies considerably by coast."
+    },
+    {
+      "country": "Portugal",
+      "slug": "portugal",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Algarve",
+          "temp": 20.7,
+          "url": "https://seatemperature.info/august/algarve-water-temperature.html"
+        }
+      ],
+      "notes": "Prior broad-window package floor €3,126 not strict August. AP Victoria Sport & Beach Aug29–Sep12 was €4,364 and misses dates. No qualifying package; Atlantic sea generally cooler."
+    },
+    {
+      "country": "Slovenia",
+      "slug": "slovenia",
+      "eu": true,
+      "sea": [
+        {
+          "resort": "Portorož",
+          "temp": 26.1,
+          "url": "https://seatemperature.info/august/portoroz-water-temperature.html"
+        },
+        {
+          "resort": "Piran",
+          "temp": 26,
+          "url": "https://seatemperature.info/august/piran-water-temperature.html"
+        }
+      ],
+      "notes": "No verified AI beach offer from Vienna at cap. Independent [historical climate](https://www.klimatabelle.info/europa/slowenien/portoroz-portorose/wassertemperatur) reports 25.8°C in Portorož."
+    },
+    {
+      "country": "Sri Lanka",
+      "slug": "sri-lanka",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Bentota, southwest",
+          "temp": 27.8,
+          "url": "https://seatemperature.info/august/bentota-water-temperature.html"
+        },
+        {
+          "resort": "Trincomalee, east",
+          "temp": 28.8,
+          "url": "https://seatemperature.info/august/trincomalee-water-temperature.html"
+        }
+      ],
+      "notes": "Traditional southwest monsoon; east coast usually more favorable in August. [Official climate overview](https://www.srilanka.travel/weather-climate). Regional advertised floor €3,282; 4-adult screen €3,714/couple."
+    },
+    {
+      "country": "Thailand",
+      "slug": "thailand",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Phuket",
+          "temp": 29.4,
+          "url": "https://seatemperature.info/august/phuket-water-temperature.html"
+        }
+      ],
+      "notes": "Warm water but west coast wet season/rough surf; [Tourism Authority August](https://www.tourismthailand.org/Articles/thailand-august). Group advertised floor €3,892/couple."
+    },
+    {
+      "country": "Vietnam",
+      "slug": "vietnam",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Nha Trang",
+          "temp": 28.4,
+          "url": "https://seatemperature.info/august/nha-trang-water-temperature.html"
+        }
+      ],
+      "notes": "Nha Trang generally sunny before September rains per [Vietnam Tourism](https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/). No genuine AI under cap."
+    },
+    {
+      "country": "Indonesia",
+      "slug": "indonesia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Nusa Dua, Bali",
+          "temp": 26.3,
+          "url": "https://seatemperature.info/august/nusa-dua-water-temperature.html"
+        }
+      ],
+      "notes": "Bali dry season Apr–Oct, [official tourism climate](https://www.indonesia.travel/in/en/general-information/weather-climate-seasons). Group advertised floor €6,300/couple."
+    },
+    {
+      "country": "Maldives",
+      "slug": "maldives",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Malé",
+          "temp": 29,
+          "url": "https://seatemperature.info/august/male-water-temperature.html"
+        }
+      ],
+      "notes": "Southwest monsoon May–Oct, [official tourism travel info](https://visitmaldives.com/en/maldives/travel-information). Group advertised floor €6,040/couple."
+    },
+    {
+      "country": "Malaysia",
+      "slug": "malaysia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Redang",
+          "temp": 29.8,
+          "url": "https://seatemperature.info/august/redang-water-temperature.html"
+        },
+        {
+          "resort": "Langkawi",
+          "temp": 30.2,
+          "url": "https://seatemperature.info/august/langkawi-water-temperature.html"
+        }
+      ],
+      "notes": "East coast relatively favorable in August, [Malaysian meteorological service](https://www.met.gov.my/en/pendidikan/fenomena-cuaca/). No verified under-cap full AI."
+    },
+    {
+      "country": "United Arab Emirates",
+      "slug": "uae",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Ras al Khaimah",
+          "temp": 33,
+          "url": "https://seatemperature.info/august/ras-al-khaimah-water-temperature.html"
+        }
+      ],
+      "notes": "Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/couple but not beach. Ras Al Khaimah advertised €3,402/couple group; Ajman €3,394. No strict 14-night beachfront match."
+    },
+    {
+      "country": "Oman",
+      "slug": "oman",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Muscat",
+          "temp": 30.2,
+          "url": "https://seatemperature.info/august/muscat-water-temperature.html"
+        },
+        {
+          "resort": "Salalah",
+          "temp": 24.1,
+          "url": "https://seatemperature.info/august/salalah-water-temperature.html"
+        }
+      ],
+      "notes": "Muscat hot; Salalah Khareef sea turbulence, [Civil Defence advises against beach swimming](https://cdaa.gov.om/wp-content/uploads/2023/08/KH-EN.pdf#page=8). Group advertised floor €5,258/couple."
+    },
+    {
+      "country": "Qatar",
+      "slug": "qatar",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Doha",
+          "temp": 34.4,
+          "url": "https://seatemperature.info/august/doha-water-temperature.html"
+        }
+      ],
+      "notes": "Very hot (~41°C average daytime high); group advertised floor €5,128/couple. Two-person and four-person displayed floors vary; no beach package within cap."
+    },
+    {
+      "country": "Dominican Republic",
+      "slug": "dominican-republic",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Punta Cana",
+          "temp": 28.9,
+          "url": "https://seatemperature.info/august/punta-cana-water-temperature.html"
+        }
+      ],
+      "notes": "Hurricane season; no verified package within budget."
+    },
+    {
+      "country": "Mexico",
+      "slug": "mexico",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Cancún",
+          "temp": 29.5,
+          "url": "https://seatemperature.info/august/cancun-water-temperature.html"
+        }
+      ],
+      "notes": "Caribbean hurricane season. Lowest displayed package €4,144/couple. Independent hotel price quoted, but matching cheap outbound lands a day late, shortening stay."
+    },
+    {
+      "country": "Costa Rica",
+      "slug": "costa-rica",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Guanacaste",
+          "temp": 28.9,
+          "url": "https://seatemperature.info/august/guanacaste-water-temperature.html"
+        }
+      ],
+      "notes": "Rainy season; one-couple advertised floor €5,406, earlier four-adult floor €6,358/couple. No confirmed under-cap match."
+    },
+    {
+      "country": "Georgia",
+      "slug": "georgia",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Batumi",
+          "temp": 26.8,
+          "url": "https://seatemperature.info/august/batumi-water-temperature.html"
+        }
+      ],
+      "notes": "Warm Black Sea; no verified full AI package within cap."
+    }
+  ]
+}

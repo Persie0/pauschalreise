@@ -1,0 +1,112 @@
+# Greece
+
+[All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
+
+Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+
+## August sea temperature
+
+| Resort area | Historical mean | Source |
+|---|---:|---|
+| Hersonissos | 26.3°C | [Historical data](https://seatemperature.info/august/hersonissos-water-temperature.html) |
+| Malia | 26.3°C | [Historical data](https://seatemperature.info/august/malia-water-temperature.html) |
+| Faliraki | 28.1°C | [Historical data](https://seatemperature.info/august/faliraki-water-temperature.html) |
+| Theologos | 27.2°C | [Historical data](https://seatemperature.info/august/theologos-water-temperature.html) |
+| Kolymbia | 28.2°C | [Historical data](https://seatemperature.info/august/kolymbia-water-temperature.html) |
+| Kanoni | 26.4°C | [Historical data](https://seatemperature.info/august/kanoni-water-temperature.html) |
+| Skala Fourkas | 26.9°C | [Historical data](https://seatemperature.info/august/skala-fourkas-water-temperature.html) |
+| Eretria | 26.4°C | [Historical data](https://seatemperature.info/august/eretria-water-temperature.html) |
+
+Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage.
+
+## Findings
+
+| Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
+|---|---|---:|---:|---|---|---|---:|
+| [Evi](https://www.restplatzboerse.at/hotel/8105/?adult=2&board=5&ddate=2027-08-01&depap=VIE&dur=14&ibe=package&rdate=2027-08-31&srtHot=price&trans=1) | 12–26 Aug | €2,155 | €4,310 | One room only | 17% HC, 1.8/6 (335) | 800 m | 28.1°C |
+| [Hotel Ilios](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR&aid=9405) | 12–26 Aug | €2,301.88 | €4,603.75 | Confirmed four-person package | 57% HC, 3.9/6 (70) | 400 m | 26.3°C |
+| [Porto Plazza](https://www.holidaycheck.at/ho/angebote-porto-plazza-hotel/b85dee3d-a9b3-3b89-bf2d-18adeebeb474/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,396.5 | €4,792.99 | Confirmed four-person package | 56% HC, 3.4/6 (54) | 50 m | 26.3°C |
+| [Triton](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR) | 16–30 Aug | €2,400.86 | €4,801.72 | Confirmed four-person package | 51% HC, 3.6/6 (513) | 300–500 m | 26.3°C |
+| [Hellinis](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR) | 17–31 Aug | €2,443.62 | €4,887.24 | Confirmed four-person package | 65% HC, 3.8/6 (11) | 600 m | 26.4°C |
+| [Summer Dream](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,463 | €4,926 | One room only | 46% HC, 3.5/6 (106) | 500–800 m | 27.2°C |
+| [Bellagio](https://aries.mk/smestuvanje/hotel-bellagio-fourka/) | 14–28 Aug | €2,530 | €5,060 | Independent estimate | 3.8/5 TripAdvisor (104); 7.7/10 (8) | 400 m | 26.9°C |
+| [Nirvana Beach](https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,665 | €5,330 | Confirmed four-person package | 80% HC, 4.8/6 (97) | 100 m | 27.2°C |
+| [Koni Village](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,766 | €5,532 | Advertised / tariff floor | Not verified | Not verified | 26.3°C |
+| [Fantasy](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 17–31 Aug | €2,803.5 | €5,607 | Confirmed four-person package | 87% HC, 5/6 (2,345) | 1.8 km, free shuttle | 28.2°C |
+| [Palmariva Beach Hotel](https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2) | 17–31 Aug | €2,852.5 | €5,705 | Independent estimate | 8.2/10 (1,245+); 77% HC | 0 m, private sandy beach | 26.4°C |
+| [Rethymno Village](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €3,070 | €6,140 | Not qualifying | 91% HC (835) | 150–250 m | 26.3°C |
+
+## Details and caveats
+
+### Evi
+
+- **€2,155 per couple**, One room only; 12–26 Aug.
+- One couple €2,085 + €70 tax; second room not checked; avoid very poor reviews.
+- [Provider / search link](https://www.restplatzboerse.at/hotel/8105/?adult=2&board=5&ddate=2027-08-01&depap=VIE&dur=14&ibe=package&rdate=2027-08-31&srtHot=price&trans=1)
+
+### Hotel Ilios
+
+- **€2,301.88 per couple**, Confirmed four-person package; 12–26 Aug.
+- €4,463.75 for four + €140 group tax; one connection each way.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR&aid=9405)
+
+### Porto Plazza
+
+- **€2,396.5 per couple**, Confirmed four-person package; 12–26 Aug.
+- €4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights.
+- [Provider / search link](https://www.holidaycheck.at/ho/angebote-porto-plazza-hotel/b85dee3d-a9b3-3b89-bf2d-18adeebeb474/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
+
+### Triton
+
+- **€2,400.86 per couple**, Confirmed four-person package; 16–30 Aug.
+- €4,661.72 group + €140 tax, connection each way. Regional search link.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR)
+
+### Hellinis
+
+- **€2,443.62 per couple**, Confirmed four-person package; 17–31 Aug.
+- €4,747.24 group + €140 tax; direct flights. Regional search link.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR)
+
+### Summer Dream
+
+- **€2,463 per couple**, One room only; 16–30 Aug.
+- €2,393 + tax one double; avoid if quality important.
+- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+
+### Bellagio
+
+- **€2,530 per couple**, Independent estimate; 14–28 Aug.
+- Two consecutive 7-night quotes €1,020+986; €70 tax, €360.50 flight, €93–98 transfer. Same room not guaranteed; return booking unverified.
+- [Provider / search link](https://aries.mk/smestuvanje/hotel-bellagio-fourka/)
+
+### Nirvana Beach
+
+- **€2,665 per couple**, Confirmed four-person package; 12–26 Aug.
+- €5,190 group + €140 tax. Possible €8/day A/C (reserve €112/pair), so ≈€2,777 total. Windy pebbly beach. 16–30 Aug ≈€2,685 incl tax.
+- [Provider / search link](https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
+
+### Koni Village
+
+- **€2,766 per couple**, Advertised / tariff floor; 12–26 Aug.
+- Listed group total €5,392 + €140 tax; live confirmation timed out. Status is unconfirmed listing, not a one-room verified rate.
+- [Provider / search link](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
+
+### Fantasy
+
+- **€2,803.5 per couple**, Confirmed four-person package; 17–31 Aug.
+- Direct Austrian, 23kg; €5,467 group + €140 tax. 16–30 Aug €2,817.
+- [Provider / search link](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
+
+### Palmariva Beach Hotel
+
+- **€2,852.5 per couple**, Independent estimate; 17–31 Aug.
+- Two AI doubles €2,331/pair; €140 tax, €246.50 listed flight, €135 sedan or €188 minivan return transfer. Total €2,853–2,906 before bags. [Transfer](https://aristevo.com/en/transfers/chalkida/athens-airport-to-eretria).
+- [Provider / search link](https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2)
+
+### Rethymno Village
+
+- **€3,070 per couple**, Not qualifying; 16–30 Aug.
+- €6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price. Hersonissos regional sea proxy.
+- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+

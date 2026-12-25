@@ -1,0 +1,65 @@
+# Spain
+
+[All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
+
+Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+
+## August sea temperature
+
+| Resort area | Historical mean | Source |
+|---|---:|---|
+| Lloret de Mar | 25.6°C | [Historical data](https://seatemperature.info/august/lloret-de-mar-water-temperature.html) |
+| Mallorca | 26.9°C | [Historical data](https://seatemperature.info/august/majorca-water-temperature.html) |
+| Fuerteventura | 22.5°C | [Historical data](https://seatemperature.info/august/fuerteventura-water-temperature.html) |
+
+Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/).
+
+## Findings
+
+| Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
+|---|---|---:|---:|---|---|---|---:|
+| [htop Palm Beach & Spa](https://www.hoo.travel/hotel/htop-palm-beach?id=e01b2dae-d4b6-4b3e-8895-fddee8d0cf32&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,038.48 | €4,076.96 | Independent estimate | 7.0/10 (830); 59% HC | 700–750 m | 25.6°C |
+| [BLUESEA Montevista Hawai](https://www.jump2spain.com/en/booking-deal/36525/all-inclusive-hotel-in-lloret-de-mar-for-2027) | 16–30 Aug | €2,350.48 | €4,700.96 | Independent estimate | 6.5/10 (2,456); 43% HC | 600 m–1.1 km uphill | 25.6°C |
+| [Castillo Beach](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 7–21 Aug | €2,398.57 | €4,797.14 | Not qualifying | 35% HC | Not verified | 22.5°C |
+| [MLL Caribbean Bay](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,416.26 | €4,832.52 | Not qualifying | 46% HC | Not verified | 26.9°C |
+| [GHT Oasis Park & Spa](https://www.hoo.travel/hotel/hotel-ght-oasis-park-spa?id=cd18470b-e40d-4d3e-972c-3748eba46b3d&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,890.96 | €5,781.92 | Independent estimate | 79% HC, 4.6/6 (132) | 400 m | 25.6°C |
+| [htop Amatista](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €3,117 | €6,234 | Not qualifying | 8.1/10 | 50–100 m | 25.6°C |
+
+## Details and caveats
+
+### htop Palm Beach & Spa
+
+- **€2,038.48 per couple**, Independent estimate; 16–30 Aug.
+- Hotel €1,658 nonrefundable single double; refundable total €2,221.48. Second room not confirmed; price calculation €294 flight, €68 shuttle, €18.48 tax.
+- [Provider / search link](https://www.hoo.travel/hotel/htop-palm-beach?id=e01b2dae-d4b6-4b3e-8895-fddee8d0cf32&from=2027-08-16&to=2027-08-30&adults=2)
+
+### BLUESEA Montevista Hawai
+
+- **€2,350.48 per couple**, Independent estimate; 16–30 Aug.
+- Two AI doubles €3,940 total, flight, transfer and tax estimated; low reviews.
+- [Provider / search link](https://www.jump2spain.com/en/booking-deal/36525/all-inclusive-hotel-in-lloret-de-mar-for-2027)
+
+### Castillo Beach
+
+- **€2,398.57 per couple**, Not qualifying; 7–21 Aug.
+- Only one apartment price; cooler sea, poor ratings; not qualifying.
+- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+
+### MLL Caribbean Bay
+
+- **€2,416.26 per couple**, Not qualifying; 16–30 Aug.
+- One double; local alcohol restrictions; not verified genuine unrestricted AI.
+- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+
+### GHT Oasis Park & Spa
+
+- **€2,890.96 per couple**, Independent estimate; 16–30 Aug.
+- Refundable €2,492 hotel double; second room not confirmed; €294 flight + €68 shuttle + €36.96 tax.
+- [Provider / search link](https://www.hoo.travel/hotel/hotel-ght-oasis-park-spa?id=cd18470b-e40d-4d3e-972c-3748eba46b3d&from=2027-08-16&to=2027-08-30&adults=2)
+
+### htop Amatista
+
+- **€3,117 per couple**, Not qualifying; —.
+- Package above ceiling before local tax; monitor.
+- [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+
