@@ -32,3 +32,83 @@ test('country and resort display labels localize while preserving hotel names',(
 test('Austrian German numeric and date formatting',()=>{assert.equal(ratingLabel('8.6/10 (1,245+)'),'8,6/10 (1.245+)');assert.equal(beachLabel('1.8 km, free shuttle'),'1,8 km, kostenloser Shuttle');assert.equal(temperatureLabel(25.6),'25,6 °C');assert.match(money(2181.48),/2\.181,48/);assert.match(dateLabel('2027-08-16'),/16\. Aug\. 2027/);});
 test('updated or unknown notes use clearly marked original text, not stale translations',()=>{assert.equal(noteLabel('Original text',{'Original text':'Übersetzung'}),'Übersetzung');assert.equal(noteLabel('Changed source',{'Original text':'Übersetzung'}),'Originalhinweis (nicht übersetzt): Changed source');});
 test('German locale dictionary preserves all source URLs',async()=>{const locale=JSON.parse(await readFile(new URL('../locales/de.json',import.meta.url),'utf8'));const urls=s=>[...s.matchAll(/\]\((https?:\/\/[^\s)]+)\)/g)].map(m=>m[1]).sort();for(const [source,translation] of Object.entries(locale.notes)){assert.deepEqual(urls(translation),urls(source),source);}});
+
+const cataloguePath = new URL('../data/offers.json', import.meta.url);
+const localePath = new URL('../locales/de.json', import.meta.url);
+const allowedStatuses = new Set(['package', 'estimate', 'one-room', 'floor', 'near-miss', 'screened']);
+const explicitlyNonqualifying = new Set(['near-miss']);
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+async function readCatalogue() {
+  const catalogue = JSON.parse(await readFile(cataloguePath, 'utf8'));
+  assert.ok(Array.isArray(catalogue.offers) && catalogue.offers.length > 0, 'Catalogue must contain offers');
+  assert.ok(Array.isArray(catalogue.countries) && catalogue.countries.length > 0, 'Catalogue must contain countries');
+  return catalogue;
+}
+
+function rowLabel(row) {
+  return [row.country, row.hotel, row.resort, row.status].filter(Boolean).join(' | ');
+}
+
+function parseCalendarDate(value, label) {
+  assert.equal(typeof value, 'string', label + ': date must be a string');
+  assert.match(value, /^\d{4}-\d{2}-\d{2}$/, label + ': date must use YYYY-MM-DD');
+  const millis = Date.parse(value + 'T00:00:00Z');
+  assert.ok(Number.isFinite(millis), label + ': date is not valid');
+  assert.equal(new Date(millis).toISOString().slice(0, 10), value, label + ': invalid calendar date');
+  return millis;
+}
+
+test('actual catalogue has an exact German translation for every nonempty note', async () => {
+  const catalogue = await readCatalogue();
+  const locale = JSON.parse(await readFile(localePath, 'utf8'));
+  assert.ok(locale.notes && typeof locale.notes === 'object' && !Array.isArray(locale.notes), 'German notes dictionary missing');
+  for (const row of [...catalogue.offers, ...catalogue.countries]) {
+    const source = row.notes;
+    if (source == null || typeof source === 'string' && !source.trim()) continue;
+    const label = rowLabel(row);
+    assert.equal(typeof source, 'string', label + ': notes must be a string');
+    assert.ok(Object.hasOwn(locale.notes, source), label + ': exact German note translation missing');
+    assert.ok(typeof locale.notes[source] === 'string' && locale.notes[source].trim(), label + ': German note translation empty');
+    assert.equal(noteLabel(source, locale.notes), locale.notes[source], label + ': website must use exact translation');
+  }
+});
+
+test('actual catalogue statuses and country links are valid', async () => {
+  const catalogue = await readCatalogue();
+  const bySlug = new Map();
+  for (const country of catalogue.countries) {
+    assert.match(country.slug, /^[a-z0-9][a-z0-9_-]*$/, 'Invalid country slug: ' + country.slug);
+    assert.ok(typeof country.country === 'string' && country.country.trim(), 'Missing country name: ' + country.slug);
+    assert.ok(!bySlug.has(country.slug), 'Duplicate country slug: ' + country.slug);
+    bySlug.set(country.slug, country);
+  }
+  for (const offer of catalogue.offers) {
+    const label = rowLabel(offer);
+    assert.ok(allowedStatuses.has(offer.status), label + ': unsupported status');
+    assert.ok(bySlug.has(offer.slug), label + ': no linked country for slug ' + offer.slug);
+    assert.equal(bySlug.get(offer.slug).country, offer.country, label + ': country name does not match slug');
+  }
+});
+
+test('dated catalogue entries have 14 nights entirely in August 2027 or explicit near-miss status', async () => {
+  const catalogue = await readCatalogue();
+  const earliest = parseCalendarDate('2027-08-01', 'August start');
+  const latest = parseCalendarDate('2027-08-31', 'August end');
+  for (const offer of catalogue.offers) {
+    const label = rowLabel(offer);
+    const hasStart = offer.start != null, hasEnd = offer.end != null;
+    if (!hasStart && !hasEnd) continue;
+    // Even nonqualifying leads must preserve real calendar dates when supplied.
+    const start = hasStart ? parseCalendarDate(offer.start, label + ' start') : null;
+    const end = hasEnd ? parseCalendarDate(offer.end, label + ' end') : null;
+    const exactAugust = start != null && end != null && start >= earliest && end <= latest &&
+      end - start === 14 * DAY_MS;
+    if (offer.status === 'package' || offer.status === 'estimate') {
+      assert.ok(exactAugust, label + ': eligible dated offer must be exactly 14 nights within August 2027 (' + offer.start + ' – ' + offer.end + ')');
+    } else {
+      assert.ok(exactAugust || explicitlyNonqualifying.has(offer.status),
+        label + ': dated lead outside the 14-night August rule must be explicitly classified as near-miss (' + offer.start + ' – ' + offer.end + ')');
+    }
+  }
+});
