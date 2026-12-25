@@ -181,6 +181,10 @@ function init(){
   function initMap(){
     if(!window.L || !window.L.map){$('map').hidden=true;$('map-fallback').hidden=false;$('fit').disabled=true;return;}
     try{
+      // A loaded Leaflet script is not sufficient if its companion stylesheet failed.
+      const probe=element('div','leaflet-pane');$('map').append(probe);
+      const positioned=getComputedStyle(probe).position==='absolute';probe.remove();
+      if(!positioned)throw new Error('Leaflet stylesheet unavailable');
       state.map=window.L.map('map',{scrollWheelZoom:false}).setView([42,16],4);
       const tiles=window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(state.map);
       tiles.on('tileerror',()=>{$('map-fallback').hidden=false;$('map-fallback').textContent='Some map tiles could not load. Pins and the searchable list remain available.';});

@@ -23,3 +23,5 @@ test('group approximate coincident resort pins, skip null coordinates',()=>{cons
 test('invalid data is reported',()=>assert.throws(()=>normalizeData({offers:[]}),/unexpected format/));
 
 test('map styling marks single-room and mixed-evidence pins as limited',()=>{assert.equal(mapEvidenceStyle([{status:'one-room'}]),'limited');assert.equal(mapEvidenceStyle([{status:'package'},{status:'near-miss'}]),'limited');assert.equal(mapEvidenceStyle([{status:'package'},{status:'package'}]),'package');assert.equal(mapEvidenceStyle([{status:'estimate'}]),'estimate');});
+
+test('Leaflet CSS and JS use the official 1.9.4 integrity pins',async()=>{const html=await readFile(new URL('../index.html',import.meta.url),'utf8');assert.ok(html.includes('sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY='));assert.ok(html.includes('sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo='));});
