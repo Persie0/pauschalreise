@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-26. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -13,18 +13,21 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 | Saturn | 25.3°C | [Historical data](https://seatemperature.info/august/saturn-water-temperature.html) |
 | Neptun / Olimp | 25.3°C | [Historical data](https://seatemperature.info/august/neptun-water-temperature.html) |
 
-Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra.
+Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra. On 26 Dec the [dated Mamaia shuttle](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/) showed four seats and 1,200 RON group return (17 Aug outbound 17:00, multiple 31 Aug departures); actual final flight selection still failed. [ECB exchange rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-ron.en.html) used 5.3489 RON/EUR. Match the return shuttle with the selected flight before committing.
 
 ## Findings
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
 | [Tismana Jupiter – economy double](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €1,817 | €3,634 | Independent estimate | 8.6/10 (288) | 250 m | 25.6°C |
+| [Neko Saturn](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,131 | €4,262 | Independent estimate | 8.2/10 (560) | 20 m, private beach | 25.3°C |
 | [Sirena Saturn](https://www.4booking.ro/?hotelId=BPDVXB&lang=en&arrival=2027-08-16&departure=2027-08-30&adults=4&rooms=2) | 16–30 Aug | €2,228 | €4,456 | Independent estimate | 7.7/10 (381) | 20 m | 25.3°C |
 | [Holiday Blue Olimp](https://www.litoralulromanesc.ro/en/) | 16–30 Aug | €2,228 | €4,456 | Independent estimate | 7.8/10 (131) | 200 m | 25.3°C |
 | [Majestic Jupiter](https://www.litoralulromanesc.ro/en/) | 17–31 Aug | €2,248 | €4,496 | Independent estimate | 8.7/10 (441) | 250 m | 25.6°C |
-| [Victoria Mamaia](https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,372 | €4,744 | Independent estimate | 8.8/10 (908) | 25 m | 25.2°C |
+| [Victoria Mamaia](https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,334 | €4,668 | Independent estimate | 8.8/10 (908) | 25 m | 25.2°C |
 | [Mera Holiday Resort Venus](https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,387 | €4,774 | Independent estimate | 9.0/10 (245) | 400 m; private beach 800 m | 25.3°C |
+| [Modern Mamaia](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,438 | €4,876 | Independent estimate | 9.2/10 (561) | 30 m, private beach | 25.2°C |
+| [Delta Jupiter](https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,762 | €5,524 | Independent estimate | 9.0/10 (422) | 100 m, private beach | 25.6°C |
 
 ## Details and caveats
 
@@ -54,8 +57,8 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 
 ### Victoria Mamaia
 
-- **€2,372 per couple**, Independent estimate; 17–31 Aug.
-- Private beach, chairs/umbrellas included; hotel + tax ≈€2,007.
+- **€2,334 per couple**, Independent estimate; 17–31 Aug.
+- Private beach, chairs/umbrellas included; hotel + tax ≈€2,007. 26 Dec: two rooms rechecked at 10,735 RON incl. tax/couple; dated Mamaia round-trip shuttle available, 1,200 RON group (€112.17/couple). Revised ≈€2,334/pair including indicative €215 flight; previous estimate €2,372. Return flight selection failed; baggage and final flight timing unconfirmed. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/).
 - [Provider / search link](https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=)
 
 ### Mera Holiday Resort Venus
@@ -64,3 +67,20 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 - Hotel + tax ≈€2,022; private beach shuttle. Saturn area water proxy.
 - [Provider / search link](https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=)
 
+### Neko Saturn
+
+- **€2,131 per couple**, Independent estimate; 17–31 Aug.
+- 26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/).
+- [Provider / search link](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0)
+
+### Modern Mamaia
+
+- **€2,438 per couple**, Independent estimate; 17–31 Aug.
+- 26 Dec: two rooms checked at 22,358 RON + 224 RON tax for four (11,291 RON/couple ≈€2,111 at ECB 5.3489 RON/EUR), 4-star hotel with 3-star-classified room. Full buffet meals, beer/wine at pool bar 10:00–21:00, beach beer/water/coffee 09:00–18:00; spirits during meals. Early offer valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Dated Mamaia shuttle available (€112.17/couple, 1,200 RON group return, outbound OTP 17:00 on 17 Aug; multiple 31 Aug departures). Indicative €215 flight/couple; final flight selection returned no result and baggage unconfirmed. Match return shuttle time to the eventual flight. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/).
+- [Provider / search link](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0)
+
+### Delta Jupiter
+
+- **€2,762 per couple**, Independent estimate; 17–31 Aug.
+- 26 Dec: two Ultra AI rooms checked, 12,820 RON incl. tax/couple (≈€2,397 at ECB 5.3489 RON/EUR), bar 08:00–24:00. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple. Flight selection returned no result; shuttle dates/baggage unconfirmed.
+- [Provider / search link](https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=)

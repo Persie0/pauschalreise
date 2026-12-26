@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-26. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -32,6 +32,7 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 | [Hellinis](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR) | 17–31 Aug | €2,443.62 | €4,887.24 | Confirmed four-person package | 65% HC, 3.8/6 (11) | 600 m | 26.4°C |
 | [Summer Dream](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,463 | €4,926 | One room only | 46% HC, 3.5/6 (106) | 500–800 m | 27.2°C |
 | [Bellagio](https://aries.mk/smestuvanje/hotel-bellagio-fourka/) | 14–28 Aug | €2,530 | €5,060 | Independent estimate | 3.8/5 TripAdvisor (104); 7.7/10 (8) | 400 m | 26.9°C |
+| [Meliton Hotel](https://buchen.urlaubsguru.at/search/offer?aid=60248&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4) | 12–26 Aug | €2,541 | €5,082 | Confirmed four-person package | 76.4% HC, 4.7/6 (100) | 1,700 m, free shuttle | 27.2°C |
 | [Nirvana Beach](https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,665 | €5,330 | Confirmed four-person package | 80% HC, 4.8/6 (97) | 100 m | 27.2°C |
 | [Koni Village](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,766 | €5,532 | Advertised / tariff floor | 81% HC, 4.5/6 (146) | 1 km | 26.3°C |
 | [Fantasy](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 17–31 Aug | €2,803.5 | €5,607 | Confirmed four-person package | 87% HC, 5/6 (2,345) | 1.8 km, free shuttle | 28.2°C |
@@ -55,7 +56,7 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 ### Porto Plazza
 
 - **€2,396.5 per couple**, Confirmed four-person package; 12–26 Aug.
-- €4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights.
+- €4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights. 26 Dec: separate Urlaubsguru seller checked €4,882.46 group + €140 estimated tax = €2,511.23/pair (12–26 Aug); worse than prior HolidayCheck quote, not a price replacement. Advertised €4,196 group teaser not available at the checked step.
 - [Provider / search link](https://www.holidaycheck.at/ho/angebote-porto-plazza-hotel/b85dee3d-a9b3-3b89-bf2d-18adeebeb474/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 
 ### Triton
@@ -112,3 +113,8 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 - €6,000 group + €140 tax upfront. Advertised conditional €350 group cashback would bring net to €2,895/couple; no deduction from upfront price.
 - [Provider / search link](https://www.holidaycheck.at/ho/angebote-rethymno-village/5acf4701-d1e1-30b4-93c9-0f9f8edb779a/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 
+### Meliton Hotel
+
+- **€2,541 per couple**, Confirmed four-person package; 12–26 Aug.
+- 26 Dec: Coral Travel checked €4,942–5,002 group for two doubles, plus €140 estimated climate tax = €2,541–2,571 per couple. Full AI, return transfers, Aegean via ATH both ways and 23kg/person checked baggage. 1.7 km roadside walk to public sand/pebble beach; free seasonal/weather-dependent shuttle at 10:00 and 13:00. A/C and beach chairs extra; amount unverified.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=60248&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4)

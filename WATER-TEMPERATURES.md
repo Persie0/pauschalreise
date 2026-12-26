@@ -5,9 +5,11 @@ Not a forecast for August 2027. Mostly recent-decade monthly means based on sate
 | Country | Resort area | Typical August sea | Source |
 |---|---|---:|---|
 | [Qatar](countries/qatar.md) | Doha | 34.4°C | [Historical source](https://seatemperature.info/august/doha-water-temperature.html) |
+| [Bahrain](countries/bahrain.md) | Manama | 34.1°C | [Historical source](https://seatemperature.info/august/manama-water-temperature.html) |
 | [United Arab Emirates](countries/uae.md) | Ras al Khaimah | 33.0°C | [Historical source](https://seatemperature.info/august/ras-al-khaimah-water-temperature.html) |
 | [Malaysia](countries/malaysia.md) | Langkawi | 30.2°C | [Historical source](https://seatemperature.info/august/langkawi-water-temperature.html) |
 | [Oman](countries/oman.md) | Muscat | 30.2°C | [Historical source](https://seatemperature.info/august/muscat-water-temperature.html) |
+| [Cuba](countries/cuba.md) | Varadero | 29.9°C | [Historical source](https://seatemperature.info/august/varadero-water-temperature.html) |
 | [Malaysia](countries/malaysia.md) | Redang | 29.8°C | [Historical source](https://seatemperature.info/august/redang-water-temperature.html) |
 | [Mexico](countries/mexico.md) | Cancún | 29.5°C | [Historical source](https://seatemperature.info/august/cancun-water-temperature.html) |
 | [Thailand](countries/thailand.md) | Phuket | 29.4°C | [Historical source](https://seatemperature.info/august/phuket-water-temperature.html) |
@@ -20,6 +22,7 @@ Not a forecast for August 2027. Mostly recent-decade monthly means based on sate
 | [Vietnam](countries/vietnam.md) | Nha Trang | 28.4°C | [Historical source](https://seatemperature.info/august/nha-trang-water-temperature.html) |
 | [Greece](countries/greece.md) | Kolymbia | 28.2°C | [Historical source](https://seatemperature.info/august/kolymbia-water-temperature.html) |
 | [Greece](countries/greece.md) | Faliraki | 28.1°C | [Historical source](https://seatemperature.info/august/faliraki-water-temperature.html) |
+| [Jordan](countries/jordan.md) | Aqaba | 28.1°C | [Historical source](https://seatemperature.info/august/aqaba-water-temperature.html) |
 | [Cyprus](countries/cyprus.md) | Pissouri | 28.0°C | [Historical source](https://seatemperature.info/august/pissouri-water-temperature.html) |
 | [Sri Lanka](countries/sri-lanka.md) | Bentota, southwest | 27.8°C | [Historical source](https://seatemperature.info/august/bentota-water-temperature.html) |
 | [Italy](countries/italy.md) | Tropea, Calabria | 27.5°C | [Historical source](https://seatemperature.info/august/tropea-water-temperature.html) |

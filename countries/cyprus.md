@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-26. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -27,7 +27,7 @@ Warmest Mediterranean option researched. Possible new 2027 tourism levy not fina
 ### Hylatio Tourist Village
 
 - **€2,777.73 per couple**, Confirmed four-person package; 11–25 Aug.
-- €5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873. Potential levy reserve gives ≈€2,847.73/pair. Exact LMX package labels AI; independent operator documents inclusions, check seller terms.
+- €5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873. Potential levy reserve gives ≈€2,847.73/pair. Exact LMX package labels AI; independent operator documents inclusions, check seller terms. 26 Dec: new listed group price €5,636 before possible extras, above prior checked price; not finalized.
 - [Provider / search link](https://www.holidaycheck.at/ho/angebote-hylatio-tourist-village/277edcea-f88e-3853-acae-5a5a958b8be0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR)
 
 ### Penelope Beach

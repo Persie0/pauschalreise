@@ -13,7 +13,7 @@ const COUNTRY_NAMES = {
   Malta:'Malta', Montenegro:'Montenegro', Italy:'Italien', France:'Frankreich', Portugal:'Portugal', Slovenia:'Slowenien',
   'Sri Lanka':'Sri Lanka', Thailand:'Thailand', Vietnam:'Vietnam', Indonesia:'Indonesien', Maldives:'Malediven', Malaysia:'Malaysia',
   'United Arab Emirates':'Vereinigte Arabische Emirate', Oman:'Oman', Qatar:'Katar', 'Dominican Republic':'Dominikanische Republik',
-  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien'
+  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien', Cuba:'Kuba', Bahrain:'Bahrain', Jordan:'Jordanien'
 };
 const EVIDENCE_EN = {package:'Four-person package',estimate:'Independent estimate','one-room':'One-room quote',floor:'Country price floor','near-miss':'Near miss · not qualifying',screened:'Screened / no confirmed quote'};
 export const countryName = value => Object.hasOwn(COUNTRY_NAMES,text(value))?COUNTRY_NAMES[text(value)]:text(value);
@@ -36,6 +36,7 @@ export function ratingLabel(value){
 }
 const BEACH_TRANSLATIONS={
   'Not verified':'Nicht bestätigt','Beachfront':'Direkt am Strand','600 m–1.1 km uphill':'600 m–1,1 km bergauf',
+  '20 m, private beach':'20 m, Privatstrand','30 m, private beach':'30 m, Privatstrand','100 m, private beach':'100 m, Privatstrand','1,700 m, free shuttle':'1.700 m, kostenloser Shuttle',
   '400 m; private beach 800 m':'400 m; Privatstrand 800 m','1.8 km, free shuttle':'1,8 km, kostenloser Shuttle',
   '0 m, private sandy beach':'0 m, privater Sandstrand','25 m; private sandy beach':'25 m; privater Sandstrand',
   '60–200 m; private section':'60–200 m; privater Strandabschnitt','250–300 m public; ~600 m private, shuttle':'250–300 m öffentlicher Strand; ca. 600 m Privatstrand, Shuttle',

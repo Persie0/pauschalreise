@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "countries": [
     {
       "country": "Romania",
@@ -455,6 +455,45 @@
         }
       ],
       "notes": "Warm Black Sea; no verified full AI package within cap."
+    },
+    {
+      "country": "Cuba",
+      "slug": "cuba",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Varadero",
+          "temp": 29.9,
+          "url": "https://seatemperature.info/august/varadero-water-temperature.html"
+        }
+      ],
+      "notes": "No qualifying 14-night Vienna package found; Austrian [BMEIA travel advice](https://www.bmeia.gv.at/reise-services/reiseinformation/land/kuba) currently discourages non-essential travel due to fuel, health-care and electricity shortages (checked 26 December 2026)."
+    },
+    {
+      "country": "Bahrain",
+      "slug": "bahrain",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Manama",
+          "temp": 34.1,
+          "url": "https://seatemperature.info/august/manama-water-temperature.html"
+        }
+      ],
+      "notes": "Very hot and humid in August; Austrian [BMEIA travel advice](https://www.bmeia.gv.at/reise-services/reiseinformation/land/bahrain) discourages non-essential travel as of 26 December 2026. No qualifying package confirmed."
+    },
+    {
+      "country": "Jordan",
+      "slug": "jordan",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Aqaba",
+          "temp": 28.1,
+          "url": "https://seatemperature.info/august/aqaba-water-temperature.html"
+        }
+      ],
+      "notes": "Warm Red Sea; Austrian [BMEIA travel advice](https://www.bmeia.gv.at/reise-services/reiseinformation/land/jordanien) discourages non-essential travel as of 26 December 2026. No confirmed true-AI offer with the required dates and budget."
     }
   ],
   "offers": [
@@ -537,8 +576,8 @@
       "resort": "Mamaia",
       "start": "2027-08-17",
       "end": "2027-08-31",
-      "price": 2372,
-      "groupPrice": 4744,
+      "price": 2334,
+      "groupPrice": 4668,
       "status": "estimate",
       "rating": "8.8/10 (908)",
       "beach": "25 m",
@@ -546,7 +585,7 @@
       "lat": 44.24,
       "lon": 28.62,
       "url": "https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
-      "notes": "Private beach, chairs/umbrellas included; hotel + tax ≈€2,007."
+      "notes": "Private beach, chairs/umbrellas included; hotel + tax ≈€2,007. 26 Dec: two rooms rechecked at 10,735 RON incl. tax/couple; dated Mamaia round-trip shuttle available, 1,200 RON group (€112.17/couple). Revised ≈€2,334/pair including indicative €215 flight; previous estimate €2,372. Return flight selection failed; baggage and final flight timing unconfirmed. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/)."
     },
     {
       "country": "Romania",
@@ -726,7 +765,7 @@
       "lat": 35.31,
       "lon": 25.39,
       "url": "https://www.holidaycheck.at/ho/angebote-porto-plazza-hotel/b85dee3d-a9b3-3b89-bf2d-18adeebeb474/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "€4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights."
+      "notes": "€4,652.99 for 4 + €140 estimated tax. 23kg checked baggage, connecting flights. 26 Dec: separate Urlaubsguru seller checked €4,882.46 group + €140 estimated tax = €2,511.23/pair (12–26 Aug); worse than prior HolidayCheck quote, not a price replacement. Advertised €4,196 group teaser not available at the checked step."
     },
     {
       "country": "Greece",
@@ -996,7 +1035,7 @@
       "lat": 34.67,
       "lon": 32.72,
       "url": "https://www.holidaycheck.at/ho/angebote-hylatio-tourist-village/277edcea-f88e-3853-acae-5a5a958b8be0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "€5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873. Potential levy reserve gives ≈€2,847.73/pair. Exact LMX package labels AI; independent operator documents inclusions, check seller terms."
+      "notes": "€5,555.45 group, Ryanair direct and 20kg, two studios. A/C/safe possibly extra; reserve for levy. [AI inclusions](https://www.olympicholidays.com/destinations/cyprus/pissouri/hylatio-tourist-village/). 16–30 Aug €2,799/pair; 4–18 Aug €2,873. Potential levy reserve gives ≈€2,847.73/pair. Exact LMX package labels AI; independent operator documents inclusions, check seller terms. 26 Dec: new listed group price €5,636 before possible extras, above prior checked price; not finalized."
     },
     {
       "country": "Cyprus",
@@ -1465,6 +1504,132 @@
       "lon": 41.64,
       "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
       "notes": "Country screened; no qualifying exact-August price found."
+    },
+    {
+      "country": "Cuba",
+      "slug": "cuba",
+      "hotel": "No qualifying quote found",
+      "resort": "Varadero (representative)",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29.9,
+      "lat": 23.15,
+      "lon": -81.26,
+      "url": "https://dovolenka.domalenka.sk/kuba/kuba-relax-all-inclusive-na-varadere/zajazd/1373640",
+      "notes": "Only seven-night August offers were found; no qualifying four-person Vienna quote. Current travel advisory and Caribbean hurricane season make this a low-priority option."
+    },
+    {
+      "country": "Bahrain",
+      "slug": "bahrain",
+      "hotel": "No qualifying quote found",
+      "resort": "Manama (representative)",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 34.1,
+      "lat": 26.22,
+      "lon": 50.58,
+      "url": "https://kompare.io/at/pauschalreisen/bahrain",
+      "notes": "Only shorter or non-Vienna advertised deals screened; no verified 14-night AI group price with transfers."
+    },
+    {
+      "country": "Jordan",
+      "slug": "jordan",
+      "hotel": "No qualifying quote found",
+      "resort": "Aqaba (representative)",
+      "start": null,
+      "end": null,
+      "price": null,
+      "groupPrice": null,
+      "status": "screened",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.1,
+      "lat": 29.53,
+      "lon": 35,
+      "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/jordanien",
+      "notes": "Aqaba offers screened; no exact 14-night VIE package for four with genuine all-inclusive and round-trip transfers found."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Meliton Hotel",
+      "resort": "Theologos, Rhodes",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 2541,
+      "groupPrice": 5082,
+      "status": "package",
+      "rating": "76.4% HC, 4.7/6 (100)",
+      "beach": "1,700 m, free shuttle",
+      "seaTemp": 27.2,
+      "lat": 36.38,
+      "lon": 28.04,
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=60248&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4",
+      "notes": "26 Dec: Coral Travel checked €4,942–5,002 group for two doubles, plus €140 estimated climate tax = €2,541–2,571 per couple. Full AI, return transfers, Aegean via ATH both ways and 23kg/person checked baggage. 1.7 km roadside walk to public sand/pebble beach; free seasonal/weather-dependent shuttle at 10:00 and 13:00. A/C and beach chairs extra; amount unverified."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "status": "estimate",
+      "hotel": "Neko Saturn",
+      "resort": "Saturn",
+      "price": 2131,
+      "groupPrice": 4262,
+      "rating": "8.2/10 (560)",
+      "beach": "20 m, private beach",
+      "seaTemp": 25.3,
+      "lat": 43.83,
+      "lon": 28.58,
+      "url": "https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0",
+      "notes": "26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/)."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "status": "estimate",
+      "hotel": "Modern Mamaia",
+      "resort": "Mamaia",
+      "price": 2438,
+      "groupPrice": 4876,
+      "rating": "9.2/10 (561)",
+      "beach": "30 m, private beach",
+      "seaTemp": 25.2,
+      "lat": 44.24,
+      "lon": 28.62,
+      "url": "https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0",
+      "notes": "26 Dec: two rooms checked at 22,358 RON + 224 RON tax for four (11,291 RON/couple ≈€2,111 at ECB 5.3489 RON/EUR), 4-star hotel with 3-star-classified room. Full buffet meals, beer/wine at pool bar 10:00–21:00, beach beer/water/coffee 09:00–18:00; spirits during meals. Early offer valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Dated Mamaia shuttle available (€112.17/couple, 1,200 RON group return, outbound OTP 17:00 on 17 Aug; multiple 31 Aug departures). Indicative €215 flight/couple; final flight selection returned no result and baggage unconfirmed. Match return shuttle time to the eventual flight. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/)."
+    },
+    {
+      "country": "Romania",
+      "slug": "romania",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "status": "estimate",
+      "hotel": "Delta Jupiter",
+      "resort": "Jupiter",
+      "price": 2762,
+      "groupPrice": 5524,
+      "rating": "9.0/10 (422)",
+      "beach": "100 m, private beach",
+      "seaTemp": 25.6,
+      "lat": 43.85,
+      "lon": 28.59,
+      "url": "https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
+      "notes": "26 Dec: two Ultra AI rooms checked, 12,820 RON incl. tax/couple (≈€2,397 at ECB 5.3489 RON/EUR), bar 08:00–24:00. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple. Flight selection returned no result; shuttle dates/baggage unconfirmed."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # August 2027 · all-inclusive beach holidays
 
-Research snapshot: **2026-12-25**. Prices can change, and no booking has been made.
+Research snapshot: **2026-12-26**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
 
 [Cheapest offers across all countries](CHEAPEST.md) · [Water temperatures and sources](WATER-TEMPERATURES.md) · [Machine-readable data](data/offers.json) · [Interactive map](https://persie0.github.io/pauschalreise/)
 
@@ -24,13 +24,15 @@ Research snapshot: **2026-12-25**. Prices can change, and no booking has been ma
 
 **Important:** Independent quotes are estimates, not complete confirmed bookings. Spain's cheapest single room still needs second room availability. Some packages have potential local taxes/A/C extras. See each country file for exact terms and alternatives.
 
-## All countries checked (25)
+## All countries checked (28)
 
 | Country | EU | August sea examples | Country research |
 |---|---|---|---|
 | Albania | No | Golem: 25.6°C; Durrës: 25.6°C | [Details](countries/albania.md) |
+| Bahrain | No | Manama: 34.1°C | [Details](countries/bahrain.md) |
 | Costa Rica | No | Guanacaste: 28.9°C | [Details](countries/costa-rica.md) |
 | Croatia | Yes | Jelsa, Hvar: 25.1°C; Zadar: 26.1°C | [Details](countries/croatia.md) |
+| Cuba | No | Varadero: 29.9°C | [Details](countries/cuba.md) |
 | Cyprus | Yes | Pissouri: 28.0°C; Protaras: 28.7°C; Polis: 28.8°C | [Details](countries/cyprus.md) |
 | Dominican Republic | No | Punta Cana: 28.9°C | [Details](countries/dominican-republic.md) |
 | France | Yes | Nice: 25.5°C; Marseille: 23.2°C | [Details](countries/france.md) |
@@ -38,6 +40,7 @@ Research snapshot: **2026-12-25**. Prices can change, and no booking has been ma
 | Greece | Yes | Hersonissos: 26.3°C; Malia: 26.3°C; Faliraki: 28.1°C; Theologos: 27.2°C; Kolymbia: 28.2°C; Kanoni: 26.4°C; Skala Fourkas: 26.9°C; Eretria: 26.4°C; Rethymno: 26.7°C; Stalida: 26.3°C | [Details](countries/greece.md) |
 | Indonesia | No | Nusa Dua, Bali: 26.3°C | [Details](countries/indonesia.md) |
 | Italy | Yes | Catania, Sicily: 26.8°C; Tropea, Calabria: 27.5°C; Rimini: 26.4°C | [Details](countries/italy.md) |
+| Jordan | No | Aqaba: 28.1°C | [Details](countries/jordan.md) |
 | Malaysia | No | Redang: 29.8°C; Langkawi: 30.2°C | [Details](countries/malaysia.md) |
 | Maldives | No | Malé: 29.0°C | [Details](countries/maldives.md) |
 | Malta | Yes | Malta: 26.5°C | [Details](countries/malta.md) |
