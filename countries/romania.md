@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Initial check 2026-12-25; new findings and rechecks 2026-12-26. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -40,7 +40,7 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 ### Sirena Saturn
 
 - **€2,228 per couple**, Independent estimate; 16–30 Aug.
-- Two-room price checked. Separate flights/transfer estimates.
+- Two-room price checked. Separate flights/transfer estimates. 27 Dec: [hotel's own website](https://hotelsirena.ro/en/) confirms no private beach, sunbeds or beach bar; do not infer these from proximity to the sea.
 - [Provider / search link](https://www.4booking.ro/?hotelId=BPDVXB&lang=en&arrival=2027-08-16&departure=2027-08-30&adults=4&rooms=2)
 
 ### Holiday Blue Olimp
@@ -70,7 +70,7 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 ### Neko Saturn
 
 - **€2,131 per couple**, Independent estimate; 17–31 Aug.
-- 26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/).
+- 26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/). 27 Dec transfer comparison: [Kirvad private tariff](https://kirvadtour.ro/private-transfer-bucharest-airport/) Mangalia–OTP return Vito (7 seats) 2,600 RON per vehicle (≈€243/couple for four), Kodiaq (4 seats) 2,450 RON (≈€229/couple). With Vito and indicative €215 flights the projection is ≈€2,224/couple; flight plus necessary extras may cost up to ≈€491/couple to stay within €2,500. Not a dated Saturn hotel-address quote; check baggage space, delayed-flight pickup and actual flights before booking. Road transfer still about four hours. 27 Dec dated rate terms rechecked: 20% (1,861 RON/room) due 1 Jan, balance 7,445 RON/room due 20 Jan; 20% forfeited until 19 Jan, then 100% nonrefundable. Avoid prepaying while flights unconfirmed. Jan 31 early rate two rooms checked at 9,796 + 140 RON tax per couple (≈€1,858), 20% due 1 Jan if booked now, balance 28 Feb; 20% cancellation until 27 Feb then 100%. Standard ground-floor rate 10,713 + 140 RON tax/couple (≈€2,029), balance 3 Aug, two-room stock subsequently confirmed; cancellation depends on rate (see below). Standard plus indicative €215 flight and €243 private van ≈€2,487/couple. Dated AI includes local spirits, beer, wine, soft drinks and beach-bar soft drinks/draft beer/coffee/wine 08:30–18:00. Google Flights €430 group listing again failed when selecting return, baggage unverified. Further 27 Dec check: two standard ground-floor AI rooms confirmed at 21,426 RON + 280 RON group tax. The advertised [free cancellation option](https://www.litoralulromanesc.ro/en/oferta_anulare_gratuita.htm) requires a fully paid standard reservation and a request at least 10 days before check-in; amounts may be used for another seaside booking instead of cash refund, subject to individual review. Otherwise 10% + VAT lost through 8 Aug, 100% from 9 Aug. [Kirvad’s route-specific private transfer](https://kirvadtour.ro/transfer-privat-mangalia-otopeni/) states pickup from exact addresses in southern seaside resorts, published baggage 40 kg hold + 5 kg hand and flight-number monitoring/24-hour dispatch. Confirm exact vehicle capacity and Saturn address/date before relying on tariff.
 - [Provider / search link](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0)
 
 ### Modern Mamaia

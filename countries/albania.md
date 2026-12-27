@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: No. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: No. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -20,6 +20,7 @@ Warmer Adriatic alternative outside EU. Package local taxes not verified for 202
 | [AMH Hotel](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €2,408 | €4,816 | Advertised / tariff floor | Not verified | Not verified | 25.6°C |
 | [Marbella Beach Hotel](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=243732) | 17–31 Aug | €2,678 | €5,356 | Confirmed four-person package | 7.8/10 (627) | 25 m; private sandy beach | 25.6°C |
 | [Alvin Comfort](https://www.jeka.ro/alvin-comfort_43379.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0) | 17–31 Aug | €2,775.47 | €5,550.94 | Independent estimate | 9.0/10 (261) | 60–200 m; private section | 25.6°C |
+| [Hotel Elesio](https://www.jeka.ro/elesio_43481.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0) | 17–31 Aug | €2,868.47 | €5,736.94 | Independent estimate | 9.0/10 (118) | 0 m, private sandy beach | 25.6°C |
 | [Delight Hotel & Spa](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=239504) | 10–24 Aug | €2,966 | €5,932 | Confirmed four-person package | 77.5% HC, 4.8/6 (16) | 250–300 m public; ~600 m private, shuttle | 25.6°C |
 | [Fafa Beach Hotel](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=276440) | 4–18 Aug | €2,990 | €5,980 | Confirmed four-person package | 63.1% HC, 4.6/6 (6) | 0 m, private sandy beach | 25.6°C |
 
@@ -55,3 +56,13 @@ Warmer Adriatic alternative outside EU. Package local taxes not verified for 202
 - €5,980 group, two doubles, connecting. Local tax may push above ceiling.
 - [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=276440)
 
+### Hotel Elesio
+
+- **€2,868.47 per couple**, Independent estimate; 17–31 Aug.
+- 27 Dec: Jeka exact 14-night AI balcony double €2,342/room; room selector offered two for €4,684, no checkout. Prior indicative flights €358/pair + airport taxi €59/pair + €109.47 tax reserve = ≈€2,868.47/pair; transport not finalized. [Hotel](https://www.hotelelesio.com/) private sandy beach; [Booking reviews](https://www.booking.com/hotel/al/elesio.en-gb.html). [TUI](https://www.tui.at/hotels/hotel-elesio-575552/hotelinformation/) AI meals and selected alcoholic/nonalcoholic beverages, pool bar only, beach bar extra; some critical AI food/drink/service reviews. 5% early rate to 31 Dec; displayed deposit 10% due 27 Dec and balance by 13 Jul, reconfirm; cancellation unknown.
+- [Provider / search link](https://www.jeka.ro/elesio_43481.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0)
+
+## Additional 27 December screens
+
+- [Gloria Palace](https://www.jeka.ro/gloria-palace-hotel-spa_43344.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0), 17–31 Aug: cheapest actual AI €3,152/room, two-room selector €6,304, already above budget before airfare/transfer. Cheaper €2,007 room was not AI.
+- [VM Resort](https://www.jeka.ro/vm-resort-spa_43486.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0), same dates: €2,148 breakfast only, no verified AI quote. Marbella package recheck stalled at availability, retain earlier price as historical.

@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -11,6 +11,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 | Lloret de Mar | 25.6°C | [Historical data](https://seatemperature.info/august/lloret-de-mar-water-temperature.html) |
 | Mallorca | 26.9°C | [Historical data](https://seatemperature.info/august/majorca-water-temperature.html) |
 | Fuerteventura | 22.5°C | [Historical data](https://seatemperature.info/august/fuerteventura-water-temperature.html) |
+| Tossa de Mar | 25.4°C | [Historical data](https://seatemperature.info/august/tossa-de-mar-water-temperature.html) |
 
 Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/).
 
@@ -24,6 +25,7 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 | [MLL Caribbean Bay](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,416.26 | €4,832.52 | Not qualifying | 46% HC | Not verified | 26.9°C |
 | [GHT Oasis Park & Spa](https://www.hoo.travel/hotel/hotel-ght-oasis-park-spa?id=cd18470b-e40d-4d3e-972c-3748eba46b3d&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,890.96 | €5,781.92 | Independent estimate | 79% HC, 4.6/6 (132) | 400 m | 25.6°C |
 | [htop Amatista](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €3,117 | €6,234 | Not qualifying | 8.1/10 | 50–100 m | 25.6°C |
+| [Hotel Don Juan Tossa](https://www.jump2spain.com/en/booking-deal/40711/summer-2027-family-special-in-tossa-de-mar?mealPlanId=5) | 16–30 Aug | €3,350 | €6,700 | Not qualifying | 9.1/10 (4,632 seller reviews) | 350 m | 25.4°C |
 
 ## Details and caveats
 
@@ -62,4 +64,10 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 - **€3,117 per couple**, Not qualifying; —.
 - Package above ceiling before local tax; monitor.
 - [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
+
+### Hotel Don Juan Tossa
+
+- **€3,350 per couple**, Not qualifying; 16–30 Aug. Hotel-only indicative price; not a full package.
+- 27 Dec: 14-night AI calendar for four adults displays €1,675/person for Aug 16–30, i.e. €3,350/pair hotel alone; dates then reported unavailable. Other Aug 1–16 start prices €1,675–1,782/person; cheaper €1,381 headline has Aug 31 start (September return). Not a qualifying or bookable quote. [Hotel](https://www.donjuantossa.com/en/hotels/512_hotel-donjuantossa?showCalendar=1) 350 m to Platja Gran; [AI terms](https://content2.boitaullresort.com/donjuantossa/ti-don-juan-tossa-en1685028450.pdf) cover buffet meals, domestic beers, wines, spirits and drinks.
+- [Provider / search link](https://www.jump2spain.com/en/booking-deal/40711/summer-2027-family-special-in-tossa-de-mar?mealPlanId=5)
 

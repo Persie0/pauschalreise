@@ -1,5 +1,11 @@
 # Research update history
 
+## 2026-12-27
+
+- Added Relax Hotel, Rhodes (four-person package €2,830.68/pair including estimated climate levy), Hotel Elesio, Golem (€2,868.47/pair estimate; transport unconfirmed), and Don Juan Tossa (over-budget hotel-only and dates unavailable). Reclassified Penelope Beach as near-miss: the available 16–30 Aug itinerary lands after midnight, and the same-day-arrival alternative exceeds cap with tax reserve. Earlier quote preserved for history.
+- Neko Saturn: clarified nonrefundable early rate, later standard two-room rate and private van alternative; dated return airfare still unconfirmed. Hotel Hvar lower published tariff but no stock; previous checked HOFER quote retained. Screened additional Albania/Montenegro and worldwide alternatives, no materially better verified group deal.
+- 28 countries, 66 records; Tossa de Mar historical August sea temperature 25.4°C added. German translations and sources preserved.
+
 ## 2026-12-26
 
 - Four new exact-date leads: Meliton Hotel, Rhodes (four-person package €2,541–2,571/pair including estimated climate tax; distant beach and A/C extra); three Romanian two-room AI hotel quotes, Neko Saturn (€2,131), Modern Mamaia (€2,438), Delta Jupiter (€2,762), all provisional total estimates. Romanian flights still could not be finalized; dated Mamaia shuttle availability confirmed (1,200 RON group return), reducing Victoria estimate to €2,334/pair. Hotel early offers valid to 2 Jan 2027, deposit and cancellation caveats recorded.

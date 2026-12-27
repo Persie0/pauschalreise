@@ -1,6 +1,6 @@
 # August 2027 · all-inclusive beach holidays
 
-Research snapshot: **2026-12-26**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
+Research snapshot: **2026-12-27**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
 
 [Cheapest offers across all countries](CHEAPEST.md) · [Water temperatures and sources](WATER-TEMPERATURES.md) · [Machine-readable data](data/offers.json) · [Interactive map](https://persie0.github.io/pauschalreise/)
 
@@ -51,7 +51,7 @@ Research snapshot: **2026-12-26**. Earlier checked quotes are retained when not 
 | Qatar | No | Doha: 34.4°C | [Details](countries/qatar.md) |
 | Romania | Yes | Jupiter: 25.6°C; Mamaia: 25.2°C; Saturn: 25.3°C; Neptun / Olimp: 25.3°C | [Details](countries/romania.md) |
 | Slovenia | Yes | Portorož: 26.1°C; Piran: 26.0°C | [Details](countries/slovenia.md) |
-| Spain | Yes | Lloret de Mar: 25.6°C; Mallorca: 26.9°C; Fuerteventura: 22.5°C | [Details](countries/spain.md) |
+| Spain | Yes | Lloret de Mar: 25.6°C; Mallorca: 26.9°C; Fuerteventura: 22.5°C; Tossa de Mar: 25.4°C | [Details](countries/spain.md) |
 | Sri Lanka | No | Bentota, southwest: 27.8°C; Trincomalee, east: 28.8°C | [Details](countries/sri-lanka.md) |
 | Thailand | No | Phuket: 29.4°C | [Details](countries/thailand.md) |
 | United Arab Emirates | No | Ras al Khaimah: 33.0°C | [Details](countries/uae.md) |

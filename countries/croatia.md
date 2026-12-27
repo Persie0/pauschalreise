@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -25,7 +25,7 @@ Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds tim
 ### Hotel Hvar
 
 - **€2,894.6 per couple**, Independent estimate; 17–31 Aug.
-- AI 2 rooms €4,622 group verified; €868 flights listed, €60 airport shuttle, €67.20 ferry (2026 tariff), €60 taxi, €112 [local tax](https://tzjelsa.hr/wp-content/uploads/2026/05/Odluka-o-visini-turisticke-pristojbe-za-2027.g.-za-TZO-Jelsa.pdf). [2027 ferry timetable draft](https://agencija-zolpp.hr/wp-content/uploads/2025/12/T-635-Stari-Grad-Split-2027.pdf); final flight/ferry not confirmed.
+- AI 2 rooms €4,622 group verified; €868 flights listed, €60 airport shuttle, €67.20 ferry (2026 tariff), €60 taxi, €112 [local tax](https://tzjelsa.hr/wp-content/uploads/2026/05/Odluka-o-visini-turisticke-pristojbe-za-2027.g.-za-TZO-Jelsa.pdf). [2027 ferry timetable draft](https://agencija-zolpp.hr/wp-content/uploads/2025/12/T-635-Stari-Grad-Split-2027.pdf); final flight/ferry not confirmed. 27 Dec: alternative published early tariff (not confirmed stock) [Unis Tours](https://unistours.com/putovanja/ljetovanje/croatia/ostrva/hvar/hvar) economy AC double €2,225.50/room for 17–31 Aug (4×€170 + 7×€164 + 3×€132.50); local tax €57.40/pair. With earlier indicative transport ≈€2,811/couple before bags. [ARD Travel](https://ardtravel.ba/hotel/hotel-hvar-3-hvar-jelsa) lists similar 4,352 BAM/room and full AI including local alcoholic drinks at pool bar 10:00–23:00. Early tariffs through 31 Dec 2026; ARD requires 50% advance and remainder 15 days before arrival. Inquiry only; no two-room stock confirmed, earlier HOFER checked room quote retained.
 - [Provider / search link](https://www.hofer-reisen.at/at/hotels/hotel-hvar-a1708-o)
 
 ### Hotel Donat

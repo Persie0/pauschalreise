@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "countries": [
     {
       "country": "Romania",
@@ -48,6 +48,11 @@
           "resort": "Fuerteventura",
           "temp": 22.5,
           "url": "https://seatemperature.info/august/fuerteventura-water-temperature.html"
+        },
+        {
+          "resort": "Tossa de Mar",
+          "temp": 25.4,
+          "url": "https://seatemperature.info/august/tossa-de-mar-water-temperature.html"
         }
       ],
       "notes": "Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/)."
@@ -531,7 +536,7 @@
       "lat": 43.83,
       "lon": 28.58,
       "url": "https://www.4booking.ro/?hotelId=BPDVXB&lang=en&arrival=2027-08-16&departure=2027-08-30&adults=4&rooms=2",
-      "notes": "Two-room price checked. Separate flights/transfer estimates."
+      "notes": "Two-room price checked. Separate flights/transfer estimates. 27 Dec: [hotel's own website](https://hotelsirena.ro/en/) confirms no private beach, sunbeds or beach bar; do not infer these from proximity to the sea."
     },
     {
       "country": "Romania",
@@ -1046,14 +1051,14 @@
       "end": "2027-08-30",
       "price": 2922,
       "groupPrice": 5844,
-      "status": "package",
+      "status": "near-miss",
       "rating": "7.9/10 (291); 63% HC (8)",
       "beach": "50 m / 2–3 min walk",
       "seaTemp": 28.7,
       "lat": 35.03,
       "lon": 34.03,
       "url": "https://www.holidaycheck.at/ho/angebote-penelope-beach-hotel/d8d90c79-01f7-3f33-bdee-1c56c3ed9f20/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR",
-      "notes": "€5,844 group, L'TUR 2 studios, one stop each way, transfer/baggage included. Reserve up to €70 tax/pair. 17–31 Aug €2,970; [reviews](https://www.booking.com/hotel/cy/penelope-beach.html) and [AI examples](https://joinup.cz/en/hotel/60045). Potential levy reserve gives €2,992/pair; Aug17–31 may exceed cap with levy. Confirm seller-specific inclusion details."
+      "notes": "€5,844 group, L'TUR 2 studios, one stop each way, transfer/baggage included. Reserve up to €70 tax/pair. 17–31 Aug €2,970; [reviews](https://www.booking.com/hotel/cy/penelope-beach.html) and [AI examples](https://joinup.cz/en/hotel/60045). Potential levy reserve gives €2,992/pair; Aug17–31 may exceed cap with levy. Confirm seller-specific inclusion details. 27 Dec: latest L'TUR 16–30 Aug listing €5,842 group departs VIE 16 Aug 20:45 and lands 17 Aug 03:10; return 30 Aug at 03:55 (VIE 09:00). Although 14 hotel nights may be booked, only 13 overnight stays in destination are possible; clarify before treating it as eligible. Same-day arrival 17–31 Aug costs €5,938 group before possible local levy (€2,969/pair or €3,039 with €70 reserve), over cap with reserve. Earlier checked quote retained as historical. Current status marked near-miss because the available timing does not establish 14 actual nights; previous package price kept for history."
     },
     {
       "country": "Cyprus",
@@ -1089,7 +1094,7 @@
       "lat": 43.16,
       "lon": 16.69,
       "url": "https://www.hofer-reisen.at/at/hotels/hotel-hvar-a1708-o",
-      "notes": "AI 2 rooms €4,622 group verified; €868 flights listed, €60 airport shuttle, €67.20 ferry (2026 tariff), €60 taxi, €112 [local tax](https://tzjelsa.hr/wp-content/uploads/2026/05/Odluka-o-visini-turisticke-pristojbe-za-2027.g.-za-TZO-Jelsa.pdf). [2027 ferry timetable draft](https://agencija-zolpp.hr/wp-content/uploads/2025/12/T-635-Stari-Grad-Split-2027.pdf); final flight/ferry not confirmed."
+      "notes": "AI 2 rooms €4,622 group verified; €868 flights listed, €60 airport shuttle, €67.20 ferry (2026 tariff), €60 taxi, €112 [local tax](https://tzjelsa.hr/wp-content/uploads/2026/05/Odluka-o-visini-turisticke-pristojbe-za-2027.g.-za-TZO-Jelsa.pdf). [2027 ferry timetable draft](https://agencija-zolpp.hr/wp-content/uploads/2025/12/T-635-Stari-Grad-Split-2027.pdf); final flight/ferry not confirmed. 27 Dec: alternative published early tariff (not confirmed stock) [Unis Tours](https://unistours.com/putovanja/ljetovanje/croatia/ostrva/hvar/hvar) economy AC double €2,225.50/room for 17–31 Aug (4×€170 + 7×€164 + 3×€132.50); local tax €57.40/pair. With earlier indicative transport ≈€2,811/couple before bags. [ARD Travel](https://ardtravel.ba/hotel/hotel-hvar-3-hvar-jelsa) lists similar 4,352 BAM/room and full AI including local alcoholic drinks at pool bar 10:00–23:00. Early tariffs through 31 Dec 2026; ARD requires 50% advance and remainder 15 days before arrival. Inquiry only; no two-room stock confirmed, earlier HOFER checked room quote retained."
     },
     {
       "country": "Croatia",
@@ -1593,7 +1598,7 @@
       "lat": 43.83,
       "lon": 28.58,
       "url": "https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0",
-      "notes": "26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/)."
+      "notes": "26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/). 27 Dec transfer comparison: [Kirvad private tariff](https://kirvadtour.ro/private-transfer-bucharest-airport/) Mangalia–OTP return Vito (7 seats) 2,600 RON per vehicle (≈€243/couple for four), Kodiaq (4 seats) 2,450 RON (≈€229/couple). With Vito and indicative €215 flights the projection is ≈€2,224/couple; flight plus necessary extras may cost up to ≈€491/couple to stay within €2,500. Not a dated Saturn hotel-address quote; check baggage space, delayed-flight pickup and actual flights before booking. Road transfer still about four hours. 27 Dec dated rate terms rechecked: 20% (1,861 RON/room) due 1 Jan, balance 7,445 RON/room due 20 Jan; 20% forfeited until 19 Jan, then 100% nonrefundable. Avoid prepaying while flights unconfirmed. Jan 31 early rate two rooms checked at 9,796 + 140 RON tax per couple (≈€1,858), 20% due 1 Jan if booked now, balance 28 Feb; 20% cancellation until 27 Feb then 100%. Standard ground-floor rate 10,713 + 140 RON tax/couple (≈€2,029), balance 3 Aug, two-room stock subsequently confirmed; cancellation depends on rate (see below). Standard plus indicative €215 flight and €243 private van ≈€2,487/couple. Dated AI includes local spirits, beer, wine, soft drinks and beach-bar soft drinks/draft beer/coffee/wine 08:30–18:00. Google Flights €430 group listing again failed when selecting return, baggage unverified. Further 27 Dec check: two standard ground-floor AI rooms confirmed at 21,426 RON + 280 RON group tax. The advertised [free cancellation option](https://www.litoralulromanesc.ro/en/oferta_anulare_gratuita.htm) requires a fully paid standard reservation and a request at least 10 days before check-in; amounts may be used for another seaside booking instead of cash refund, subject to individual review. Otherwise 10% + VAT lost through 8 Aug, 100% from 9 Aug. [Kirvad’s route-specific private transfer](https://kirvadtour.ro/transfer-privat-mangalia-otopeni/) states pickup from exact addresses in southern seaside resorts, published baggage 40 kg hold + 5 kg hand and flight-number monitoring/24-hour dispatch. Confirm exact vehicle capacity and Saturn address/date before relying on tariff."
     },
     {
       "country": "Romania",
@@ -1630,6 +1635,60 @@
       "lon": 28.59,
       "url": "https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
       "notes": "26 Dec: two Ultra AI rooms checked, 12,820 RON incl. tax/couple (≈€2,397 at ECB 5.3489 RON/EUR), bar 08:00–24:00. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple. Flight selection returned no result; shuttle dates/baggage unconfirmed."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Relax Hotel",
+      "resort": "Kolymbia",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 2830.68,
+      "groupPrice": 5661.36,
+      "status": "package",
+      "rating": "78.3% HC, 4.8/6 (388)",
+      "beach": "100–250 m",
+      "seaTemp": 28.2,
+      "lat": 36.2576,
+      "lon": 28.1437,
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=8643&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "27 Dec: checked LMX Smart four adults/two doubles, full AI, return transfers and one checked bag/person (weight not specified). €5,521.36 group plus estimated €140 climate levy (€5/room/night). Aegean via ATH both ways, VIE 11:40–RHO 20:00; return RHO 06:00–VIE 10:40. [Hotel](https://www.relaxhotel.gr/) says 100 m to sea; [Eurowings Holidays](https://holidays.eurowings.com/en-de/hotel/greece/kolymbia/relax-20098) describes 250 m to sandy beach, included local alcoholic drinks 11:00–23:00, soft drinks 10:30–23:00; possible A/C charge, confirm LMX terms."
+    },
+    {
+      "country": "Albania",
+      "slug": "albania",
+      "hotel": "Hotel Elesio",
+      "resort": "Golem",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2868.47,
+      "groupPrice": 5736.94,
+      "status": "estimate",
+      "rating": "9.0/10 (118)",
+      "beach": "0 m, private sandy beach",
+      "seaTemp": 25.6,
+      "lat": 41.25,
+      "lon": 19.52,
+      "url": "https://www.jeka.ro/elesio_43481.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0",
+      "notes": "27 Dec: Jeka exact 14-night AI balcony double €2,342/room; room selector offered two for €4,684, no checkout. Prior indicative flights €358/pair + airport taxi €59/pair + €109.47 tax reserve = ≈€2,868.47/pair; transport not finalized. [Hotel](https://www.hotelelesio.com/) private sandy beach; [Booking reviews](https://www.booking.com/hotel/al/elesio.en-gb.html). [TUI](https://www.tui.at/hotels/hotel-elesio-575552/hotelinformation/) AI meals and selected alcoholic/nonalcoholic beverages, pool bar only, beach bar extra; some critical AI food/drink/service reviews. 5% early rate to 31 Dec; displayed deposit 10% due 27 Dec and balance by 13 Jul, reconfirm; cancellation unknown."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "Hotel Don Juan Tossa",
+      "resort": "Tossa de Mar",
+      "start": "2027-08-16",
+      "end": "2027-08-30",
+      "price": 3350,
+      "groupPrice": 6700,
+      "status": "near-miss",
+      "rating": "9.1/10 (4,632 seller reviews)",
+      "beach": "350 m",
+      "seaTemp": 25.4,
+      "lat": 41.73247,
+      "lon": 2.93381,
+      "url": "https://www.jump2spain.com/en/booking-deal/40711/summer-2027-family-special-in-tossa-de-mar?mealPlanId=5",
+      "notes": "27 Dec: 14-night AI calendar for four adults displays €1,675/person for Aug 16–30, i.e. €3,350/pair hotel alone; dates then reported unavailable. Other Aug 1–16 start prices €1,675–1,782/person; cheaper €1,381 headline has Aug 31 start (September return). Not a qualifying or bookable quote. [Hotel](https://www.donjuantossa.com/en/hotels/512_hotel-donjuantossa?showCalendar=1) 350 m to Platja Gran; [AI terms](https://content2.boitaullresort.com/donjuantossa/ti-don-juan-tossa-en1685028450.pdf) cover buffet meals, domestic beers, wines, spirits and drinks."
     }
   ]
 }

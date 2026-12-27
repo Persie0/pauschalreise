@@ -2,7 +2,7 @@
 
 [All countries](../README.md) · [Worldwide price ranking](../CHEAPEST.md) · [Water temperatures](../WATER-TEMPERATURES.md)
 
-Initial check 2026-12-25; new findings and rechecks 2026-12-26. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
+Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices per couple unless noted. German travel search links may reopen the date filter rather than an individual offer; re-check availability.
 
 ## August sea temperature
 
@@ -36,6 +36,7 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 | [Nirvana Beach](https://www.holidaycheck.at/ho/angebote-nirvana-beach-hotel/aa610269-34f8-3deb-b157-e2604a699068/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,665 | €5,330 | Confirmed four-person package | 80% HC, 4.8/6 (97) | 100 m | 27.2°C |
 | [Koni Village](https://www.holidaycheck.at/ho/angebote-koni-village-hotel/49dcf869-5aa6-3dc3-9398-c62bb86d819d/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 12–26 Aug | €2,766 | €5,532 | Advertised / tariff floor | 81% HC, 4.5/6 (146) | 1 km | 26.3°C |
 | [Fantasy](https://www.holidaycheck.at/ho/angebote-fantasy-hotel-rhodes/c52a0065-9155-3b00-9591-49a8f2875bb0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 17–31 Aug | €2,803.5 | €5,607 | Confirmed four-person package | 87% HC, 5/6 (2,345) | 1.8 km, free shuttle | 28.2°C |
+| [Relax Hotel](https://buchen.urlaubsguru.at/search/offer?aid=8643&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) | 16–30 Aug | €2,830.68 | €5,661.36 | Confirmed four-person package | 78.3% HC, 4.8/6 (388) | 100–250 m | 28.2°C |
 | [Palmariva Beach Hotel](https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2) | 17–31 Aug | €2,852.5 | €5,705 | Independent estimate | 8.2/10 (1,245+); 77% HC | 0 m, private sandy beach | 26.4°C |
 | [Rethymno Village](https://www.holidaycheck.at/ho/angebote-rethymno-village/5acf4701-d1e1-30b4-93c9-0f9f8edb779a/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 16–30 Aug | €3,070 | €6,140 | Not qualifying | 91% HC (835) | 150–250 m | 26.7°C |
 
@@ -118,3 +119,10 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 - **€2,541 per couple**, Confirmed four-person package; 12–26 Aug.
 - 26 Dec: Coral Travel checked €4,942–5,002 group for two doubles, plus €140 estimated climate tax = €2,541–2,571 per couple. Full AI, return transfers, Aegean via ATH both ways and 23kg/person checked baggage. 1.7 km roadside walk to public sand/pebble beach; free seasonal/weather-dependent shuttle at 10:00 and 13:00. A/C and beach chairs extra; amount unverified.
 - [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=60248&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4)
+
+### Relax Hotel
+
+- **€2,830.68 per couple**, Confirmed four-person package; 16–30 Aug.
+- 27 Dec: checked LMX Smart four adults/two doubles, full AI, return transfers and one checked bag/person (weight not specified). €5,521.36 group plus estimated €140 climate levy (€5/room/night). Aegean via ATH both ways, VIE 11:40–RHO 20:00; return RHO 06:00–VIE 10:40. [Hotel](https://www.relaxhotel.gr/) says 100 m to sea; [Eurowings Holidays](https://holidays.eurowings.com/en-de/hotel/greece/kolymbia/relax-20098) describes 250 m to sandy beach, included local alcoholic drinks 11:00–23:00, soft drinks 10:30–23:00; possible A/C charge, confirm LMX terms.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=8643&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)
+

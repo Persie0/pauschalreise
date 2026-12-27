@@ -49,6 +49,7 @@ Not a forecast for August 2027. Mostly recent-decade monthly means based on sate
 | [Albania](countries/albania.md) | Golem | 25.6°C | [Historical source](https://seatemperature.info/august/golem-water-temperature.html) |
 | [Albania](countries/albania.md) | Durrës | 25.6°C | [Historical source](https://seatemperature.info/august/durres-water-temperature.html) |
 | [France](countries/france.md) | Nice | 25.5°C | [Historical source](https://seatemperature.info/august/nice-water-temperature.html) |
+| [Spain](countries/spain.md) | Tossa de Mar | 25.4°C | [Historical source](https://seatemperature.info/august/tossa-de-mar-water-temperature.html) |
 | [Romania](countries/romania.md) | Saturn | 25.3°C | [Historical source](https://seatemperature.info/august/saturn-water-temperature.html) |
 | [Romania](countries/romania.md) | Neptun / Olimp | 25.3°C | [Historical source](https://seatemperature.info/august/neptun-water-temperature.html) |
 | [Romania](countries/romania.md) | Mamaia | 25.2°C | [Historical source](https://seatemperature.info/august/mamaia-water-temperature.html) |
