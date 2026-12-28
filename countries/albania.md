@@ -66,3 +66,7 @@ Warmer Adriatic alternative outside EU. Package local taxes not verified for 202
 
 - [Gloria Palace](https://www.jeka.ro/gloria-palace-hotel-spa_43344.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0), 17–31 Aug: cheapest actual AI €3,152/room, two-room selector €6,304, already above budget before airfare/transfer. Cheaper €2,007 room was not AI.
 - [VM Resort](https://www.jeka.ro/vm-resort-spa_43486.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0), same dates: €2,148 breakfast only, no verified AI quote. Marbella package recheck stalled at availability, retain earlier price as historical.
+
+## 28 December: further screening
+
+[Jeka Adria Palace](https://www.jeka.ro/adria-palace_43332.aspx?p-date=17082027&p-nights=14&tab=p&p-adults=2&p-children=0) 17–31 Aug AI €3,182/room, two-room selector offered stock, hotel alone above cap. Cheaper €1,114 is breakfast only. Garden Palace and Albanian Star date filters fell back to Romanian charter. [Marbella Club Paradiso](https://www.paradisotravel.com/letovanje-albanija/drac/hotel-marbella.html) preliminary fixed 7-night own-transport AI tariff €383/person/week for 6–13, 13–20 or 20–27 Aug, two consecutive weeks €1,532/pair + €28 tourist tax, but tariff explicitly still being prepared through 31 Dec 2026; no 14-night stock or AI beverage details verified. Recheck after publication; not ranked.

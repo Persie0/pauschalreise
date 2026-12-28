@@ -28,3 +28,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 - Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor.
 - [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
 
+
+## 28 December: additional over-budget tariff
+
+[Nicotera Beach Village, Calabria](https://www.demirviaggi.com/nicotera-beach-village-estate/), genuine AI, 17–31 Aug tariff €4,440/pair plus €168 club cards = €4,608/pair hotel only, before tax/flights/transfers. If weekly arrival required, 14–28 Aug €4,998/pair. No two-room inventory verified, above cap.

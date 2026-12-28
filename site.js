@@ -13,7 +13,7 @@ const COUNTRY_NAMES = {
   Malta:'Malta', Montenegro:'Montenegro', Italy:'Italien', France:'Frankreich', Portugal:'Portugal', Slovenia:'Slowenien',
   'Sri Lanka':'Sri Lanka', Thailand:'Thailand', Vietnam:'Vietnam', Indonesia:'Indonesien', Maldives:'Malediven', Malaysia:'Malaysia',
   'United Arab Emirates':'Vereinigte Arabische Emirate', Oman:'Oman', Qatar:'Katar', 'Dominican Republic':'Dominikanische Republik',
-  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien', Cuba:'Kuba', Bahrain:'Bahrain', Jordan:'Jordanien'
+  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien', Cuba:'Kuba', Bahrain:'Bahrain', Jordan:'Jordanien', 'Bosnia and Herzegovina':'Bosnien und Herzegowina'
 };
 const EVIDENCE_EN = {package:'Four-person package',estimate:'Independent estimate','one-room':'One-room quote',floor:'Country price floor','near-miss':'Near miss · not qualifying',screened:'Screened / no confirmed quote'};
 export const countryName = value => Object.hasOwn(COUNTRY_NAMES,text(value))?COUNTRY_NAMES[text(value)]:text(value);

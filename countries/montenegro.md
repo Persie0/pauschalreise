@@ -31,3 +31,9 @@ Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/coupl
 
 - [Aleksandar Budva](https://elmar.rs/aranzmani/letovanje/crna-gora/budva/hotel-aleksandar-budva/): published per-person nightly €85 HB + €20 AI + €1.50 tax, equivalent to €2,982/couple for 14 nights before transport; availability unverified, not under cap once flights and transfer included.
 - [Carine Park Bijela](https://ardtravel.ba/hotel/carine-hotel-park-4-bijela): 17–31 Aug tariff €3,320/pair hotel alone including estimated tax even with early and long-stay discounts; no eligible package.
+
+## 28 December: Slovenska Plaža tariff
+
+[El Mar 2027 tariff](https://elmar.rs/aranzmani/letovanje/crna-gora/budva/hoteli-slovenska-plaza-budva/) July/Aug HB €79/person/day + €20 AI supplement + €1.50 tax/insurance = €2,814/pair hotel before transport, stock unverified. 50–150 m beach, loungers extra, [Booking](https://www.booking.com/hotel/me/slovenska-plaza-budva1.en-gb.html) 7.7/10 (96). Historical Budva sea 26°C. Likely over cap with flights/transfers.
+
+[Carine Delfin Forza tariff](https://forzatravel.rs/accommodation/carine-delfin-hotel) 17–31 Aug mountain view €3,682.50/pair hotel incl taxes/insurance, no stock. [Azul Beach Resort](https://montesoltravel.me/me/aranzman/azul-beach-resort-montenegro-4%2A-ulcinj/) discounted August suite rates above cap, deadline expired Dec25, no exact double rate.

@@ -1,5 +1,12 @@
 # Research update history
 
+## 2026-12-28
+
+- Olympos Beach Faliraki comparison, exactly 17–31 Aug: confirmed direct Austrian package €4,127.50/pair including estimated levy; independently selected AI hotel, direct Ryanair return and dated minivan transfer plus estimated two checked bags €3,778.18–3,855.18/pair. Both above general budget; conditional cashback not deducted. Nirvana Beach direct package checked at €2,600/pair, previous €2,665.
+- Romania: exact four-seat Ryanair return on 5–19 Aug, two AI rooms checked at Tismana and Modern Mamaia; dated Mamaia and nearby Neptun shuttles selected. Totals ≈€2,199–2,206/pair at Tismana (hotel-address last mile unconfirmed), €2,982/pair at Modern with four 20kg bags; severe early-rate cancellation and early return. Neko meal/transfer buffers recorded.
+- Spain Copacabana two-room AI estimate €2,218.48/pair before bags, low ratings; Malta Cardor confirmed one apartment only; Vietnam Selectum hotel-only over cap; alternate Balkan and Italy tariffs screened. Added Bosnia and Herzegovina and Cam Ranh historical sea temperature.
+- 29 countries, 74 research records, 57 resort temperature entries; German notes updated.
+
 ## 2026-12-27
 
 - Added Relax Hotel, Rhodes (four-person package €2,830.68/pair including estimated climate levy), Hotel Elesio, Golem (€2,868.47/pair estimate; transport unconfirmed), and Don Juan Tossa (over-budget hotel-only and dates unavailable). Reclassified Penelope Beach as near-miss: the available 16–30 Aug itinerary lands after midnight, and the same-day-arrival alternative exceeds cap with tax reserve. Earlier quote preserved for history.

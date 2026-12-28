@@ -20,6 +20,7 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
 | [htop Palm Beach & Spa](https://www.hoo.travel/hotel/htop-palm-beach?id=e01b2dae-d4b6-4b3e-8895-fddee8d0cf32&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,038.48 | €4,076.96 | Independent estimate | 7.0/10 (830); 59% HC | 700–750 m | 25.6°C |
+| [BLUESEA Copacabana](https://www.jump2spain.com/en/booking/step-2/617581/14-nights-blue-sea-copacabana-3-located-in-lloret-de-mar-costa-brava-in-all-inclusive) | 16–30 Aug | €2,218.48 | €4,436.96 | Independent estimate | 6.4/10 (1,934); 50% HC, 3.1/6 (24) | 650 m | 25.6°C |
 | [BLUESEA Montevista Hawai](https://www.jump2spain.com/en/booking-deal/36525/all-inclusive-hotel-in-lloret-de-mar-for-2027) | 16–30 Aug | €2,350.48 | €4,700.96 | Independent estimate | 6.5/10 (2,456); 43% HC | 600 m–1.1 km uphill | 25.6°C |
 | [Castillo Beach](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 7–21 Aug | €2,398.57 | €4,797.14 | Not qualifying | 35% HC | Not verified | 22.5°C |
 | [MLL Caribbean Bay](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,416.26 | €4,832.52 | Not qualifying | 46% HC | Not verified | 26.9°C |
@@ -71,3 +72,8 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 - 27 Dec: 14-night AI calendar for four adults displays €1,675/person for Aug 16–30, i.e. €3,350/pair hotel alone; dates then reported unavailable. Other Aug 1–16 start prices €1,675–1,782/person; cheaper €1,381 headline has Aug 31 start (September return). Not a qualifying or bookable quote. [Hotel](https://www.donjuantossa.com/en/hotels/512_hotel-donjuantossa?showCalendar=1) 350 m to Platja Gran; [AI terms](https://content2.boitaullresort.com/donjuantossa/ti-don-juan-tossa-en1685028450.pdf) cover buffet meals, domestic beers, wines, spirits and drinks.
 - [Provider / search link](https://www.jump2spain.com/en/booking-deal/40711/summer-2027-family-special-in-tossa-de-mar?mealPlanId=5)
 
+
+## 28 December: BLUESEA Copacabana
+
+**€2,218.48/pair estimate**, 16–30 Aug. 28 Dec: actual 14-night AI hotel room selection for 4 adults/2 doubles €3,676 group (€1,838/pair), local spirits/beer/wine/cocktails 10:00–23:00. Free cancellation through 8 Aug, €326 group charge 9–15 Aug, then full €3,676; €368 initial. Previous €588 indicative group flights + €136 shuttle + €36.96 tax = €4,436.96 group / €2,218.48 per couple before baggage, not combined confirmed. [Hotel FAQ](https://www.blueseahotels.com/en/hotels/costa-brava/lloret-de-mar/bluesea-copacabana/faqs/) 650 m public sandy beach, <10 min walk; [HolidayCheck](https://www.holidaycheck.at/hi/bluesea-copacabana/7479fcff-daee-3c16-9131-efa063a68622) weak reviews. Seller rating 6.8/10 (441).
+- [Hotel selection](https://www.jump2spain.com/en/booking/step-2/617581/14-nights-blue-sea-copacabana-3-located-in-lloret-de-mar-costa-brava-in-all-inclusive)

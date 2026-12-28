@@ -40,3 +40,7 @@ Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/c
 - Country screened; no qualifying exact-August price found.
 - [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
 
+
+## 28 December: BM Beach recheck
+
+[Direct hotel booking engine](https://www.bmhotelsresorts.com/bm-beach-hotel/) returned no availability even for one double 16–30 Aug; not evidence for every August window. Package floor remains unconfirmed. Hotel advertises alcoholic AI and 300 m private beach; about 90 km from DXB. No new exact group quote.

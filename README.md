@@ -1,6 +1,6 @@
 # August 2027 · all-inclusive beach holidays
 
-Research snapshot: **2026-12-27**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
+Research snapshot: **2026-12-28**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
 
 [Cheapest offers across all countries](CHEAPEST.md) · [Water temperatures and sources](WATER-TEMPERATURES.md) · [Machine-readable data](data/offers.json) · [Interactive map](https://persie0.github.io/pauschalreise/)
 
@@ -24,12 +24,13 @@ Research snapshot: **2026-12-27**. Earlier checked quotes are retained when not 
 
 **Important:** Independent quotes are estimates, not complete confirmed bookings. Spain's cheapest single room still needs second room availability. Some packages have potential local taxes/A/C extras. See each country file for exact terms and alternatives.
 
-## All countries checked (28)
+## All countries checked (29)
 
 | Country | EU | August sea examples | Country research |
 |---|---|---|---|
 | Albania | No | Golem: 25.6°C; Durrës: 25.6°C | [Details](countries/albania.md) |
 | Bahrain | No | Manama: 34.1°C | [Details](countries/bahrain.md) |
+| Bosnia and Herzegovina | No | Neum: 25.5°C | [Details](countries/bosnia-and-herzegovina.md) |
 | Costa Rica | No | Guanacaste: 28.9°C | [Details](countries/costa-rica.md) |
 | Croatia | Yes | Jelsa, Hvar: 25.1°C; Zadar: 26.1°C | [Details](countries/croatia.md) |
 | Cuba | No | Varadero: 29.9°C | [Details](countries/cuba.md) |
@@ -55,7 +56,7 @@ Research snapshot: **2026-12-27**. Earlier checked quotes are retained when not 
 | Sri Lanka | No | Bentota, southwest: 27.8°C; Trincomalee, east: 28.8°C | [Details](countries/sri-lanka.md) |
 | Thailand | No | Phuket: 29.4°C | [Details](countries/thailand.md) |
 | United Arab Emirates | No | Ras al Khaimah: 33.0°C | [Details](countries/uae.md) |
-| Vietnam | No | Nha Trang: 28.4°C | [Details](countries/vietnam.md) |
+| Vietnam | No | Nha Trang: 28.4°C; Cam Ranh: 28.4°C | [Details](countries/vietnam.md) |
 
 ## Method
 

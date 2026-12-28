@@ -16,6 +16,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
+| [Cardor Holiday Complex](https://www.restplatzboerse.at/hotel/61971/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 9–23 Aug | €2,967.12 | €5,934.24 | One room only | 41% HC, 3.6/6 (32) | Not verified | 26.5°C |
 | [Regional advertised price floor](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €3,096 | €6,192 | Advertised / tariff floor | Not verified | Not verified | 26.5°C |
 
 ## Details and caveats
@@ -26,3 +27,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 - Advertised or indicative floor; exact August departure, two-room inventory, taxes and beach/AI inclusions not verified. Listed location is a representative coastal resort, not necessarily tied to the floor.
 - [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
 
+
+## 28 December: identified single-room floor
+
+[Cardor Holiday Complex](https://www.restplatzboerse.at/hotel/61971/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) 9–23 Aug DERTOUR XDER €2,967.12 single apartment for 2 adults, verified available; direct Malta Airlines VIE 12:35–MLA 14:55, MLA 09:25–VIE 11:45, AI, transfer, baggage. Local levy extra; second room not checked; 41% HC 3.6/6 (32), rocky promenade a few minutes, no sandy beachfront. Not a recommendation. Soreda next floor €3,276/couple single room.
