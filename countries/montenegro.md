@@ -10,6 +10,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: No. Prices p
 |---|---:|---|
 | Budva | 26.0°C | [Historical data](https://seatemperature.info/august/budva-water-temperature.html) |
 | Ulcinj | 25.2°C | [Historical data](https://seatemperature.info/august/ulcinj-water-temperature.html) |
+| Igalo | 26.2°C | [Historical data](https://seatemperature.info/august/igalo-water-temperature.html) |
 
 Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap.
 
@@ -17,6 +18,7 @@ Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/coupl
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
+| [Talia Hotel & Spa](https://www.zajazdy.sk/dovolenka-talia-hotel-spa-boka-kotorska-cierna-hora-z2466393/?doprava=5&f=1037311&index=1&odjezd_m=8&strava=13&typ=3&zeme=z222) | 7–21 Aug | €2,630 | €5,260 | Not qualifying | 3.9/5 TripAdvisor (78) | 50–250 m; public beach | 26.2°C |
 | [Regional advertised price floor](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €3,454 | €6,908 | Advertised / tariff floor | Not verified | Not verified | 26.0°C |
 
 ## Details and caveats
@@ -37,3 +39,10 @@ Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/coupl
 [El Mar 2027 tariff](https://elmar.rs/aranzmani/letovanje/crna-gora/budva/hoteli-slovenska-plaza-budva/) July/Aug HB €79/person/day + €20 AI supplement + €1.50 tax/insurance = €2,814/pair hotel before transport, stock unverified. 50–150 m beach, loungers extra, [Booking](https://www.booking.com/hotel/me/slovenska-plaza-budva1.en-gb.html) 7.7/10 (96). Historical Budva sea 26°C. Likely over cap with flights/transfers.
 
 [Carine Delfin Forza tariff](https://forzatravel.rs/accommodation/carine-delfin-hotel) 17–31 Aug mountain view €3,682.50/pair hotel incl taxes/insurance, no stock. [Azul Beach Resort](https://montesoltravel.me/me/aranzman/azul-beach-resort-montenegro-4%2A-ulcinj/) discounted August suite rates above cap, deadline expired Dec25, no exact double rate.
+
+## 29 December 2026: updated check
+
+### Talia Hotel & Spa
+
+**€2,630 per couple, near-miss, 2027-08-07–2027-08-21.** 29 Dec: Cedok via Zajazdy advertised one-week own-transport AI €647/person 7–14 Aug and €646–647/person 14–21 Aug, meals/local alcohol in 3 bars, €1.50/person/day tax. Two weeks ≈€2,628–2,630/pair hotel+tax, not a continuous stay or two-room inventory confirmation; flights and transfers extra. [Dubrovnik–Igalo published transfer](https://airport-transfer.me/en/airport-dubrovnik/) €100 per vehicle one way up to four, approximate €100/pair return if symmetric, not a dated quote; only ~€270/pair remaining for flights and bags. Public beach loungers extra, operator 50m vs seller 250m. [Rating](https://www.google.rs/travel/hotels/entity/CgsI2uTEpZqX5_fUARAB?hl=en). No 14-night Talia rate.
+- [Provider / search link](https://www.zajazdy.sk/dovolenka-talia-hotel-spa-boka-kotorska-cierna-hora-z2466393/?doprava=5&f=1037311&index=1&odjezd_m=8&strava=13&typ=3&zeme=z222)

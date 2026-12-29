@@ -1,6 +1,6 @@
 # August 2027 · all-inclusive beach holidays
 
-Research snapshot: **2026-12-28**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
+Research snapshot: **2026-12-29**. Earlier checked quotes are retained when not superseded by newer confirmed evidence. Prices can change, and no booking has been made.
 
 [Cheapest offers across all countries](CHEAPEST.md) · [Water temperatures and sources](WATER-TEMPERATURES.md) · [Machine-readable data](data/offers.json) · [Interactive map](https://persie0.github.io/pauschalreise/)
 
@@ -15,44 +15,49 @@ Research snapshot: **2026-12-28**. Earlier checked quotes are retained when not 
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
-| [Romania](countries/romania.md) · [Tismana Jupiter – economy double](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €1,817 | €3,634 | Independent estimate | 8.6/10 (288) | 250 m | 25.6°C |
 | [Spain](countries/spain.md) · [htop Palm Beach & Spa](https://www.hoo.travel/hotel/htop-palm-beach?id=e01b2dae-d4b6-4b3e-8895-fddee8d0cf32&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,038.48 | €4,076.96 | Independent estimate | 7.0/10 (830); 59% HC | 700–750 m | 25.6°C |
+| [Romania](countries/romania.md) · [Tismana Jupiter – early August](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0) | 5–19 Aug | €2,199 | €4,398 | Independent estimate | 8.6/10 (288) | 250 m | 25.6°C |
 | [Greece](countries/greece.md) · [Hotel Ilios](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&nid=GR&aid=9405) | 12–26 Aug | €2,301.88 | €4,603.75 | Confirmed four-person package | 57% HC, 3.9/6 (70) | 400 m | 26.3°C |
 | [Albania](countries/albania.md) · [Marbella Beach Hotel](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=243732) | 17–31 Aug | €2,678 | €5,356 | Confirmed four-person package | 7.8/10 (627) | 25 m; private sandy beach | 25.6°C |
 | [Cyprus](countries/cyprus.md) · [Hylatio Tourist Village](https://www.holidaycheck.at/ho/angebote-hylatio-tourist-village/277edcea-f88e-3853-acae-5a5a958b8be0/package?_offer=airport:~VIE,boardType:GT06-AI,departureDate:2027-08-01,duration:14,returnDate:2027-08-31,rooms:a-a_a-a,specialJourneyAttribute:~GT14-TR) | 11–25 Aug | €2,777.73 | €5,555.45 | Confirmed four-person package | 8.6/10 (222); 44% HC, 3.4/6 (31) | 500 m | 28.0°C |
 | [Croatia](countries/croatia.md) · [Hotel Hvar](https://www.hofer-reisen.at/at/hotels/hotel-hvar-a1708-o) | 17–31 Aug | €2,894.6 | €5,789.2 | Independent estimate | 97% HC, 4.9/6 (105); 7.7/10 (552) | 100–200 m, public pebble/sand | 25.1°C |
 
-**Important:** Independent quotes are estimates, not complete confirmed bookings. Spain's cheapest single room still needs second room availability. Some packages have potential local taxes/A/C extras. See each country file for exact terms and alternatives.
+**Important:** Independent quotes are estimates, not complete confirmed bookings. Spain's cheapest single room still needs second room availability. Some packages have potential local taxes/A/C/baggage extras. Earlier 17–31 August Romania estimates are now historical near-misses because compatible return flights have not been established. See each country file for exact terms and alternatives.
 
-## All countries checked (29)
+## All countries and destinations checked (34)
 
 | Country | EU | August sea examples | Country research |
 |---|---|---|---|
 | Albania | No | Golem: 25.6°C; Durrës: 25.6°C | [Details](countries/albania.md) |
+| Aruba | No | Oranjestad: 28.0°C | [Details](countries/aruba.md) |
+| Bahamas | No | Nassau: 30.1°C | [Details](countries/bahamas.md) |
 | Bahrain | No | Manama: 34.1°C | [Details](countries/bahrain.md) |
+| Barbados | No | Bridgetown: 28.9°C | [Details](countries/barbados.md) |
 | Bosnia and Herzegovina | No | Neum: 25.5°C | [Details](countries/bosnia-and-herzegovina.md) |
 | Costa Rica | No | Guanacaste: 28.9°C | [Details](countries/costa-rica.md) |
 | Croatia | Yes | Jelsa, Hvar: 25.1°C; Zadar: 26.1°C | [Details](countries/croatia.md) |
 | Cuba | No | Varadero: 29.9°C | [Details](countries/cuba.md) |
-| Cyprus | Yes | Pissouri: 28.0°C; Protaras: 28.7°C; Polis: 28.8°C | [Details](countries/cyprus.md) |
+| Curaçao | No | Willemstad: 28.4°C | [Details](countries/curacao.md) |
+| Cyprus | Yes | Pissouri: 28.0°C; Protaras: 28.7°C; Polis: 28.8°C; Paphos: 28.4°C | [Details](countries/cyprus.md) |
 | Dominican Republic | No | Punta Cana: 28.9°C | [Details](countries/dominican-republic.md) |
 | France | Yes | Nice: 25.5°C; Marseille: 23.2°C | [Details](countries/france.md) |
 | Georgia | No | Batumi: 26.8°C | [Details](countries/georgia.md) |
 | Greece | Yes | Hersonissos: 26.3°C; Malia: 26.3°C; Faliraki: 28.1°C; Theologos: 27.2°C; Kolymbia: 28.2°C; Kanoni: 26.4°C; Skala Fourkas: 26.9°C; Eretria: 26.4°C; Rethymno: 26.7°C; Stalida: 26.3°C | [Details](countries/greece.md) |
 | Indonesia | No | Nusa Dua, Bali: 26.3°C | [Details](countries/indonesia.md) |
 | Italy | Yes | Catania, Sicily: 26.8°C; Tropea, Calabria: 27.5°C; Rimini: 26.4°C | [Details](countries/italy.md) |
+| Jamaica | No | Montego Bay: 29.6°C | [Details](countries/jamaica.md) |
 | Jordan | No | Aqaba: 28.1°C | [Details](countries/jordan.md) |
 | Malaysia | No | Redang: 29.8°C; Langkawi: 30.2°C | [Details](countries/malaysia.md) |
 | Maldives | No | Malé: 29.0°C | [Details](countries/maldives.md) |
 | Malta | Yes | Malta: 26.5°C | [Details](countries/malta.md) |
 | Mexico | No | Cancún: 29.5°C | [Details](countries/mexico.md) |
-| Montenegro | No | Budva: 26.0°C; Ulcinj: 25.2°C | [Details](countries/montenegro.md) |
+| Montenegro | No | Budva: 26.0°C; Ulcinj: 25.2°C; Igalo: 26.2°C | [Details](countries/montenegro.md) |
 | Oman | No | Muscat: 30.2°C; Salalah: 24.1°C | [Details](countries/oman.md) |
 | Portugal | Yes | Algarve: 20.7°C | [Details](countries/portugal.md) |
 | Qatar | No | Doha: 34.4°C | [Details](countries/qatar.md) |
 | Romania | Yes | Jupiter: 25.6°C; Mamaia: 25.2°C; Saturn: 25.3°C; Neptun / Olimp: 25.3°C | [Details](countries/romania.md) |
 | Slovenia | Yes | Portorož: 26.1°C; Piran: 26.0°C | [Details](countries/slovenia.md) |
-| Spain | Yes | Lloret de Mar: 25.6°C; Mallorca: 26.9°C; Fuerteventura: 22.5°C; Tossa de Mar: 25.4°C | [Details](countries/spain.md) |
+| Spain | Yes | Lloret de Mar: 25.6°C; Mallorca: 26.9°C; Fuerteventura: 22.5°C; Tossa de Mar: 25.4°C; Santa Susanna: 25.6°C | [Details](countries/spain.md) |
 | Sri Lanka | No | Bentota, southwest: 27.8°C; Trincomalee, east: 28.8°C | [Details](countries/sri-lanka.md) |
 | Thailand | No | Phuket: 29.4°C | [Details](countries/thailand.md) |
 | United Arab Emirates | No | Ras al Khaimah: 33.0°C | [Details](countries/uae.md) |

@@ -1,5 +1,12 @@
 # Research update history
 
+## 2026-12-29
+
+- New group packages: Kefalos Damon, Cyprus €2,879.64 before possible levy, €2,949.64 with reserve (baggage not shown); Lefkoniko Crete €2,839 incl estimated levy; htop Summer Sun Spain €2,505.41 incl estimated levy, low Booking rating. Akamanthea cheaper but conflicting Light AI terms; not qualifying.
+- Palmariva Beach Hotel: two AI rooms, exact selected four-seat nonstop return and both dated hotel transfers; €2,856.96/pair Basic or ~€2,899.94–2,976.94 with estimated two group bags. Hotel nonrefundable and first dinner likely missed. Olympos hotel-only €16 group reduction, no meaningful reprice; Nirvana unchanged.
+- Late-August Romania: selected Ryanair return lands too late on arrival day for coastal hotel, earlier estimated costs now historical near-misses until compatible return found; private Saturn hotel-address tariff confirmed. Malta official 2027 levy; Montenegro Talia two-week hotel-only provisional; UAE actual group quotes over cap.
+- Added Jamaica, Barbados, Curaçao, Bahamas and Aruba regional advertised floors only, and refreshed other worldwide group floors. 34 destinations, 83 research records, 65 historical sea readings; German translations retained. No booking.
+
 ## 2026-12-28
 
 - Olympos Beach Faliraki comparison, exactly 17–31 Aug: confirmed direct Austrian package €4,127.50/pair including estimated levy; independently selected AI hotel, direct Ryanair return and dated minivan transfer plus estimated two checked bags €3,778.18–3,855.18/pair. Both above general budget; conditional cashback not deducted. Nirvana Beach direct package checked at €2,600/pair, previous €2,665.

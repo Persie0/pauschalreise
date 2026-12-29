@@ -12,6 +12,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices 
 | Mallorca | 26.9°C | [Historical data](https://seatemperature.info/august/majorca-water-temperature.html) |
 | Fuerteventura | 22.5°C | [Historical data](https://seatemperature.info/august/fuerteventura-water-temperature.html) |
 | Tossa de Mar | 25.4°C | [Historical data](https://seatemperature.info/august/tossa-de-mar-water-temperature.html) |
+| Santa Susanna | 25.6°C | [Historical data](https://seatemperature.info/august/santa-susanna-water-temperature.html) |
 
 Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/).
 
@@ -24,6 +25,7 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 | [BLUESEA Montevista Hawai](https://www.jump2spain.com/en/booking-deal/36525/all-inclusive-hotel-in-lloret-de-mar-for-2027) | 16–30 Aug | €2,350.48 | €4,700.96 | Independent estimate | 6.5/10 (2,456); 43% HC | 600 m–1.1 km uphill | 25.6°C |
 | [Castillo Beach](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 7–21 Aug | €2,398.57 | €4,797.14 | Not qualifying | 35% HC | Not verified | 22.5°C |
 | [MLL Caribbean Bay](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 16–30 Aug | €2,416.26 | €4,832.52 | Not qualifying | 46% HC | Not verified | 26.9°C |
+| [htop Summer Sun](https://buchen.urlaubsguru.at/search/offer?aid=44842&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) | 17–31 Aug | €2,505.41 | €5,010.82 | Confirmed four-person package | 6.1/10 (664); 80.3% HC, 4/6 (76) | 150 m | 25.6°C |
 | [GHT Oasis Park & Spa](https://www.hoo.travel/hotel/hotel-ght-oasis-park-spa?id=cd18470b-e40d-4d3e-972c-3748eba46b3d&from=2027-08-16&to=2027-08-30&adults=2) | 16–30 Aug | €2,890.96 | €5,781.92 | Independent estimate | 79% HC, 4.6/6 (132) | 400 m | 25.6°C |
 | [htop Amatista](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €3,117 | €6,234 | Not qualifying | 8.1/10 | 50–100 m | 25.6°C |
 | [Hotel Don Juan Tossa](https://www.jump2spain.com/en/booking-deal/40711/summer-2027-family-special-in-tossa-de-mar?mealPlanId=5) | 16–30 Aug | €3,350 | €6,700 | Not qualifying | 9.1/10 (4,632 seller reviews) | 350 m | 25.4°C |
@@ -77,3 +79,10 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 
 **€2,218.48/pair estimate**, 16–30 Aug. 28 Dec: actual 14-night AI hotel room selection for 4 adults/2 doubles €3,676 group (€1,838/pair), local spirits/beer/wine/cocktails 10:00–23:00. Free cancellation through 8 Aug, €326 group charge 9–15 Aug, then full €3,676; €368 initial. Previous €588 indicative group flights + €136 shuttle + €36.96 tax = €4,436.96 group / €2,218.48 per couple before baggage, not combined confirmed. [Hotel FAQ](https://www.blueseahotels.com/en/hotels/costa-brava/lloret-de-mar/bluesea-copacabana/faqs/) 650 m public sandy beach, <10 min walk; [HolidayCheck](https://www.holidaycheck.at/hi/bluesea-copacabana/7479fcff-daee-3c16-9131-efa063a68622) weak reviews. Seller rating 6.8/10 (441).
 - [Hotel selection](https://www.jump2spain.com/en/booking/step-2/617581/14-nights-blue-sea-copacabana-3-located-in-lloret-de-mar-costa-brava-in-all-inclusive)
+
+## 29 December 2026: updated check
+
+### htop Summer Sun
+
+**€2,505.41 per couple, package, 2027-08-17–2027-08-31.** 29 Dec: actual FERIEN Touristik checkout four adults/two balcony/terrace doubles €4,973.86 group + estimated Catalan 3-star tax €36.96 = €5,010.82. Full AI, both BCN transfers included (nearby stop, last walk/self baggage), direct Austrian OS401 VIE06:50→BCN09:10 / OS402 BCN10:00→VIE12:15; one checked bag/person (weight not specified). €100/room refundable deposit separately; initial €1,740.85 group, balance €3,233.01 July 18, non-free cancellation. [Tax](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/), [Booking rating](https://www.booking.com/hotel/es/sant-jordi-santa-susanna.html) weak 6.1/10 (664), [hotel location](https://www.htophotels.com/en/hotels-destinations/hotels/summersun/location/) near beach. Not a strong quality pick.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=44842&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)

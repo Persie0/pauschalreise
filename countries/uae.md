@@ -16,8 +16,8 @@ Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/c
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
-| [BM Beach Hotel](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | €2,852 | €5,704 | Advertised / tariff floor | 77% HC, 4.4/6 (168); 6.4/10 Booking | Beachfront | 33.0°C |
-| [Radisson Resort Marjan Island](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | 12–26 Aug | €2,955.79 | €5,911.58 | Not qualifying | 7.5/10 (4,898); 42% HC (12) | Beachfront | 33.0°C |
+| [Radisson Resort Marjan Island](https://buchen.urlaubsguru.at/search/offer?aid=216015&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) | 12–26 Aug | €3,119.76 | €6,239.51 | Not qualifying | 63.8% HC, 4.5/6 (57); 7.5/10 (4,898) | Beachfront | 33.0°C |
+| [BM Beach Hotel](https://buchen.urlaubsguru.at/search/offer?aid=25407&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) | 12–26 Aug | €3,141.14 | €6,282.27 | Not qualifying | 77.3% HC, 4.4/6 (168); 6.4/10 Booking | Beachfront | 33.0°C |
 | [No qualifying quote found](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1) | — | — | — | No verified quote | Not verified | Not verified | 33.0°C |
 
 ## Details and caveats
@@ -44,3 +44,13 @@ Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/c
 ## 28 December: BM Beach recheck
 
 [Direct hotel booking engine](https://www.bmhotelsresorts.com/bm-beach-hotel/) returned no availability even for one double 16–30 Aug; not evidence for every August window. Package floor remains unconfirmed. Hotel advertises alcoholic AI and 300 m private beach; about 90 km from DXB. No new exact group quote.
+
+## 29 December 2026: updated check
+
+### Radisson Resort Marjan Island
+
+29 Dec: [actual four-adult/two-double quote](https://buchen.urlaubsguru.at/search/offer?aid=216015&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) 12–26 Aug, €6,132.38 group before estimated levy, connecting flights each way; prior regional one-couple floor had overnight arrival. [Official UAE fee information](https://www.uaesupremecouncil.org/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae.html) estimated AED15/room/night = 420 AED≈€107.13/group at [dated AED/EUR rate](https://wise.com/gb/currency-converter/aed-to-eur-rate/history/29-12-2026), exact fee classification verify. ≈€3,119.76 per couple, above cap. Not recommended.
+
+### BM Beach Hotel
+
+29 Dec: [actual four-adult/two-double quote](https://buchen.urlaubsguru.at/search/offer?aid=25407&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) 12–26 Aug, €6,175.14 group before levy; connecting flights VIE13:40→DXB03:15 next day, DXB04:25→VIE12:40. True AI local alcohol 11:00–23:00, private sandy beach, short usable stay; 17–31 Aug €6,407.14 before levy. [Official UAE fee information](https://www.uaesupremecouncil.org/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae.html) estimated AED15/room/night = 420 AED≈€107.13/group at [dated AED/EUR rate](https://wise.com/gb/currency-converter/aed-to-eur-rate/history/29-12-2026), exact fee classification verify. ≈€3,141.14 per couple, above cap. Not recommended.

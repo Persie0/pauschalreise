@@ -12,6 +12,10 @@ Checked 2026-12-28. EU: No.
 
 ## Findings
 
+| Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
+|---|---|---:|---:|---|---|---|---:|
+| [Grand Hotel Neum](https://www.maranta.hr/grand-hotel-neum) | — | — | — | No verified quote | 8.3/10 (1,937) | Not verified | 25.5°C |
+
 ### Grand Hotel Neum
 
 28 Dec: Maranta lists buffet breakfast, lunch and dinner and included local alcoholic beverages 10:00–23:00; pebbly/concrete beach reached by hotel elevators. No dated August 2027 AI price or two-room stock, VIE airfare or transfer confirmed; generic from-price not an eligible quote. [Booking rating](https://www.booking.com/hotel/ba/neum.html).
@@ -19,3 +23,9 @@ Checked 2026-12-28. EU: No.
 - Guest rating 8.3/10 (1,937). Pebbly/concrete beach accessible by elevators; exact distance not confirmed. No qualified price.
 
 Local [Sudex](https://sudex.ba/grand-hotel/) 2027 summer pricing still in preparation; [Avio Express](https://www.avioexpress.ba/hoteli/grand-hotel-neum/) price on request only. No contact made.
+
+## 29 December 2026: updated check
+
+### No qualifying new AI rate
+
+Marea 2027 tariff €84/person/night is breakfast only; Stella still in preparation. No newly verified true-AI quote.

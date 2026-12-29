@@ -38,3 +38,9 @@ Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds tim
 ## 28 December: alternate tariffs
 
 [Narcis Rabac](https://www.spektar-putovanja.hr/hrvatska-rabac-hotel-narcis/) 17–31 Aug AI published tariff with 15% early rate through 31 Jan €3,437.40/pair hotel plus €44.80 tax; actual rooms unverified and already above cap before transport. Hvar Gradtur 17–31 Aug tariff €2,419.10/pair hotel, worse than earlier Unis rate. No new qualifying candidate.
+
+## 29 December 2026: updated check
+
+### Hvar tariff check
+
+[ARD Hotel Hvar](https://ardtravel.ba/hotel/hotel-hvar-3-hvar-jelsa) published equivalent 17–31 Aug ≈€2,225/pair hotel + €57.30 tax, no stock; 50% deposit by Dec31, not better than previous Unis tariff.

@@ -19,16 +19,16 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 
 | Hotel | 2027 dates | €/couple | €/4 adults | Status | Guest rating | Beach distance | August sea |
 |---|---|---:|---:|---|---|---|---:|
-| [Tismana Jupiter – economy double](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €1,817 | €3,634 | Independent estimate | 8.6/10 (288) | 250 m | 25.6°C |
-| [Neko Saturn](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,131 | €4,262 | Independent estimate | 8.2/10 (560) | 20 m, private beach | 25.3°C |
+| [Tismana Jupiter – economy double](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €1,817 | €3,634 | Not qualifying | 8.6/10 (288) | 250 m | 25.6°C |
+| [Neko Saturn](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,131 | €4,262 | Not qualifying | 8.2/10 (560) | 20 m, private beach | 25.3°C |
 | [Tismana Jupiter – early August](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0) | 5–19 Aug | €2,199 | €4,398 | Independent estimate | 8.6/10 (288) | 250 m | 25.6°C |
-| [Holiday Blue Olimp](https://www.litoralulromanesc.ro/en/) | 16–30 Aug | €2,228 | €4,456 | Independent estimate | 7.8/10 (131) | 200 m | 25.3°C |
 | [Sirena Saturn](https://www.4booking.ro/?hotelId=BPDVXB&lang=en&arrival=2027-08-16&departure=2027-08-30&adults=4&rooms=2) | 16–30 Aug | €2,228 | €4,456 | Independent estimate | 7.7/10 (381) | 20 m | 25.3°C |
-| [Majestic Jupiter](https://www.litoralulromanesc.ro/en/) | 17–31 Aug | €2,248 | €4,496 | Independent estimate | 8.7/10 (441) | 250 m | 25.6°C |
-| [Victoria Mamaia](https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,334 | €4,668 | Independent estimate | 8.8/10 (908) | 25 m | 25.2°C |
-| [Mera Holiday Resort Venus](https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,387 | €4,774 | Independent estimate | 9.0/10 (245) | 400 m; private beach 800 m | 25.3°C |
-| [Modern Mamaia](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,438 | €4,876 | Independent estimate | 9.2/10 (561) | 30 m, private beach | 25.2°C |
-| [Delta Jupiter](https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,762 | €5,524 | Independent estimate | 9.0/10 (422) | 100 m, private beach | 25.6°C |
+| [Holiday Blue Olimp](https://www.litoralulromanesc.ro/en/) | 16–30 Aug | €2,228 | €4,456 | Independent estimate | 7.8/10 (131) | 200 m | 25.3°C |
+| [Majestic Jupiter](https://www.litoralulromanesc.ro/en/) | 17–31 Aug | €2,248 | €4,496 | Not qualifying | 8.7/10 (441) | 250 m | 25.6°C |
+| [Victoria Mamaia](https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,334 | €4,668 | Not qualifying | 8.8/10 (908) | 25 m | 25.2°C |
+| [Mera Holiday Resort Venus](https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,387 | €4,774 | Not qualifying | 9.0/10 (245) | 400 m; private beach 800 m | 25.3°C |
+| [Modern Mamaia](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0) | 17–31 Aug | €2,438 | €4,876 | Not qualifying | 9.2/10 (561) | 30 m, private beach | 25.2°C |
+| [Delta Jupiter](https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=) | 17–31 Aug | €2,762 | €5,524 | Not qualifying | 9.0/10 (422) | 100 m, private beach | 25.6°C |
 | [Modern Mamaia – early August](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0) | 5–19 Aug | €2,981.65 | €5,963.3 | Independent estimate | 9.2/10 (561) | 30 m, private beach | 25.2°C |
 
 ## Details and caveats
@@ -102,3 +102,9 @@ Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly
 - [Hotel quote](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0)
 
 Tismana follow-up: Dated shuttle to nearby Neptun checked for 4 adults (OTP 5 Aug 14:00–approx 18:24, Neptun 19 Aug 03:05–approx 07:00) at 1,360 RON/group; exact hotel-address transfer or last mile not confirmed. Budget 1,600 RON/group with possible address fees (≈€149.56/pair). The booking form advanced to passenger details; no hold.
+
+## 29 December 2026: updated check
+
+### 17–31 Aug: selected flight fails actual-night requirement
+
+29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers. [Kirvad Venus/Saturn private transfer tariff](https://kirvadtour.ro/transfer-privat-venus-otopeni/) now explicitly confirms hotel-address pickup/dropoff in Saturn: Kodiaq 4 passengers 2,450 RON return (≈€229/pair), 7-seat Vito 2,600 RON (≈€243/pair), per vehicle. Dates, bag fit and stock unconfirmed; incompatible outbound still not solved.

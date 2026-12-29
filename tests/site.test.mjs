@@ -114,3 +114,5 @@ test('dated catalogue entries have 14 nights entirely in August 2027 or explicit
 });
 
 test('new country and beach labels remain searchable in German', async () => { const catalogue=JSON.parse(await readFile(cataloguePath,'utf8')); const locale=JSON.parse(await readFile(localePath,'utf8')); const normalized=normalizeData(catalogue,locale.notes); assert.equal(countryName('Cuba'),'Kuba'); assert.equal(countryName('Jordan'),'Jordanien'); assert.equal(countryName('Bahrain'),'Bahrain'); assert.equal(beachLabel('30 m, private beach'),'30 m, Privatstrand'); assert.equal(beachLabel('1,700 m, free shuttle'),'1.700 m, kostenloser Shuttle'); assert.ok(selectOffers(normalized,{query:'Kuba',sort:'price'}).some(o=>o.slug==='cuba')); });
+
+test('Caribbean destination labels and evidence remain localized', async()=> { const c=await readCatalogue(); const locale=JSON.parse(await readFile(localePath,'utf8')); const n=normalizeData(c,locale.notes); assert.equal(countryName('Jamaica'),'Jamaika'); assert.ok(selectOffers(n,{query:'Jamaika',sort:'price'}).some(o=>o.slug==='jamaica' && o.status==='floor')); });

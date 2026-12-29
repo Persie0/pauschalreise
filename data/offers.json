@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "countries": [
     {
       "country": "Albania",
@@ -20,6 +20,32 @@
       "notes": "Warmer Adriatic alternative outside EU. Package local taxes not verified for 2027; Alvin estimate reserves €109/couple, using [Durrës municipal draft 2026](https://durres.gov.al/wp-content/uploads/2025/12/Projektvendim-per-sistemin-e-taksave-2026-ne-qytetin-e-Durresit-23.12.2025.pdf#page=10)."
     },
     {
+      "country": "Aruba",
+      "slug": "aruba",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Oranjestad",
+          "temp": 28,
+          "url": "https://seatemperature.info/august/aruba/oranjestad-water-temperature.html"
+        }
+      ],
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €20,658 group / €10,329 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
+      "country": "Bahamas",
+      "slug": "bahamas",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Nassau",
+          "temp": 30.1,
+          "url": "https://seatemperature.info/august/nassau-water-temperature.html"
+        }
+      ],
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €18,305 group / €9,152.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
       "country": "Bahrain",
       "slug": "bahrain",
       "eu": false,
@@ -31,6 +57,19 @@
         }
       ],
       "notes": "Very hot and humid in August; Austrian [BMEIA travel advice](https://www.bmeia.gv.at/reise-services/reiseinformation/land/bahrain) discourages non-essential travel as of 26 December 2026. No qualifying package confirmed."
+    },
+    {
+      "country": "Barbados",
+      "slug": "barbados",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Bridgetown",
+          "temp": 28.9,
+          "url": "https://seatemperature.info/august/bridgetown-water-temperature.html"
+        }
+      ],
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €13,635 group / €6,817.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
     },
     {
       "country": "Bosnia and Herzegovina",
@@ -56,7 +95,7 @@
           "url": "https://seatemperature.info/august/guanacaste-water-temperature.html"
         }
       ],
-      "notes": "Rainy season; one-couple advertised floor €5,406, earlier four-adult floor €6,358/couple. No confirmed under-cap match."
+      "notes": "Rainy season; one-couple advertised floor €5,406, earlier four-adult floor €6,358/couple. No confirmed under-cap match. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €12,695 group / €6,347.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Croatia",
@@ -90,6 +129,19 @@
       "notes": "No qualifying 14-night Vienna package found; Austrian [BMEIA travel advice](https://www.bmeia.gv.at/reise-services/reiseinformation/land/kuba) currently discourages non-essential travel due to fuel, health-care and electricity shortages (checked 26 December 2026)."
     },
     {
+      "country": "Curaçao",
+      "slug": "curacao",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Willemstad",
+          "temp": 28.4,
+          "url": "https://seatemperature.info/august/curacao/willemstad-water-temperature.html"
+        }
+      ],
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €13,887 group / €6,943.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
       "country": "Cyprus",
       "slug": "cyprus",
       "eu": true,
@@ -108,6 +160,11 @@
           "resort": "Polis",
           "temp": 28.8,
           "url": "https://seatemperature.info/august/polis-water-temperature.html"
+        },
+        {
+          "resort": "Paphos",
+          "temp": 28.4,
+          "url": "https://seatemperature.info/august/paphos-water-temperature.html"
         }
       ],
       "notes": "Warmest Mediterranean option researched. Possible new 2027 tourism levy not finalized; reserve up to €70/couple, [report](https://en.philenews.com/insider/cyprus-delays-implementation-carbon-tax-tourist-accommodation-levy/)."
@@ -123,7 +180,7 @@
           "url": "https://seatemperature.info/august/punta-cana-water-temperature.html"
         }
       ],
-      "notes": "Hurricane season; no verified package within budget."
+      "notes": "Hurricane season; no verified package within budget. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €7,441 group / €3,720.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "France",
@@ -225,7 +282,7 @@
           "url": "https://seatemperature.info/august/nusa-dua-water-temperature.html"
         }
       ],
-      "notes": "Bali dry season Apr–Oct, [official tourism climate](https://www.indonesia.travel/in/en/general-information/weather-climate-seasons). Group advertised floor €6,300/couple."
+      "notes": "Bali dry season Apr–Oct, [official tourism climate](https://www.indonesia.travel/in/en/general-information/weather-climate-seasons). Group advertised floor €6,300/couple. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €13,076 group / €6,538 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Italy",
@@ -249,6 +306,19 @@
         }
       ],
       "notes": "€3,064 Athena Sicily advertised floor before taxes, but found AI light with meal-time drinks only, not full AI. Southern Italian true-AI hotel-only quotes above €3,500 per couple. Warm water, keep watching."
+    },
+    {
+      "country": "Jamaica",
+      "slug": "jamaica",
+      "eu": false,
+      "sea": [
+        {
+          "resort": "Montego Bay",
+          "temp": 29.6,
+          "url": "https://seatemperature.info/august/montego-bay-water-temperature.html"
+        }
+      ],
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €11,020 group / €5,510 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
     },
     {
       "country": "Jordan",
@@ -279,7 +349,7 @@
           "url": "https://seatemperature.info/august/langkawi-water-temperature.html"
         }
       ],
-      "notes": "East coast relatively favorable in August, [Malaysian meteorological service](https://www.met.gov.my/en/pendidikan/fenomena-cuaca/). No verified under-cap full AI."
+      "notes": "East coast relatively favorable in August, [Malaysian meteorological service](https://www.met.gov.my/en/pendidikan/fenomena-cuaca/). No verified under-cap full AI. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €15,577 group / €7,788.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Maldives",
@@ -292,7 +362,7 @@
           "url": "https://seatemperature.info/august/male-water-temperature.html"
         }
       ],
-      "notes": "Southwest monsoon May–Oct, [official tourism travel info](https://visitmaldives.com/en/maldives/travel-information). Group advertised floor €6,040/couple."
+      "notes": "Southwest monsoon May–Oct, [official tourism travel info](https://visitmaldives.com/en/maldives/travel-information). Group advertised floor €6,040/couple. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €11,598 group / €5,799 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Malta",
@@ -305,7 +375,7 @@
           "url": "https://www.firstmalta.com/sea-temperature/"
         }
       ],
-      "notes": "€2,968 one-couple advertised floor plus projected 2027 tourist levy €128 per couple = €3,096. Urlaubsguru group floor €3,075.50/pair before levy. No confirmed under-cap alternative."
+      "notes": "€2,968 one-couple advertised floor plus projected 2027 tourist levy €128 per couple = €3,096. Urlaubsguru group floor €3,075.50/pair before levy. No confirmed under-cap alternative. 29 Dec: [official 2027 MTA levy](https://www.mta.com.mt/services/environmental-contribution/) €64/person cap for collective accommodation, €80/person for other lodging. Cardor single apartment with reserve €3,095–3,127/pair, second not checked."
     },
     {
       "country": "Mexico",
@@ -318,7 +388,7 @@
           "url": "https://seatemperature.info/august/cancun-water-temperature.html"
         }
       ],
-      "notes": "Caribbean hurricane season. Lowest displayed package €4,144/couple. Independent hotel price quoted, but matching cheap outbound lands a day late, shortening stay."
+      "notes": "Caribbean hurricane season. Lowest displayed package €4,144/couple. Independent hotel price quoted, but matching cheap outbound lands a day late, shortening stay. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €8,422 group / €4,211 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Montenegro",
@@ -334,6 +404,11 @@
           "resort": "Ulcinj",
           "temp": 25.2,
           "url": "https://seatemperature.info/august/ulcinj-water-temperature.html"
+        },
+        {
+          "resort": "Igalo",
+          "temp": 26.2,
+          "url": "https://seatemperature.info/august/igalo-water-temperature.html"
         }
       ],
       "notes": "Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap."
@@ -354,7 +429,7 @@
           "url": "https://seatemperature.info/august/salalah-water-temperature.html"
         }
       ],
-      "notes": "Muscat hot; Salalah Khareef sea turbulence, [Civil Defence advises against beach swimming](https://cdaa.gov.om/wp-content/uploads/2023/08/KH-EN.pdf#page=8). Group advertised floor €5,258/couple."
+      "notes": "Muscat hot; Salalah Khareef sea turbulence, [Civil Defence advises against beach swimming](https://cdaa.gov.om/wp-content/uploads/2023/08/KH-EN.pdf#page=8). Group advertised floor €5,258/couple. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €12,267 group / €6,133.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Portugal",
@@ -380,7 +455,7 @@
           "url": "https://seatemperature.info/august/doha-water-temperature.html"
         }
       ],
-      "notes": "Very hot (~41°C average daytime high); group advertised floor €5,128/couple. Two-person and four-person displayed floors vary; no beach package within cap."
+      "notes": "Very hot (~41°C average daytime high); group advertised floor €5,128/couple. Two-person and four-person displayed floors vary; no beach package within cap. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €10,083 group / €5,041.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Romania",
@@ -408,7 +483,7 @@
           "url": "https://seatemperature.info/august/neptun-water-temperature.html"
         }
       ],
-      "notes": "Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra."
+      "notes": "Black Sea can cool abruptly during coastal wind/upwelling despite a warm monthly mean; [Romanian scientific observations](https://rrp.nipne.ro/2012_64_1/art21MIHAILOV.pdf#page=2) report 19.7–28.7°C historical Neptun extremes. Hotel quotes for two rooms were checked; final return flight/transfer availability not confirmed. Shared shuttle about €150 per couple, roughly 4 hours each way. Airfare listing €430 group for 17–31 Aug; €478 group 16–30 Aug. Prices include estimated taxes; optional baggage extra. 29 Dec: the selected 17–31 Aug Ryanair return reaches OTP at 22:20 on arrival day; four-hour coastal transfer arrives next morning, not 14 physical nights. Earlier €430 listing is not a verified compatible round trip; prior late-August estimates are historical near-misses. The 5–19 Aug checked airfare and dated transfers remain the strongest current leads."
     },
     {
       "country": "Slovenia",
@@ -452,6 +527,11 @@
           "resort": "Tossa de Mar",
           "temp": 25.4,
           "url": "https://seatemperature.info/august/tossa-de-mar-water-temperature.html"
+        },
+        {
+          "resort": "Santa Susanna",
+          "temp": 25.6,
+          "url": "https://seatemperature.info/august/santa-susanna-water-temperature.html"
         }
       ],
       "notes": "Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/)."
@@ -472,7 +552,7 @@
           "url": "https://seatemperature.info/august/trincomalee-water-temperature.html"
         }
       ],
-      "notes": "Traditional southwest monsoon; east coast usually more favorable in August. [Official climate overview](https://www.srilanka.travel/weather-climate). Regional advertised floor €3,282; 4-adult screen €3,714/couple."
+      "notes": "Traditional southwest monsoon; east coast usually more favorable in August. [Official climate overview](https://www.srilanka.travel/weather-climate). Regional advertised floor €3,282; 4-adult screen €3,714/couple. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €7,431 group / €3,715.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "Thailand",
@@ -485,7 +565,7 @@
           "url": "https://seatemperature.info/august/phuket-water-temperature.html"
         }
       ],
-      "notes": "Warm water but west coast wet season/rough surf; [Tourism Authority August](https://www.tourismthailand.org/Articles/thailand-august). Group advertised floor €3,892/couple."
+      "notes": "Warm water but west coast wet season/rough surf; [Tourism Authority August](https://www.tourismthailand.org/Articles/thailand-august). Group advertised floor €3,892/couple. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €7,835 group / €3,917.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     },
     {
       "country": "United Arab Emirates",
@@ -498,7 +578,7 @@
           "url": "https://seatemperature.info/august/ras-al-khaimah-water-temperature.html"
         }
       ],
-      "notes": "Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/couple but not beach. Ras Al Khaimah advertised €3,402/couple group; Ajman €3,394. No strict 14-night beachfront match."
+      "notes": "Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/couple but not beach. Ras Al Khaimah advertised €3,402/couple group; Ajman €3,394. No strict 14-night beachfront match. 29 Dec: checked four-person BM Beach and Radisson 12–26 Aug quotes around €3,141 and €3,120/pair with estimated levy, connecting flights; BM Beach arrival following day invalid for 14 physical nights, neither within cap."
     },
     {
       "country": "Vietnam",
@@ -516,7 +596,7 @@
           "url": "https://seatemperature.info/august/cam-ranh-water-temperature.html"
         }
       ],
-      "notes": "Nha Trang generally sunny before September rains per [Vietnam Tourism](https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/). No genuine AI under cap."
+      "notes": "Nha Trang generally sunny before September rains per [Vietnam Tourism](https://vietnam.travel/place-to-go/south-central-coast-central-highlands/nha-trang/). No genuine AI under cap. 29 Dec [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €11,011 group / €5,505.5 per pair, not exact-date stock; some listed dates outside requested window. No new qualifying 14-night quote."
     }
   ],
   "offers": [
@@ -529,14 +609,14 @@
       "end": "2027-08-31",
       "price": 1817,
       "groupPrice": 3634,
-      "status": "estimate",
+      "status": "near-miss",
       "rating": "8.6/10 (288)",
       "beach": "250 m",
       "seaTemp": 25.6,
       "lat": 43.85,
       "lon": 28.59,
       "url": "https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
-      "notes": "Hotel 7,764 RON per couple (≈€1,452 incl. tax); €215 flights + €150 transfer. Balcony room option ≈€1,941 total."
+      "notes": "Hotel 7,764 RON per couple (≈€1,452 incl. tax); €215 flights + €150 transfer. Balcony room option ≈€1,941 total. 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Romania",
@@ -583,14 +663,14 @@
       "end": "2027-08-31",
       "price": 2248,
       "groupPrice": 4496,
-      "status": "estimate",
+      "status": "near-miss",
       "rating": "8.7/10 (441)",
       "beach": "250 m",
       "seaTemp": 25.6,
       "lat": 43.85,
       "lon": 28.59,
       "url": "https://www.litoralulromanesc.ro/en/",
-      "notes": "Hotel + tax ≈€1,883. Flights and transfer provisional. Provider homepage (exact link not retained)."
+      "notes": "Hotel + tax ≈€1,883. Flights and transfer provisional. Provider homepage (exact link not retained). 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Romania",
@@ -601,14 +681,14 @@
       "end": "2027-08-31",
       "price": 2334,
       "groupPrice": 4668,
-      "status": "estimate",
+      "status": "near-miss",
       "rating": "8.8/10 (908)",
       "beach": "25 m",
       "seaTemp": 25.2,
       "lat": 44.24,
       "lon": 28.62,
       "url": "https://www.litoralulromanesc.ro/en/mamaia_victoria.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
-      "notes": "Private beach, chairs/umbrellas included; hotel + tax ≈€2,007. 26 Dec: two rooms rechecked at 10,735 RON incl. tax/couple; dated Mamaia round-trip shuttle available, 1,200 RON group (€112.17/couple). Revised ≈€2,334/pair including indicative €215 flight; previous estimate €2,372. Return flight selection failed; baggage and final flight timing unconfirmed. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/)."
+      "notes": "Private beach, chairs/umbrellas included; hotel + tax ≈€2,007. 26 Dec: two rooms rechecked at 10,735 RON incl. tax/couple; dated Mamaia round-trip shuttle available, 1,200 RON group (€112.17/couple). Revised ≈€2,334/pair including indicative €215 flight; previous estimate €2,372. Return flight selection failed; baggage and final flight timing unconfirmed. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/). 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Romania",
@@ -619,14 +699,14 @@
       "end": "2027-08-31",
       "price": 2387,
       "groupPrice": 4774,
-      "status": "estimate",
+      "status": "near-miss",
       "rating": "9.0/10 (245)",
       "beach": "400 m; private beach 800 m",
       "seaTemp": 25.3,
       "lat": 43.84,
       "lon": 28.59,
       "url": "https://www.litoralulromanesc.ro/en/mera_holiday_resort_venus.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
-      "notes": "Hotel + tax ≈€2,022; private beach shuttle. Saturn area water proxy."
+      "notes": "Hotel + tax ≈€2,022; private beach shuttle. Saturn area water proxy. 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Spain",
@@ -923,8 +1003,8 @@
       "resort": "Eretria, Evia",
       "start": "2027-08-17",
       "end": "2027-08-31",
-      "price": 2852.5,
-      "groupPrice": 5705,
+      "price": 2856.96,
+      "groupPrice": 5713.92,
       "status": "estimate",
       "rating": "8.2/10 (1,245+); 77% HC",
       "beach": "0 m, private sandy beach",
@@ -932,7 +1012,7 @@
       "lat": 38.39,
       "lon": 23.8,
       "url": "https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2",
-      "notes": "Two AI doubles €2,331/pair; €140 tax, €246.50 listed flight, €135 sedan or €188 minivan return transfer. Total €2,853–2,906 before bags. [Transfer](https://aristevo.com/en/transfers/chalkida/athens-airport-to-eretria)."
+      "notes": "Two AI doubles €2,331/pair; €140 tax, €246.50 listed flight, €135 sedan or €188 minivan return transfer. Total €2,853–2,906 before bags. [Transfer](https://aristevo.com/en/transfers/chalkida/athens-airport-to-eretria). 29 Dec: direct hotel search reconfirmed two AI garden bungalow doubles €4,662 group, Premium Rate full charge after confirmation, no free cancellation; flexible €5,432 group. [Rate terms](https://palmarivabeachhotel.reserve-online.net/rate/593710?status=AVL&pay=4&cancel=5&free=-1&checkin=2027-08-17&nights=14) climate levy €10/room/night; reserve €280 group even though search says taxes included. [Ryanair four-seat selected direct return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=ATH) €507.92 BASIC group FR45 VIE15:55–ATH19:10, FR44 ATH19:35–VIE21:00; Plus €53.24/person/leg incl 20kg each, €933.84 group. [Hotel's Welcome Pickups transfer](https://new.transfersforhotels.com/h/athens/palmariva-beach-hotel) dated four passengers/four luggage pieces, sedan €132 each way, 17 Aug 20:00→22:17, 31 Aug 14:30→16:47, 110km/137 min each way, €264 group. Hotel arrival late likely misses first dinner (usual 21:30 end); luggage dimensions/late access confirm. Total BASIC €5,713.92 group / €2,856.96 per pair; two checked bags group using official fee range €85.96–239.96 would total ≈€2,899.94–2,976.94/pair (exact bag fee not selected); four Plus bags €3,069.92/pair. Each component checked separately, no hold; nonrefundable hotel caution."
     },
     {
       "country": "Greece",
@@ -1083,18 +1163,18 @@
       "slug": "cyprus",
       "hotel": "Akamanthea Holiday Village",
       "resort": "Polis",
-      "start": null,
-      "end": null,
-      "price": null,
-      "groupPrice": null,
+      "start": "2027-08-11",
+      "end": "2027-08-25",
+      "price": 2517.4,
+      "groupPrice": 5034.8,
       "status": "near-miss",
-      "rating": "91% HC, 5.1/6 (533)",
-      "beach": "500 m",
+      "rating": "91.2% HC, 5.1/6 (533); 7.2/10 (206)",
+      "beach": "400 m–1 km, conflicting",
       "seaTemp": 28.8,
       "lat": 35.04,
       "lon": 32.42,
       "url": "https://holidays.eurowings.com/en-de/hotel/cyprus/latchi/akamanthea-holiday-village-28181",
-      "notes": "Listed €5,332 group, unconfirmed. Eurowings explicitly labels AI light; no confirmed full-AI package at this hotel. Exclude unless exact seller verifies full AI."
+      "notes": "Listed €5,332 group, unconfirmed. Eurowings explicitly labels AI light; no confirmed full-AI package at this hotel. Exclude unless exact seller verifies full AI. 29 Dec: actual four-adult LMX Smart checkout 11–25 Aug two studios €5,034.80 group (€2,517.40/pair before possible levy). Direct Ryanair VIE15:55→PFO19:50, PFO20:15→VIE22:30, return PFO transfers included, baggage unshown. AI label and buffet three meals plus local drinks 10:00–24:00 conflict with Eurowings Holidays explicitly Light AI beer/wine only and no spirits/cocktails; cannot confirm strict AI. Booking 7.2/10 (206), beach operator ~1km, other sellers 400–600m. [Checked quote](https://buchen.urlaubsguru.at/search/offer?board=5&nid=CY&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=5&adult=4&aid=10413)."
     },
     {
       "country": "Croatia",
@@ -1373,34 +1453,34 @@
       "resort": "Ras al Khaimah",
       "start": "2027-08-12",
       "end": "2027-08-26",
-      "price": 2955.79,
-      "groupPrice": 5911.58,
+      "price": 3119.76,
+      "groupPrice": 6239.51,
       "status": "near-miss",
-      "rating": "7.5/10 (4,898); 42% HC (12)",
+      "rating": "63.8% HC, 4.5/6 (57); 7.5/10 (4,898)",
       "beach": "Beachfront",
       "seaTemp": 33,
       "lat": 25.67,
       "lon": 55.74,
-      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
-      "notes": "One-couple advertised actual price, but overnight flight arrives next day, reducing physical nights; taxes would also exceed cap. Construction reports."
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=216015&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "One-couple advertised actual price, but overnight flight arrives next day, reducing physical nights; taxes would also exceed cap. Construction reports. 29 Dec: [actual four-adult/two-double quote](https://buchen.urlaubsguru.at/search/offer?aid=216015&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) 12–26 Aug, €6,132.38 group before estimated levy, connecting flights each way; prior regional one-couple floor had overnight arrival. [Official UAE fee information](https://www.uaesupremecouncil.org/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae.html) estimated AED15/room/night = 420 AED≈€107.13/group at [dated AED/EUR rate](https://wise.com/gb/currency-converter/aed-to-eur-rate/history/29-12-2026), exact fee classification verify. ≈€3,119.76 per couple, above cap. Not recommended."
     },
     {
       "country": "United Arab Emirates",
       "slug": "uae",
       "hotel": "BM Beach Hotel",
       "resort": "Ras al Khaimah",
-      "start": null,
-      "end": null,
-      "price": 2852,
-      "groupPrice": 5704,
-      "status": "floor",
-      "rating": "77% HC, 4.4/6 (168); 6.4/10 Booking",
+      "start": "2027-08-12",
+      "end": "2027-08-26",
+      "price": 3141.14,
+      "groupPrice": 6282.27,
+      "status": "near-miss",
+      "rating": "77.3% HC, 4.4/6 (168); 6.4/10 Booking",
       "beach": "Beachfront",
       "seaTemp": 33,
       "lat": 25.76,
       "lon": 55.93,
-      "url": "https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
-      "notes": "Advertised one-room price only; date, room stock, full AI and transfers unconfirmed."
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=25407&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "Advertised one-room price only; date, room stock, full AI and transfers unconfirmed. 29 Dec: [actual four-adult/two-double quote](https://buchen.urlaubsguru.at/search/offer?aid=25407&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) 12–26 Aug, €6,175.14 group before levy; connecting flights VIE13:40→DXB03:15 next day, DXB04:25→VIE12:40. True AI local alcohol 11:00–23:00, private sandy beach, short usable stay; 17–31 Aug €6,407.14 before levy. [Official UAE fee information](https://www.uaesupremecouncil.org/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae.html) estimated AED15/room/night = 420 AED≈€107.13/group at [dated AED/EUR rate](https://wise.com/gb/currency-converter/aed-to-eur-rate/history/29-12-2026), exact fee classification verify. ≈€3,141.14 per couple, above cap. Not recommended."
     },
     {
       "country": "Oman",
@@ -1605,7 +1685,7 @@
       "slug": "romania",
       "start": "2027-08-17",
       "end": "2027-08-31",
-      "status": "estimate",
+      "status": "near-miss",
       "hotel": "Neko Saturn",
       "resort": "Saturn",
       "price": 2131,
@@ -1616,14 +1696,14 @@
       "lat": 43.83,
       "lon": 28.58,
       "url": "https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0",
-      "notes": "26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/). 27 Dec transfer comparison: [Kirvad private tariff](https://kirvadtour.ro/private-transfer-bucharest-airport/) Mangalia–OTP return Vito (7 seats) 2,600 RON per vehicle (≈€243/couple for four), Kodiaq (4 seats) 2,450 RON (≈€229/couple). With Vito and indicative €215 flights the projection is ≈€2,224/couple; flight plus necessary extras may cost up to ≈€491/couple to stay within €2,500. Not a dated Saturn hotel-address quote; check baggage space, delayed-flight pickup and actual flights before booking. Road transfer still about four hours. 27 Dec dated rate terms rechecked: 20% (1,861 RON/room) due 1 Jan, balance 7,445 RON/room due 20 Jan; 20% forfeited until 19 Jan, then 100% nonrefundable. Avoid prepaying while flights unconfirmed. Jan 31 early rate two rooms checked at 9,796 + 140 RON tax per couple (≈€1,858), 20% due 1 Jan if booked now, balance 28 Feb; 20% cancellation until 27 Feb then 100%. Standard ground-floor rate 10,713 + 140 RON tax/couple (≈€2,029), balance 3 Aug, two-room stock subsequently confirmed; cancellation depends on rate (see below). Standard plus indicative €215 flight and €243 private van ≈€2,487/couple. Dated AI includes local spirits, beer, wine, soft drinks and beach-bar soft drinks/draft beer/coffee/wine 08:30–18:00. Google Flights €430 group listing again failed when selecting return, baggage unverified. Further 27 Dec check: two standard ground-floor AI rooms confirmed at 21,426 RON + 280 RON group tax. The advertised [free cancellation option](https://www.litoralulromanesc.ro/en/oferta_anulare_gratuita.htm) requires a fully paid standard reservation and a request at least 10 days before check-in; amounts may be used for another seaside booking instead of cash refund, subject to individual review. Otherwise 10% + VAT lost through 8 Aug, 100% from 9 Aug. [Kirvad’s route-specific private transfer](https://kirvadtour.ro/transfer-privat-mangalia-otopeni/) states pickup from exact addresses in southern seaside resorts, published baggage 40 kg hold + 5 kg hand and flight-number monitoring/24-hour dispatch. Confirm exact vehicle capacity and Saturn address/date before relying on tariff. 28 Dec meal/transfer check: [Hotel listing](https://www.litoralulromanesc.ro/saturn_neko.htm) first included meal is dinner 19:00–21:00 on arrival, last is lunch 12:30–15:00 on departure; check-in from 18:00, check-out 12:00 (Romania local time). [Kirvad Saturn tariff](https://kirvad.ro/tarife/) 180 RON/person/direction plus 30 RON address add-on, €150–157/couple indicative shared return depending on discount/fee terms; private Vito ≈€243/couple. [Current shuttle timetable](https://kirvad.ro/mangalia-to-bucharest-airport-transfer/) about four hours, airport arrival ≥3 hours before departure; 15:10 OTP landing plus 17:00 shuttle could miss dinner, 16:00 leaves only 50 minutes after landing. Prefer earlier arrival or private pickup if affordable, verify exact August seats and baggage. Return after lunch may require flight around 20:00 or later; earlier departure may forfeit lunch. No confirmed August shuttle/airfare."
+      "notes": "26 Dec: two rooms checked, 18,612 RON + 280 RON tax for four (9,446 RON/couple ≈€1,766 at ECB 5.3489 RON/EUR). Full AI, alcoholic drinks 10:00–22:00 and private beach sunbeds subject to availability. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple; flight selection returned no result and shuttle dates/baggage unconfirmed. [Shuttle tariff](https://kirvadtour.ro/mangalia-to-bucharest-airport-transfer/). 27 Dec transfer comparison: [Kirvad private tariff](https://kirvadtour.ro/private-transfer-bucharest-airport/) Mangalia–OTP return Vito (7 seats) 2,600 RON per vehicle (≈€243/couple for four), Kodiaq (4 seats) 2,450 RON (≈€229/couple). With Vito and indicative €215 flights the projection is ≈€2,224/couple; flight plus necessary extras may cost up to ≈€491/couple to stay within €2,500. Not a dated Saturn hotel-address quote; check baggage space, delayed-flight pickup and actual flights before booking. Road transfer still about four hours. 27 Dec dated rate terms rechecked: 20% (1,861 RON/room) due 1 Jan, balance 7,445 RON/room due 20 Jan; 20% forfeited until 19 Jan, then 100% nonrefundable. Avoid prepaying while flights unconfirmed. Jan 31 early rate two rooms checked at 9,796 + 140 RON tax per couple (≈€1,858), 20% due 1 Jan if booked now, balance 28 Feb; 20% cancellation until 27 Feb then 100%. Standard ground-floor rate 10,713 + 140 RON tax/couple (≈€2,029), balance 3 Aug, two-room stock subsequently confirmed; cancellation depends on rate (see below). Standard plus indicative €215 flight and €243 private van ≈€2,487/couple. Dated AI includes local spirits, beer, wine, soft drinks and beach-bar soft drinks/draft beer/coffee/wine 08:30–18:00. Google Flights €430 group listing again failed when selecting return, baggage unverified. Further 27 Dec check: two standard ground-floor AI rooms confirmed at 21,426 RON + 280 RON group tax. The advertised [free cancellation option](https://www.litoralulromanesc.ro/en/oferta_anulare_gratuita.htm) requires a fully paid standard reservation and a request at least 10 days before check-in; amounts may be used for another seaside booking instead of cash refund, subject to individual review. Otherwise 10% + VAT lost through 8 Aug, 100% from 9 Aug. [Kirvad’s route-specific private transfer](https://kirvadtour.ro/transfer-privat-mangalia-otopeni/) states pickup from exact addresses in southern seaside resorts, published baggage 40 kg hold + 5 kg hand and flight-number monitoring/24-hour dispatch. Confirm exact vehicle capacity and Saturn address/date before relying on tariff. 28 Dec meal/transfer check: [Hotel listing](https://www.litoralulromanesc.ro/saturn_neko.htm) first included meal is dinner 19:00–21:00 on arrival, last is lunch 12:30–15:00 on departure; check-in from 18:00, check-out 12:00 (Romania local time). [Kirvad Saturn tariff](https://kirvad.ro/tarife/) 180 RON/person/direction plus 30 RON address add-on, €150–157/couple indicative shared return depending on discount/fee terms; private Vito ≈€243/couple. [Current shuttle timetable](https://kirvad.ro/mangalia-to-bucharest-airport-transfer/) about four hours, airport arrival ≥3 hours before departure; 15:10 OTP landing plus 17:00 shuttle could miss dinner, 16:00 leaves only 50 minutes after landing. Prefer earlier arrival or private pickup if affordable, verify exact August seats and baggage. Return after lunch may require flight around 20:00 or later; earlier departure may forfeit lunch. No confirmed August shuttle/airfare. 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers.  [Kirvad Venus/Saturn private transfer tariff](https://kirvadtour.ro/transfer-privat-venus-otopeni/) now explicitly confirms hotel-address pickup/dropoff in Saturn: Kodiaq 4 passengers 2,450 RON return (≈€229/pair), 7-seat Vito 2,600 RON (≈€243/pair), per vehicle. Dates, bag fit and stock unconfirmed; incompatible outbound still not solved."
     },
     {
       "country": "Romania",
       "slug": "romania",
       "start": "2027-08-17",
       "end": "2027-08-31",
-      "status": "estimate",
+      "status": "near-miss",
       "hotel": "Modern Mamaia",
       "resort": "Mamaia",
       "price": 2438,
@@ -1634,14 +1714,14 @@
       "lat": 44.24,
       "lon": 28.62,
       "url": "https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0",
-      "notes": "26 Dec: two rooms checked at 22,358 RON + 224 RON tax for four (11,291 RON/couple ≈€2,111 at ECB 5.3489 RON/EUR), 4-star hotel with 3-star-classified room. Full buffet meals, beer/wine at pool bar 10:00–21:00, beach beer/water/coffee 09:00–18:00; spirits during meals. Early offer valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Dated Mamaia shuttle available (€112.17/couple, 1,200 RON group return, outbound OTP 17:00 on 17 Aug; multiple 31 Aug departures). Indicative €215 flight/couple; final flight selection returned no result and baggage unconfirmed. Match return shuttle time to the eventual flight. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/)."
+      "notes": "26 Dec: two rooms checked at 22,358 RON + 224 RON tax for four (11,291 RON/couple ≈€2,111 at ECB 5.3489 RON/EUR), 4-star hotel with 3-star-classified room. Full buffet meals, beer/wine at pool bar 10:00–21:00, beach beer/water/coffee 09:00–18:00; spirits during meals. Early offer valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Dated Mamaia shuttle available (€112.17/couple, 1,200 RON group return, outbound OTP 17:00 on 17 Aug; multiple 31 Aug departures). Indicative €215 flight/couple; final flight selection returned no result and baggage unconfirmed. Match return shuttle time to the eventual flight. [Shuttle tariff](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/). 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Romania",
       "slug": "romania",
       "start": "2027-08-17",
       "end": "2027-08-31",
-      "status": "estimate",
+      "status": "near-miss",
       "hotel": "Delta Jupiter",
       "resort": "Jupiter",
       "price": 2762,
@@ -1652,7 +1732,7 @@
       "lat": 43.85,
       "lon": 28.59,
       "url": "https://www.litoralulromanesc.ro/en/jupiter_delta.htm?checkin_date=17%2F08%2F2027&checkout_date=31%2F08%2F2027&count_adults=2&count_kids=0&id_tematic_plan=",
-      "notes": "26 Dec: two Ultra AI rooms checked, 12,820 RON incl. tax/couple (≈€2,397 at ECB 5.3489 RON/EUR), bar 08:00–24:00. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple. Flight selection returned no result; shuttle dates/baggage unconfirmed."
+      "notes": "26 Dec: two Ultra AI rooms checked, 12,820 RON incl. tax/couple (≈€2,397 at ECB 5.3489 RON/EUR), bar 08:00–24:00. Early price valid to 2 Jan 2027, 20% deposit; cancellation terms not verified. Indicative €215 flight + €150 southern shuttle/couple. Flight selection returned no result; shuttle dates/baggage unconfirmed. 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers."
     },
     {
       "country": "Greece",
@@ -1787,8 +1867,8 @@
       "resort": "Qawra",
       "start": "2027-08-09",
       "end": "2027-08-23",
-      "price": 2967.12,
-      "groupPrice": 5934.24,
+      "price": 3095.12,
+      "groupPrice": 6190.24,
       "status": "one-room",
       "rating": "41% HC, 3.6/6 (32)",
       "beach": "Not verified",
@@ -1796,7 +1876,7 @@
       "lat": 35.95,
       "lon": 14.41,
       "url": "https://www.restplatzboerse.at/hotel/61971/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1",
-      "notes": "28 Dec: DERTOUR XDER price checked available at €2,967.12 for one apartment/two adults, AI, transfer, baggage; direct Malta Airlines VIE 12:35–MLA 14:55, MLA 09:25–VIE 11:45. Group amount is projection, second unit not confirmed, tourist levy extra. Rocky promenade nearby, no sandy beachfront, weak reviews."
+      "notes": "28 Dec: DERTOUR XDER price checked available at €2,967.12 for one apartment/two adults, AI, transfer, baggage; direct Malta Airlines VIE 12:35–MLA 14:55, MLA 09:25–VIE 11:45. Group amount is projection, second unit not confirmed, tourist levy extra. Rocky promenade nearby, no sandy beachfront, weak reviews. 29 Dec: [official MTA 2027 environmental contribution](https://www.mta.com.mt/services/environmental-contribution/) from 1 Jan 2027 €8/person/night capped €64/person for collective accommodation, €10 capped €80 for other lodging. Single apartment price with levy €3,095.12/pair if collective, €3,127.12 otherwise; second unit still not verified. Above cap."
     },
     {
       "country": "Greece",
@@ -1829,10 +1909,10 @@
       "lat": 36.34,
       "lon": 28.2,
       "hotel": "Olympos Beach Resort – hotel + direct flights",
-      "price": 3778.18,
-      "groupPrice": 7556.36,
+      "price": 3770.18,
+      "groupPrice": 7540.36,
       "url": "https://www.holidaycheck.at/ho/angebote-olympos-beach-hotel/981327c0-3f2c-30c9-a326-458da259cc69/hotelonly?_offer=boardType:GT06-AI,departureDate:2027-08-17,duration:exactly,returnDate:2027-08-31,rooms:a-a_a-a",
-      "notes": "28 Dec: ALLTOURS hotel-only checked available €5,904 group for four/two doubles full AI, +€280 estimated climate fee. [Ryanair exact direct flight selected for four](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=RHO) €1,196.40 BASIC total, FR602 VIE 13:30–RHO 17:00, FR603 RHO 17:25–VIE 19:15. [Rhodes Prime](https://www.rhodesprime.gr/#book) exact dated hotel-address van quote €90 group return (17 Aug pickup 17:45, 31 Aug pickup 14:00; 8 seats, 17.5 km, 23 min; confirm arrival buffer/bag capacity). Exact checked baggage price not selected: [Ryanair at-booking 20kg fee](https://www.ryanair.com/gb/en/useful-info/help-centre/terms-and-conditions?form=flights) €21.49–59.99 per item/leg, for two bags return €85.96–239.96. Estimated €7,556.36–7,710.36/group = €3,778.18–3,855.18 per couple, €545–699 group below package upfront; separately booked components, not single package, not held. €125 conditional hotel cashback not deducted, displayed cancellation guarantee duration/deposit unverified. Above general budget."
+      "notes": "28 Dec: ALLTOURS hotel-only checked available €5,904 group for four/two doubles full AI, +€280 estimated climate fee. [Ryanair exact direct flight selected for four](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=RHO) €1,196.40 BASIC total, FR602 VIE 13:30–RHO 17:00, FR603 RHO 17:25–VIE 19:15. [Rhodes Prime](https://www.rhodesprime.gr/#book) exact dated hotel-address van quote €90 group return (17 Aug pickup 17:45, 31 Aug pickup 14:00; 8 seats, 17.5 km, 23 min; confirm arrival buffer/bag capacity). Exact checked baggage price not selected: [Ryanair at-booking 20kg fee](https://www.ryanair.com/gb/en/useful-info/help-centre/terms-and-conditions?form=flights) €21.49–59.99 per item/leg, for two bags return €85.96–239.96. Estimated €7,556.36–7,710.36/group = €3,778.18–3,855.18 per couple, €545–699 group below package upfront; separately booked components, not single package, not held. €125 conditional hotel cashback not deducted, displayed cancellation guarantee duration/deposit unverified. Above general budget. 29 Dec: Dertour International [checked booking quote](https://www.holidaycheck.at/wbf/booking/11105459-60d4-44e2-9952-be77ff4dd20a) now offers two AI doubles for €5,888 group (not a doubled single room), €125 conditional cashback not deducted. Same four selected nonstop basic flights €1,196.40, previous €90 dated transfer, €280 levy and €85.96–239.96 estimated two 20kg bags: €7,540.36–7,694.36 group / €3,770.18–3,847.18 per pair. Only €16 group better. Alltours €5,904 is still available; its cancellation guarantee means free cancellation only within the first 1–3 days after booking, exact provider-set deadline/opt-in, not until travel. Package €8,255 incl levy unchanged."
     },
     {
       "country": "Romania",
@@ -1851,6 +1931,168 @@
       "lon": 28.62,
       "url": "https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0",
       "notes": "28 Dec: two AI doubles independently checked 25,309 + 254 tax RON/group = €2,389.56/pair at 5.3489. 20% each 2,531 RON due 2 Jan, rest 10,124 RON/room due 11 Jan; 20% lost until 10 Jan, 100% thereafter. [Ryanair four-seat return selected](https://www.ryanair.com/gb/en/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-05&dateIn=2027-08-19&isConnectedFlight=false&discount=0&isReturn=true&originIata=VIE&destinationIata=OTP&tpAdults=4&tpTeens=0&tpChildren=0&tpInfants=0&tpStartDate=2027-08-05&tpEndDate=2027-08-19&tpDiscount=0&tpPromoCode=&tpOriginIata=VIE&tpDestinationIata=OTP) €639.92 BASIC group; shown Plus premium €39.99/person/leg incl 20 kg each => €959.84 group (€479.92/pair), bundle not clicked through to final checkout. VIE 08:05–OTP 10:45, OTP 11:25–VIE 12:05. [Dated shuttle selector](https://constantaotopeni.ro/en/otopeni-airport-transfer/mamaia/) 4-adult return 1,200 RON group (€112.17/pair), OTP 5 Aug 12:30–16:18 approx and Mamaia 19 Aug 03:15–07:03 approx; selected before passenger details, actual stop and luggage terms to verify. Total €2,981.65/pair with four 20kg bags, €2,821.69 BASIC; components checked separately, no hold, no package protection. Early return loses breakfast/lunch."
+    },
+    {
+      "country": "Cyprus",
+      "slug": "cyprus",
+      "hotel": "Kefalos Damon Hotel Apartments",
+      "resort": "Paphos",
+      "start": "2027-08-11",
+      "end": "2027-08-25",
+      "price": 2949.64,
+      "groupPrice": 5899.27,
+      "status": "package",
+      "rating": "8.5/10 (1,430); 100% HC, 5/6 (2)",
+      "beach": "600 m",
+      "seaTemp": 28.4,
+      "lat": 34.78,
+      "lon": 32.42,
+      "url": "https://buchen.urlaubsguru.at/search/offer?board=5&nid=CY&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=5&adult=4&aid=5897",
+      "notes": "29 Dec: actual LMX Smart checkout 4 adults/two studios, €5,759.27 group (€2,879.64/pair) + provisional €140 group levy reserve = €5,899.27; tax not finalized. Direct Ryanair VIE15:55→PFO19:50, PFO20:15→VIE22:30, PFO transfer both ways included. Checked bag not specified, possible extra; deposit €2,016 group, balance €3,743 July 13, free cancellation not indicated. [TUI full AI](https://www.tui.co.uk/destinations/europe/cyprus/paphos-region/paphos/apartments/damon-hotel-apartments.html) buffet three meals, local alcohol/cocktails; LMX exact labels All Inclusive, generic light-AI note separate. [Booking](https://www.booking.com/hotel/cy/damon-apartments.en-gb.html) 8.5/10 (1,430); 600 m to beach per seller; [Paphos historical sea](https://seatemperature.info/august/paphos-water-temperature.html) 28.4°C. No booking."
+    },
+    {
+      "country": "Greece",
+      "slug": "greece",
+      "hotel": "Lefkoniko Beach / Residence Beach",
+      "resort": "Rethymno, Crete",
+      "start": "2027-08-11",
+      "end": "2027-08-25",
+      "price": 2839,
+      "groupPrice": 5678,
+      "status": "package",
+      "rating": "78% HC, 4.4/6 (47)",
+      "beach": "50–80 m, sandy beach",
+      "seaTemp": 26.7,
+      "lat": 35.37,
+      "lon": 24.47,
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=49235&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: Coral Travel checkout €5,538 group plus estimated €140 3-star levy, two doubles (one Eco, one balcony/terrace), AI and return transfers, 14 nights. Aegean via ATH both ways VIE11:40→HER17:45 / HER06:00→VIE10:40; checked baggage unspecified. Listing Lefkoniko Beach, operator confirmation LEFKONIKO RESIDENCE BEACH; confirm exact building. [Hotel](https://lefkonikobeach.gr/the-resort/) and [operator](https://www.coral.ge/en/hotels/greece/lefkoniko-beach-crete/) 50–80 m sandy beach; [AI local wine, beer, spirits](https://estlandtravel.ee/en/hotell-lefkoniko-residence-beach-and-bay-rethymno-city). No booking."
+    },
+    {
+      "country": "Spain",
+      "slug": "spain",
+      "hotel": "htop Summer Sun",
+      "resort": "Santa Susanna",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "price": 2505.41,
+      "groupPrice": 5010.82,
+      "status": "package",
+      "rating": "6.1/10 (664); 80.3% HC, 4/6 (76)",
+      "beach": "150 m",
+      "seaTemp": 25.6,
+      "lat": 41.63,
+      "lon": 2.72,
+      "url": "https://buchen.urlaubsguru.at/search/offer?aid=44842&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: actual FERIEN Touristik checkout four adults/two balcony/terrace doubles €4,973.86 group + estimated Catalan 3-star tax €36.96 = €5,010.82. Full AI, both BCN transfers included (nearby stop, last walk/self baggage), direct Austrian OS401 VIE06:50→BCN09:10 / OS402 BCN10:00→VIE12:15; one checked bag/person (weight not specified). €100/room refundable deposit separately; initial €1,740.85 group, balance €3,233.01 July 18, non-free cancellation. [Tax](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/), [Booking rating](https://www.booking.com/hotel/es/sant-jordi-santa-susanna.html) weak 6.1/10 (664), [hotel location](https://www.htophotels.com/en/hotels-destinations/hotels/summersun/location/) near beach. Not a strong quality pick."
+    },
+    {
+      "country": "Montenegro",
+      "slug": "montenegro",
+      "hotel": "Talia Hotel & Spa",
+      "resort": "Igalo",
+      "start": "2027-08-07",
+      "end": "2027-08-21",
+      "price": 2630,
+      "groupPrice": 5260,
+      "status": "near-miss",
+      "rating": "3.9/5 TripAdvisor (78)",
+      "beach": "50–250 m; public beach",
+      "seaTemp": 26.2,
+      "lat": 42.46,
+      "lon": 18.51,
+      "url": "https://www.zajazdy.sk/dovolenka-talia-hotel-spa-boka-kotorska-cierna-hora-z2466393/?doprava=5&f=1037311&index=1&odjezd_m=8&strava=13&typ=3&zeme=z222",
+      "notes": "29 Dec: Cedok via Zajazdy advertised one-week own-transport AI €647/person 7–14 Aug and €646–647/person 14–21 Aug, meals/local alcohol in 3 bars, €1.50/person/day tax. Two weeks ≈€2,628–2,630/pair hotel+tax, not a continuous stay or two-room inventory confirmation; flights and transfers extra. [Dubrovnik–Igalo published transfer](https://airport-transfer.me/en/airport-dubrovnik/) €100 per vehicle one way up to four, approximate €100/pair return if symmetric, not a dated quote; only ~€270/pair remaining for flights and bags. Public beach loungers extra, operator 50m vs seller 250m. [Rating](https://www.google.rs/travel/hotels/entity/CgsI2uTEpZqX5_fUARAB?hl=en). No 14-night Talia rate."
+    },
+    {
+      "country": "Jamaica",
+      "slug": "jamaica",
+      "hotel": "Regional advertised price floor",
+      "resort": "Montego Bay",
+      "start": null,
+      "end": null,
+      "price": 5510,
+      "groupPrice": 11020,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 29.6,
+      "lat": null,
+      "lon": null,
+      "url": "https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €11,020 group / €5,510 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
+      "country": "Barbados",
+      "slug": "barbados",
+      "hotel": "Regional advertised price floor",
+      "resort": "Bridgetown",
+      "start": null,
+      "end": null,
+      "price": 6817.5,
+      "groupPrice": 13635,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.9,
+      "lat": null,
+      "lon": null,
+      "url": "https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €13,635 group / €6,817.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
+      "country": "Curaçao",
+      "slug": "curacao",
+      "hotel": "Regional advertised price floor",
+      "resort": "Willemstad",
+      "start": null,
+      "end": null,
+      "price": 6943.5,
+      "groupPrice": 13887,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28.4,
+      "lat": null,
+      "lon": null,
+      "url": "https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €13,887 group / €6,943.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
+      "country": "Bahamas",
+      "slug": "bahamas",
+      "hotel": "Regional advertised price floor",
+      "resort": "Nassau",
+      "start": null,
+      "end": null,
+      "price": 9152.5,
+      "groupPrice": 18305,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 30.1,
+      "lat": null,
+      "lon": null,
+      "url": "https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €18,305 group / €9,152.5 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
+    },
+    {
+      "country": "Aruba",
+      "slug": "aruba",
+      "hotel": "Regional advertised price floor",
+      "resort": "Oranjestad",
+      "start": null,
+      "end": null,
+      "price": 10329,
+      "groupPrice": 20658,
+      "status": "floor",
+      "rating": "Not verified",
+      "beach": "Not verified",
+      "seaTemp": 28,
+      "lat": null,
+      "lon": null,
+      "url": "https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4",
+      "notes": "29 Dec: [Urlaubsguru group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised regional floor €20,658 group / €10,329 per pair. Filter VIE, 4 adults/2 rooms, AI and transfer, 14 nights in August; specific hotel, actual dates, inventory, baggage, tax, full AI and beach not confirmed. Representative sea temperature is not linked to this advertised price. Caribbean tropical-storm season; verify conditions before travel. No qualifying offer at cap."
     }
   ]
 }
