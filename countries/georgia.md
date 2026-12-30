@@ -26,3 +26,6 @@ Warm Black Sea; no verified full AI package within cap.
 - Country screened; no qualifying exact-August price found.
 - [Provider / search link](https://www.restplatzboerse.at/region/?ibe=package&adult=2&board=5&dur=14&ddate=2027-08-01&rdate=2027-08-31&depap=VIE&srtHot=price&trans=1)
 
+## 30 December 2026: updated check
+
+[Green Side Apart Hotel](https://www.booking.com/hotel/ge/green-side-gonio.html?checkin=2027-08-05&checkout=2027-08-19&group_adults=4&no_rooms=2&group_children=0&selected_currency=EUR) no availability for 5–19 Aug, four adults/two rooms; no new qualifying package.

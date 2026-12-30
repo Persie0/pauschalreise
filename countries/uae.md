@@ -54,3 +54,7 @@ Extreme August air and sea heat; Dubai city hotel advertised floor ≈€2,818/c
 ### BM Beach Hotel
 
 29 Dec: [actual four-adult/two-double quote](https://buchen.urlaubsguru.at/search/offer?aid=25407&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) 12–26 Aug, €6,175.14 group before levy; connecting flights VIE13:40→DXB03:15 next day, DXB04:25→VIE12:40. True AI local alcohol 11:00–23:00, private sandy beach, short usable stay; 17–31 Aug €6,407.14 before levy. [Official UAE fee information](https://www.uaesupremecouncil.org/en/information-and-services/visiting-and-exploring-the-uae/where-to-stay-in-the-uae.html) estimated AED15/room/night = 420 AED≈€107.13/group at [dated AED/EUR rate](https://wise.com/gb/currency-converter/aed-to-eur-rate/history/29-12-2026), exact fee classification verify. ≈€3,141.14 per couple, above cap. Not recommended.
+
+## 30 December 2026: updated check
+
+BM Beach 12–26 Aug FERIEN exact €6,175.47 group before levy, two doubles AI + transfers, 20kg/person, arrives DXB 03:15 next day via SAW and returns 04:25 Aug26, not strict physical nights. No cheaper valid package. [Ramada Beach Ajman](https://www.booking.com/hotel/ae/ramada-beach-ajman.html) alcohol excluded, not strict AI.

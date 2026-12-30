@@ -76,3 +76,25 @@ Warmer Adriatic alternative outside EU. Package local taxes not verified for 202
 ### Marbella tariff check
 
 [Club Paradiso](https://www.paradisotravel.com/letovanje-albanija/drac/hotel-marbella.html) still says price list in preparation, expected 31 Dec 2026; no reservation, 383 €/person/week displayed preliminary. Recheck after publication.
+
+## 30 December 2026: updated check
+
+### Marbella Beach Hotel
+
+**€2,678 per couple · Confirmed four-person package · 2027-08-17–2027-08-31.** 30 Dec: separate [Club Paradiso hotel-only preliminary offer](https://www.paradisotravel.com/letovanje-albanija/drac/hotel-marbella.html) remains €383/person/7 nights in Aug6–20 or Aug13–27, €1,532/pair + €28 tourist tax, still in preparation (publication date now moving, latest displayed Jan2); no continuous two-room stock or exact AI drinks verified, not a package reprice. Actual package rechecked €5,356 unchanged despite €5,154 advertised listing; two Deluxe Doubles, direct VIE12:40→TIA14:10 / TIA12:05→VIE13:35, TUI AI + transfers. Deposit €1,339 group, balance €4,017, Flex +€119 group, conditional €125 cashback not deducted.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=243732)
+
+### Delight Hotel & Spa
+
+**€2,966 per couple · Confirmed four-person package · 2027-08-10–2027-08-24.** 30 Dec: alternative 11–25 Aug actual L'TUR €6,016 group before tax, two junior suites full AI with transfers; outbound 20:45→02:15 next day, return 04:00→09:00 both connecting, over budget and invalid physical nights. Prior quote retained, not rechecked.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=239504)
+
+### Fafa Beach Hotel
+
+**€2,990 per couple · Confirmed four-person package · 2027-08-04–2027-08-18.** 30 Dec: alternative 2–16 Aug checked €5,884 group AI, but outbound VIE20:45→TIA02:15 next day via connection, invalid physical nights; prior 4–18 Aug quote retained, not newly verified.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&adult=4&rid=4107&srtHot=10&srtReg=15&aid=276440)
+
+### Hotel Princ
+
+**€2,742.96 per couple · Not qualifying · 2027-08-16–2027-08-30.** 30 Dec: [LMX exact group quote](https://buchen.urlaubsguru.at/search/offer?aid=305460&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) €5,485.92 group before charges for two doubles, 16–30 Aug, direct VIE18:15→TIA19:50, return16:10→17:50, both transfers, hotel private beach 650m. Actual LMX AI details only beer and wine, no spirits demonstrated. Rating not verified on this check; fails strict full AI.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=305460&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)

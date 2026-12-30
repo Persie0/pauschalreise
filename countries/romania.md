@@ -108,3 +108,27 @@ Tismana follow-up: Dated shuttle to nearby Neptun checked for 4 adults (OTP 5 Au
 ### 17–31 Aug: selected flight fails actual-night requirement
 
 29 Dec: exact four-seat [Ryanair VIE–OTP return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-17&dateIn=2027-08-31&isReturn=true&originIata=VIE&destinationIata=OTP) €695.92 basic, Plus €40.24/person/leg = €1,017.84 group with 4×20kg, FR679 VIE19:40→OTP22:20 and FR678 OTP22:45→VIE23:25. Four-hour transfer means hotel arrival next morning, not 14 physical nights. Earlier €430 group listing cannot be verified as compatible return; Austrian listings €430 or €474 outbound alone failed return selection (direct site security check). Prior all-in estimate retained only as historical, not a current qualifying trip. Do not book hotel before compatible flights and complete transfers. [Kirvad Venus/Saturn private transfer tariff](https://kirvadtour.ro/transfer-privat-venus-otopeni/) now explicitly confirms hotel-address pickup/dropoff in Saturn: Kodiaq 4 passengers 2,450 RON return (≈€229/pair), 7-seat Vito 2,600 RON (≈€243/pair), per vehicle. Dates, bag fit and stock unconfirmed; incompatible outbound still not solved.
+
+## 30 December 2026: updated check
+
+Ryanair 3–17 Aug €91.99 per leg advertised, but 22:20 landing plus 4h transfer invalid for first physical night. Majestic Mamaia 5–19 Aug one-room AI hotel+levy 13,603 RON/pair (~€2,543 before flights/transfer), ~€3,132 with Plus and shared shuttle; 25m, 8.8/875, not qualifying.
+
+### Tismana Jupiter – early August
+
+**€2,192.01 per couple · Independent estimate · 2027-08-05–2027-08-19.** 30 Dec: two rooms rechecked 16,467 RON +280 tax group (€1,565.53/pair), 34 RON cheaper group. [Ryanair exact 4-seat return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-05&dateIn=2027-08-19&isReturn=true&originIata=VIE&destinationIata=OTP) €631.92 BASIC group, Plus €953.84 total incl 4×20kg, same flights/times. Prior selected Neptun RT 1,360 RON = €2,169.58/pair before last mile; conservative 1,600 RON group transfer including last-mile allowance gives €2,192.01/pair, independent estimate.
+- [Provider / search link](https://www.litoralulromanesc.ro/en/jupiter_tismana.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0)
+
+### Modern Mamaia – early August
+
+**€2,978.65 per couple · Independent estimate · 2027-08-05–2027-08-19.** 30 Dec: four-seat same flights €631.92 Basic, €953.84 Plus; using prior hotel and dated shuttle components, revised estimate €2,978.65/pair with four 20kg bags, €2,817.69 basic, accommodation/transport not all reselected today.
+- [Provider / search link](https://www.litoralulromanesc.ro/en/mamaia_modern.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0)
+
+### Sol Hotel (former Prahova) – early August
+
+**€2,283.34 per couple · Independent estimate · 2027-08-05–2027-08-19.** 30 Dec: [litoralulromanesc.ro two-room quote](https://www.litoralulromanesc.ro/en/saturn_prahova.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0) two ground-floor doubles, 17,440 RON +280 tax group = €1,656.42/pair at 5.3489. Instant confirmation rate, no hold; 20% each 1,744 RON due Jan4, balance 6,976 each Jan20, cancellation 20% through Jan19 then 100%. True AI meals/snack, beer/wine 07:30–21:00, spirits/cocktails during meals; private beach access and sunbeds subject to availability, 110–150m. 8.5/10 (456 verified agency reviews, facilities 6.8). [Selected Ryanair return](https://www.ryanair.com/at/de/trip/flights/select?adults=4&teens=0&children=0&infants=0&dateOut=2027-08-05&dateIn=2027-08-19&isReturn=true&originIata=VIE&destinationIata=OTP) €953.84 group Plus incl 4×20kg, VIE08:05→OTP10:45, OTP11:25→VIE12:05. [Dated shuttle selector](https://constantaotopeni.ro/en/otopeni-airport-transfer/mangalia/) four adult RT selected to Mangalia 1,360 RON group, Aug5 14:00→18:30 approx, Aug19 02:59→06:59; Saturn stop unavailable, last-mile taxi not confirmed. Budget €150–157/pair with last mile, total €2,283.34–2,290.34/pair with 20kg per adult (basic €2,122.38–2,129.38). [Private Saturn 7-seat transfer tariff](https://kirvadtour.ro/transfer-privat-venus-otopeni/) ≈€243/pair, estimated €2,376.34 total, dated availability not confirmed. First dinner may be tight; return misses breakfast/lunch. Separate components, not package, no booking; restrictive cancellation.
+- [Provider / search link](https://www.litoralulromanesc.ro/en/saturn_prahova.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0)
+
+### Neko Saturn – early August
+
+**€2,750.44 per couple · Independent estimate · 2027-08-05–2027-08-19.** 30 Dec: [two rooms selected](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0) 22,437 RON +280 group tax = €2,123.52/pair at 5.3489. Same selected Ryanair Plus €476.92/pair incl 20kg/person, dated shuttle to Mangalia €127.13/pair before last mile, budget €150–157 incl taxi to Saturn; €2,750.44–2,757.44 per couple. Private beach 20m, first dinner and early return meal constraints. Components not booked; verify exact cancellation terms and last mile.
+- [Provider / search link](https://www.litoralulromanesc.ro/en/saturn_neko.htm?checkin_date=05%2F08%2F2027&checkout_date=19%2F08%2F2027&count_adults=2&count_kids=0)

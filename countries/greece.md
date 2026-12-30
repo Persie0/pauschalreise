@@ -18,6 +18,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices 
 | Eretria | 26.4°C | [Historical data](https://seatemperature.info/august/eretria-water-temperature.html) |
 | Rethymno | 26.7°C | [Historical data](https://seatemperature.info/august/rethymno-water-temperature.html) |
 | Stalida | 26.3°C | [Historical data](https://seatemperature.info/august/stalida-water-temperature.html) |
+| Agia Pelagia | 26.4°C | [Historical data](https://seatemperature.info/august/agia-pelagia-water-temperature.html) |
 
 Best verified low-price Mediterranean packages. 3-star climate-resilience fee estimated €70/room for 14 nights; 4-star €140/room. Check exact rating, extra A/C and baggage.
 
@@ -156,3 +157,27 @@ Best verified low-price Mediterranean packages. 3-star climate-resilience fee es
 
 **€2,839 per couple, package, 2027-08-11–2027-08-25.** 29 Dec: Coral Travel checkout €5,538 group plus estimated €140 3-star levy, two doubles (one Eco, one balcony/terrace), AI and return transfers, 14 nights. Aegean via ATH both ways VIE11:40→HER17:45 / HER06:00→VIE10:40; checked baggage unspecified. Listing Lefkoniko Beach, operator confirmation LEFKONIKO RESIDENCE BEACH; confirm exact building. [Hotel](https://lefkonikobeach.gr/the-resort/) and [operator](https://www.coral.ge/en/hotels/greece/lefkoniko-beach-crete/) 50–80 m sandy beach; [AI local wine, beer, spirits](https://estlandtravel.ee/en/hotell-lefkoniko-residence-beach-and-bay-rethymno-city). No booking.
 - [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=49235&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)
+
+## 30 December 2026: updated check
+
+Olympos 17–31 Aug exact direct Austrian package €7,975 before levy, two doubles AI + transfers, 23kg/person, unchanged. Dertour International two-room hotel-only €5,888 unchanged. Nirvana exact listing €5,060 group unchanged before levy.
+
+### Nirvana Beach
+
+**€2,600 per couple · Confirmed four-person package · 2027-08-12–2027-08-26.** [Hotel](https://nirvanabeach-hotel.com/accommodation/) advertises free A/C, conflicting with seller's potential €8/day fee; standard rooms may be twin beds. Optional €119 group Flex only at booking, not refundable itself; verify operator cutoff (15 or 29 days). Total with Flex €2,659.50/pair if A/C included or €2,771.50 if charged. Arrival 20:10 may miss dinner; windy west coast.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=9560&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)
+
+### Palmariva Beach Hotel
+
+**€2,856.96 per couple · Independent estimate · 2027-08-17–2027-08-31.** [Official AI schedule](https://www.hotelbrain.com/hotels-in-euboea/palmariva-beach-hotel/all-inclusive): own beach bar drinks/light snacks 10:00–18:00; pool-bar alcohol until 23:00, dinner ends 21:30. The stated arrival at 22:17 misses dinner; ask whether a late plate is available if shortlisted. Flexible hotel costs €385 more per pair, giving €3,284.94–3,361.94 with two estimated bags. Confirm bedding and luggage fit.
+- [Provider / search link](https://palmarivabeachhotel.reserve-online.net/?checkin=2027-08-17&nights=14&adults=2&rooms=2)
+
+### Asterias Bay Hotel by Anayia
+
+**€2,628 per couple · Confirmed four-person package · 2027-08-04–2027-08-18.** 30 Dec: [Urlaubsguru LTUR exact booking quote](https://buchen.urlaubsguru.at/book/0ee7c6fe-25b6-4f0a-b23e-7fc0f4c3d3ee) four adults/two twin or double Garden/Side Sea View, €5,116 group + €140 3-star climate levy = €5,256 / €2,628 per pair. AI + both transfers, direct Austrian VIE06:15→RHO09:40 / RHO10:30→VIE12:10, 23kg/person both directions. Deposit €1,279, balance €3,837, nonfree cancellation; conditional €125 cashback not deducted. [AI terms](https://holidays.eurowings.com/de-de/hotel/griechenland/theologos/asterias-bay-hotel-by-anayia-228123) breakfast/lunch/dinner, local beer/wine/spirits 10:00–23:00, AI A/C June–September; public beach loungers extra. [Hotel listing](https://www.ltur.com/de/urlaub/asterias-bay-228123) 150m public sand/pebble beach (some sellers 200–600m). [Booking](https://www.booking.com/hotel/gr/asterias-bay-theologos.html) 8.3/119, HC68.8%/22, weaker gastronomy. Historical Theologos sea 27.2°C; small early-Aug alternative, not clearly better than Nirvana.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=234410&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtHot=10&adult=4)
+
+### Chrissy’s Paradise
+
+**€2,693 per couple · Confirmed four-person package · 2027-08-12–2027-08-26.** 30 Dec: [Coral Travel exact group booking quote](https://buchen.urlaubsguru.at/book/5d5e4141-9973-49a4-9761-489f8f6e405b) four adults/two standard balcony doubles, €5,246 group + €140 disclosed climate levy = €5,386 / €2,693 per pair. Aegean via ATH VIE11:40→HER17:45 / HER06:00→VIE10:40, 23kg/person on all four segments, full AI + return transfers. €125 conditional cashback not deducted. Option period would become binding Jan4 18:00 unless canceled; nothing submitted. [Hotel AI terms](https://chrissysparadise.eu/all-inclusive-services/) meals and included spirits/beer/wine, free beach shuttle. Seller 1km public sand/pebble beach, actual town beach may be 1.6–2km, hill. [Booking](https://www.booking.com/hotel/gr/nicolas-villas.html) 8.0/471, HC74.1%/59. Historical Agia Pelagia water 26.4°C, not beachfront.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=59939&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtHot=10&adult=4)

@@ -1,5 +1,13 @@
 # Research update history
 
+## 2026-12-30
+
+- New packages: Asterias Bay Rhodes €2,628/pair direct with 23kg/person; Chrissy’s Paradise Crete €2,693 connecting with 23kg/person; htop Molinos Park Spain €2,690.62 direct, weaker reviews. Hylatio Cyprus actual €2,714.26/pair excluding possible levy, €2,784.26 with reserve; Damon/Nirvana/Olympos/Marbella unchanged.
+- Romania: Sol Saturn 5–19 Aug €2,283–2,290/pair independent including 20kg/person and dated Mangalia shuttle plus estimated taxi; Neko €2,750–2,757; Tismana €2,192 with last-mile allowance. All restrictive hotel rates, no reservations. Selected Ryanair 5–19 Aug down €8 basic group/€6 Plus.
+- Faraon Croatia and Vile Oliva Montenegro hotel-only near-misses, Princ Albania insufficient full AI, overnight Albania options invalid. Added practical AI/meal and baggage details for prior Palmariva/Damon/Nirvana.
+- Worldwide advertised group floors (not exact-date hotel quotes): Sri Lanka €7,406, Dominican Republic €7,441, Thailand €7,835, Mexico €8,376, USA €8,380, Qatar €10,083, Jamaica €10,980, Vietnam €11,001, Maldives €11,598, Oman €12,234, Costa Rica €12,695, Indonesia €13,054, Barbados €13,518, Curaçao €13,887, Malaysia €15,577, Caribbean Netherlands €18,966, Bahamas €19,218, Aruba €20,234. Two new destinations; none of those floors qualify.
+- 36 destinations, 93 research records, 71 historical sea readings; German notes updated.
+
 ## 2026-12-29
 
 - New group packages: Kefalos Damon, Cyprus €2,879.64 before possible levy, €2,949.64 with reserve (baggage not shown); Lefkoniko Crete €2,839 incl estimated levy; htop Summer Sun Spain €2,505.41 incl estimated levy, low Booking rating. Akamanthea cheaper but conflicting Light AI terms; not qualifying.

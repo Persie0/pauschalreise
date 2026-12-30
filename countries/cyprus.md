@@ -54,3 +54,17 @@ Warmest Mediterranean option researched. Possible new 2027 tourism levy not fina
 
 **€2,949.64 per couple, package, 2027-08-11–2027-08-25.** 29 Dec: actual LMX Smart checkout 4 adults/two studios, €5,759.27 group (€2,879.64/pair) + provisional €140 group levy reserve = €5,899.27; tax not finalized. Direct Ryanair VIE15:55→PFO19:50, PFO20:15→VIE22:30, PFO transfer both ways included. Checked bag not specified, possible extra; deposit €2,016 group, balance €3,743 July 13, free cancellation not indicated. [TUI full AI](https://www.tui.co.uk/destinations/europe/cyprus/paphos-region/paphos/apartments/damon-hotel-apartments.html) buffet three meals, local alcohol/cocktails; LMX exact labels All Inclusive, generic light-AI note separate. [Booking](https://www.booking.com/hotel/cy/damon-apartments.en-gb.html) 8.5/10 (1,430); 600 m to beach per seller; [Paphos historical sea](https://seatemperature.info/august/paphos-water-temperature.html) 28.4°C. No booking.
 - [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&nid=CY&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=5&adult=4&aid=5897)
+
+## 30 December 2026: updated check
+
+Kefalos Damon exact selected price €5,759.27 unchanged before possible levy, same direct flights and both transfers. Penelope listed €5,958, Cosmelenia €5,906, Cynthiana €6,160 before exact confirmation; Akamanthea light-AI conflict unresolved.
+
+### Hylatio Tourist Village
+
+**€2,714.26 per couple · Confirmed four-person package · 2027-08-11–2027-08-25.** 30 Dec: [Urlaubsguru exact LMX Smart checkout](https://buchen.urlaubsguru.at/search/offer?aid=82719&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) four adults/two AI studios, €5,428.51 group (€2,714.26/pair) before provisional levy; €2,784.26 with €70/pair reserve, A/C extra possible. Direct Ryanair VIE15:55–PFO19:50, PFO20:15–VIE22:30, both PFO transfers included. Deposit €1,900, balance €3,529 July13, conditional €125 cashback not deducted. Exact bag allowance not shown. €126.94 group below previous exact quote; low HC recommendation remains a concern.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=82719&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)
+
+### Kefalos Damon Hotel Apartments
+
+**€2,949.64 per couple · Confirmed four-person package · 2027-08-11–2027-08-25.** [Official AI](https://www.damon.com.cy/all-inclusive/) applies at Damon only, not at its sister beach property; [beach access and loungers](https://www.damon.com.cy/enjoy-exclusive-access-to-kefalos-beach-tourist-village-amenities/) are available around 500–600 m away. [Urlaubsguru AT FAQ](https://www.urlaubsguru.at/info/faq/) generally includes checked luggage in its flight packages, ordinarily 15–30kg/adult; exact LMX allowance not shown. Not beachfront AI.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?board=5&nid=CY&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=5&adult=4&aid=5897)

@@ -29,3 +29,7 @@ Local [Sudex](https://sudex.ba/grand-hotel/) 2027 summer pricing still in prepar
 ### No qualifying new AI rate
 
 Marea 2027 tariff €84/person/night is breakfast only; Stella still in preparation. No newly verified true-AI quote.
+
+## 30 December 2026: updated check
+
+[Grand Neum 2027 tariff](https://sudex.ba/grand-hotel/) remains in preparation; [Sunce](https://www.avioexpress.ba/hoteli/hotel-sunce-neum/) no true-AI 2027 dated quote.

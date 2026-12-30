@@ -37,3 +37,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 ### Official 2027 environmental contribution
 
 29 Dec: [official MTA 2027 environmental contribution](https://www.mta.com.mt/services/environmental-contribution/) from 1 Jan 2027 €8/person/night capped €64/person for collective accommodation, €10 capped €80 for other lodging. Single apartment price with levy €3,095.12/pair if collective, €3,127.12 otherwise; second unit still not verified. Above cap.
+
+## 30 December 2026: updated check
+
+Same group floor €6,151, not verified dates/rooms; no better offer.

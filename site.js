@@ -13,7 +13,7 @@ const COUNTRY_NAMES = {
   Malta:'Malta', Montenegro:'Montenegro', Italy:'Italien', France:'Frankreich', Portugal:'Portugal', Slovenia:'Slowenien',
   'Sri Lanka':'Sri Lanka', Thailand:'Thailand', Vietnam:'Vietnam', Indonesia:'Indonesien', Maldives:'Malediven', Malaysia:'Malaysia',
   'United Arab Emirates':'Vereinigte Arabische Emirate', Oman:'Oman', Qatar:'Katar', 'Dominican Republic':'Dominikanische Republik',
-  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien', Cuba:'Kuba', Bahrain:'Bahrain', Jordan:'Jordanien', 'Bosnia and Herzegovina':'Bosnien und Herzegowina', Jamaica:'Jamaika', Barbados:'Barbados', 'Curaçao':'Curaçao', Bahamas:'Bahamas', Aruba:'Aruba'
+  Mexico:'Mexiko', 'Costa Rica':'Costa Rica', Georgia:'Georgien', Cuba:'Kuba', Bahrain:'Bahrain', Jordan:'Jordanien', 'Bosnia and Herzegovina':'Bosnien und Herzegowina', Jamaica:'Jamaika', Barbados:'Barbados', 'Curaçao':'Curaçao', Bahamas:'Bahamas', Aruba:'Aruba', 'United States':'USA', 'Caribbean Netherlands':'Karibische Niederlande'
 };
 const EVIDENCE_EN = {package:'Four-person package',estimate:'Independent estimate','one-room':'One-room quote',floor:'Country price floor','near-miss':'Near miss · not qualifying',screened:'Screened / no confirmed quote'};
 export const countryName = value => Object.hasOwn(COUNTRY_NAMES,text(value))?COUNTRY_NAMES[text(value)]:text(value);
@@ -35,6 +35,7 @@ export function ratingLabel(value){
   return localizedNumbers(value).replace(/Not verified/gi,'Nicht bestätigt');
 }
 const BEACH_TRANSLATIONS={
+  '10 m, pebble beach across street':'10 m, Kiesstrand auf der anderen Straßenseite', '300 m, public sandy beach, hilly':'300 m, öffentlicher Sandstrand, hügelig', '150–600 m, public sand/pebble':'150–600 m, öffentlicher Sand-/Kiesstrand', '110–150 m, private beach':'110–150 m, Privatstrand', '1–2 km, free shuttle':'1–2 km, kostenloser Shuttle', '650 m, private beach':'650 m, Privatstrand',
   'Not verified':'Nicht bestätigt','Beachfront':'Direkt am Strand','600 m–1.1 km uphill':'600 m–1,1 km bergauf',
   '20 m, private beach':'20 m, Privatstrand','30 m, private beach':'30 m, Privatstrand','100 m, private beach':'100 m, Privatstrand','1,700 m, free shuttle':'1.700 m, kostenloser Shuttle',
   '400 m; private beach 800 m':'400 m; Privatstrand 800 m','1.8 km, free shuttle':'1,8 km, kostenloser Shuttle',

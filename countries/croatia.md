@@ -10,6 +10,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices 
 |---|---:|---|
 | Jelsa, Hvar | 25.1°C | [Historical data](https://seatemperature.info/august/jelsa-water-temperature.html) |
 | Zadar | 26.1°C | [Historical data](https://seatemperature.info/august/zadar-water-temperature.html) |
+| Trpanj | 25.2°C | [Historical data](https://seatemperature.info/august/trpanj-water-temperature.html) |
 
 Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds time and requires matched flight schedule.
 
@@ -44,3 +45,10 @@ Historical Jelsa range 22.4–27.9°C, Zadar 23.4–30°C. Island ferry adds tim
 ### Hvar tariff check
 
 [ARD Hotel Hvar](https://ardtravel.ba/hotel/hotel-hvar-3-hvar-jelsa) published equivalent 17–31 Aug ≈€2,225/pair hotel + €57.30 tax, no stock; 50% deposit by Dec31, not better than previous Unis tariff.
+
+## 30 December 2026: updated check
+
+### Hotel Faraon
+
+**€3,055 per couple · Not qualifying · 2027-08-17–2027-08-31.** 30 Dec: [published tariff](https://ardtravel.ba/hotel/hotel-faraon-3-trpanj) for 17–31 Aug, comfort sea-side balcony double, 4 nights ×232 BAM/person + 10×202 BAM/person, 15% early discount on latter only if 50% initial payment by Dec31, tax 4 BAM/person/night. ≈€2,762 per couple hotel+tax, €3,071 without discount, no continuous two-room stock. Full AI three buffets, local spirits, beer/wine/soft drinks. [Booking](https://www.booking.com/hotel/hr/faraon.html) 8.0/778; beachfront across street. [Published Dubrovnik–Trpanj van tariff](https://dubrovniktransfer.com.hr/dubrovnik-airport-to-trpanj/) €293 each way for 4–5 people, not a dated quote; ≈€3,055/pair before flights if symmetric, not qualifying. No booking.
+- [Provider / search link](https://viptravels.ba/putovanje/hrvatska-ljeto-2027/)

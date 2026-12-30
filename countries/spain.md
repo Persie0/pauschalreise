@@ -13,6 +13,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: Yes. Prices 
 | Fuerteventura | 22.5°C | [Historical data](https://seatemperature.info/august/fuerteventura-water-temperature.html) |
 | Tossa de Mar | 25.4°C | [Historical data](https://seatemperature.info/august/tossa-de-mar-water-temperature.html) |
 | Santa Susanna | 25.6°C | [Historical data](https://seatemperature.info/august/santa-susanna-water-temperature.html) |
+| Cap de Salou | 26.4°C | [Historical data](https://seatemperature.info/august/cap-de-salou-water-temperature.html) |
 
 Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7°C and too cool for preferred conditions. Independent flight listing Vienna–Barcelona €588 group, final flights not confirmed; estimated shared shuttle €68/couple [provider](https://moventisexperience.es/en/transfer/1386/barcelona-airport-lloret-de-mar), [Catalan tourist taxes](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/).
 
@@ -86,3 +87,12 @@ Costa Brava ~25.6°C; Mallorca ranges 26.7–27.2°C, Fuerteventura 22.2–22.7�
 
 **€2,505.41 per couple, package, 2027-08-17–2027-08-31.** 29 Dec: actual FERIEN Touristik checkout four adults/two balcony/terrace doubles €4,973.86 group + estimated Catalan 3-star tax €36.96 = €5,010.82. Full AI, both BCN transfers included (nearby stop, last walk/self baggage), direct Austrian OS401 VIE06:50→BCN09:10 / OS402 BCN10:00→VIE12:15; one checked bag/person (weight not specified). €100/room refundable deposit separately; initial €1,740.85 group, balance €3,233.01 July 18, non-free cancellation. [Tax](https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/), [Booking rating](https://www.booking.com/hotel/es/sant-jordi-santa-susanna.html) weak 6.1/10 (664), [hotel location](https://www.htophotels.com/en/hotels-destinations/hotels/summersun/location/) near beach. Not a strong quality pick.
 - [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=44842&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)
+
+## 30 December 2026: updated check
+
+[GHT Oasis](https://www.ghthotels.com/en/hotel-ght-oasis-park-spa-lloret-de-mar-spain/facilities) AI supplement €19/person/day over full board in summer; prior €2,492/pair room quote still no second room verified. [Estival Almaris](https://www.estivalgroup.com/en/estival-park-almaris.html) early-bird 15% for 5+ nights to Feb28; no better dated group stock. UG listings Estival Eldorado €8,900, Best Negresco €7,600, Best Mediterráneo €6,672, Estival Park Apartments €7,760, Best Sol d’Or €6,770 group before taxes/checkout. No stronger near-beach under-cap package.
+
+### htop Molinos Park
+
+**€2,690.62 per couple · Confirmed four-person package · 2027-08-17–2027-08-31.** 30 Dec: [FERIEN Touristik exact group quote](https://buchen.urlaubsguru.at/search/offer?aid=56533&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) two balcony/terrace doubles, €5,344.27 group + estimated €36.96 Catalan 3-star tax = €5,381.23 group / €2,690.62 per pair. Full AI buffet meals/snacks/ice cream, local wine/spirits/soft drinks 10:00–23:00. Direct Austrian VIE06:50→BCN09:10 / BCN10:00→VIE12:15; return transfers nearest permitted stop, not necessarily hotel door; bag allowance not shown. Deposit €1,870.49, balance €3,473.78; €100/room refundable deposit on arrival. Conditional €125 cashback not deducted. [Booking](https://www.booking.com/hotel/es/h-molinos-park.en-gb.html?came_from_hotel_review=1&keep_landing=1) 6.5/1,152, HC84%/23. Sheltered public sand beach around 300m, steep/hilly walking; historical Cap de Salou sea 26.4°C. Mediocre guest scores, not a stronger recommendation.
+- [Provider / search link](https://buchen.urlaubsguru.at/search/offer?aid=56533&board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4)

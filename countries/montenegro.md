@@ -11,6 +11,7 @@ Initial check 2026-12-25; new findings and rechecks 2026-12-27. EU: No. Prices p
 | Budva | 26.0°C | [Historical data](https://seatemperature.info/august/budva-water-temperature.html) |
 | Ulcinj | 25.2°C | [Historical data](https://seatemperature.info/august/ulcinj-water-temperature.html) |
 | Igalo | 26.2°C | [Historical data](https://seatemperature.info/august/igalo-water-temperature.html) |
+| Petrovac | 25.9°C | [Historical data](https://seatemperature.info/august/petrovac-water-temperature.html) |
 
 Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/couple. No verified package at cap.
 
@@ -46,3 +47,10 @@ Restplatzbörse floor €3,454/couple; Urlaubsguru group floor €3,476.50/coupl
 
 **€2,630 per couple, near-miss, 2027-08-07–2027-08-21.** 29 Dec: Cedok via Zajazdy advertised one-week own-transport AI €647/person 7–14 Aug and €646–647/person 14–21 Aug, meals/local alcohol in 3 bars, €1.50/person/day tax. Two weeks ≈€2,628–2,630/pair hotel+tax, not a continuous stay or two-room inventory confirmation; flights and transfers extra. [Dubrovnik–Igalo published transfer](https://airport-transfer.me/en/airport-dubrovnik/) €100 per vehicle one way up to four, approximate €100/pair return if symmetric, not a dated quote; only ~€270/pair remaining for flights and bags. Public beach loungers extra, operator 50m vs seller 250m. [Rating](https://www.google.rs/travel/hotels/entity/CgsI2uTEpZqX5_fUARAB?hl=en). No 14-night Talia rate.
 - [Provider / search link](https://www.zajazdy.sk/dovolenka-talia-hotel-spa-boka-kotorska-cierna-hora-z2466393/?doprava=5&f=1037311&index=1&odjezd_m=8&strava=13&typ=3&zeme=z222)
+
+## 30 December 2026: updated check
+
+### Vile Oliva
+
+**€2,672 per couple · Not qualifying · 2027-08-17–2027-08-31.** 30 Dec: [preliminary 2027 tariff](https://www.paradisotravel.com/letovanje-crna-gora/petrovac/hotel-vile-oliva.html) for 17–31 Aug, 6×€102 + 8×€87 per person, €2/person/day mandatory tax/insurance, 10% early discount already included; €2,672/pair hotel-only incl charges, publication expected Jan2, no continuous two-room stock. Full AI three buffets/snacks and local rakija, wine, beer, soft drinks, restaurant 10:00–23:00/pool 10:00–18:00. [Booking](https://www.booking.com/hotel/me/vile-oliva.en-gb.html) 8.5/931, beach 50–80m. Airfare and transfers extra; not qualifying.
+- [Provider / search link](https://www.paradisotravel.com/letovanje-crna-gora/petrovac/hotel-vile-oliva.html)

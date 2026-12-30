@@ -32,3 +32,7 @@ Checked 2026-12-25. EU: Yes. Prices per couple unless noted. German travel searc
 ## 28 December: additional over-budget tariff
 
 [Nicotera Beach Village, Calabria](https://www.demirviaggi.com/nicotera-beach-village-estate/), genuine AI, 17–31 Aug tariff €4,440/pair plus €168 club cards = €4,608/pair hotel only, before tax/flights/transfers. If weekly arrival required, 14–28 Aug €4,998/pair. No two-room inventory verified, above cap.
+
+## 30 December 2026: updated check
+
+[Group search](https://buchen.urlaubsguru.at/search/region?board=5&dur=14&depap=VIE&ibe=package&trans=1&ddate=2027-08-01&rdate=2027-08-31&talloc=2-%7C2-&srtReg=15&srtHot=10&adult=4) advertised floors Sicily €6,386, Calabria €7,352, Sardinia €10,058 group before charges; no strict exact-date inventory verified.
